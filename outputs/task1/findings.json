@@ -1,0 +1,36 @@
+{
+  "winner": "DistilBERT",
+  "delta_pp": 7.3635162526870745,
+  "delta_ci95": [
+    5.925971863337604,
+    8.895960148176865
+  ],
+  "delta_share_above_zero": 1.0,
+  "gained": 250,
+  "lost": 69,
+  "corrected_action": 83,
+  "lost_action": 49,
+  "test_n": 2473,
+  "error_patterns": {
+    "Correct service, wrong action": 111,
+    "Correct action, wrong service": 44,
+    "Wrong action and service": 2
+  },
+  "error_review": {
+    "sample_size": 30,
+    "annotated": 30,
+    "causes": {
+      "domain_not_named": 10,
+      "gold_search_despite_booking_cue": 7,
+      "mixed_search_and_booking_cues": 5,
+      "gold_booking_without_booking_cue": 4,
+      "closing_turn_no_task_cue": 3,
+      "model_missed_explicit_cue": 1
+    }
+  },
+  "sensitivity": {
+    "user_tuned_dev_macro_f1": 0.8587984203104868,
+    "user_tuned_test_macro_f1": 0.8364538776421931,
+    "delta_pp_vs_user_tuned": 6.014882588466108
+  }
+}

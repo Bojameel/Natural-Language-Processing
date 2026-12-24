@@ -1,0 +1,10 @@
+split,reason,spans
+test,out-of-scope type (taxi-departure),1
+test,reference to an earlier turn (copy_from),2
+train,out-of-scope type (hotel-stars),1
+train,out-of-scope type (hotel-type),2
+train,out-of-scope type (taxi-arriveby),1
+train,out-of-scope type (taxi-departure),4
+train,out-of-scope type (taxi-destination),4
+train,out-of-scope type (taxi-leaveat),1
+train,reference to an earlier turn (copy_from),17

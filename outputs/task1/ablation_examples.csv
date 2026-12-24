@@ -1,0 +1,7 @@
+direction,split,dialogue_id,turn_id,user,system,gold,user_only,context
+helped,test,MUL0890.json,12,the address please,"What information would you like? The phone number, address, or postcode?",find_restaurant,find_hotel,find_restaurant
+helped,test,MUL2001.json,2,whats their postcode?,"Sure! It's a moderate guesthouse in the south with 4 stars, free wifi, and parking. It's located at 5 mowbray road cb17sr. Their phone is 01223240089. Care to book there?",find_hotel,find_restaurant,find_hotel
+helped,test,MUL2009.json,14,"Yes, show them.","There are three guesthouses in that area, 2 have free parking and internet, would you like more information on them?",find_hotel,find_restaurant,find_hotel
+hurt,test,MUL1376.json,18,"Friday, 17:45.",What day and time would you like to go to zizzi cambridge?,book_restaurant,book_restaurant,find_restaurant
+hurt,test,PMUL3521.json,10,1 person please.,How many people do you need a room for?,book_hotel,book_hotel,find_hotel
+hurt,test,SNG0482.json,2,Absolutely! Thank you!,"Yes, there are 5 such places. 4 are in the centre and 1 is in the south. Would you like to book at one?",find_hotel,find_hotel,find_restaurant

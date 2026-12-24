@@ -1,0 +1,18 @@
+{
+  "selected": "few_shot",
+  "validation": {
+    "zero_shot": {
+      "n": 2485,
+      "accuracy": 0.6977867203219316,
+      "macro_f1": 0.5279952128500953,
+      "invalid": 0
+    },
+    "few_shot": {
+      "n": 2485,
+      "accuracy": 0.7098591549295775,
+      "macro_f1": 0.5447399397812347,
+      "invalid": 8
+    }
+  },
+  "signature": "bcb65538aed802b4"
+}

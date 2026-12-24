@@ -1,0 +1,11 @@
+slot,values,test_spans,recall_Dictionary,recall_BERT_user,recall_BERT_context
+hotel-name,seen in training,129,0.9922480620155039,0.9689922480620154,0.9689922480620154
+hotel-name,not seen in training,3,0.0,0.6666666666666666,0.6666666666666666
+restaurant-name,seen in training,126,0.9126984126984127,0.9285714285714286,0.9206349206349206
+restaurant-name,not seen in training,4,0.0,0.0,0.0
+restaurant-food,seen in training,320,0.984375,0.98125,0.9875
+restaurant-food,not seen in training,5,0.0,0.8,0.8
+restaurant-booktime,seen in training,188,0.9680851063829787,0.9946808510638298,0.9840425531914894
+restaurant-booktime,not seen in training,8,0.0,0.875,0.75
+all types,seen in training,763,0.9698558322411533,0.9737876802096985,0.9724770642201835
+all types,not seen in training,20,0.0,0.65,0.6

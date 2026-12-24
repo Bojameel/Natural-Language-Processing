@@ -1,0 +1,2486 @@
+split,dialogue_id,turn_id,gold,prediction
+dev,PMUL0698.json,0,"[[64, 71, ""restaurant-food""]]","[[64, 71, ""restaurant-food""]]"
+dev,PMUL0698.json,2,[],[]
+dev,PMUL3233.json,0,[],[]
+dev,PMUL3233.json,2,[],[]
+dev,PMUL3233.json,4,[],[]
+dev,PMUL3233.json,6,[],[]
+dev,MUL0242.json,0,[],[]
+dev,MUL0242.json,2,"[[5, 14, ""restaurant-food""]]","[[5, 14, ""restaurant-food""]]"
+dev,MUL0242.json,4,"[[36, 44, ""restaurant-food""]]","[[36, 44, ""restaurant-food""]]"
+dev,MUL0242.json,6,[],[]
+dev,MUL0242.json,10,[],[]
+dev,PMUL3048.json,2,[],[]
+dev,PMUL3048.json,4,"[[21, 29, ""restaurant-food""]]","[[21, 29, ""restaurant-food""]]"
+dev,PMUL3048.json,6,"[[32, 39, ""restaurant-food""]]","[[32, 39, ""restaurant-food""]]"
+dev,PMUL3048.json,8,[],[]
+dev,PMUL3979.json,0,[],[]
+dev,PMUL3979.json,2,[],[]
+dev,PMUL3979.json,4,[],[]
+dev,PMUL3979.json,6,[],[]
+dev,MUL1409.json,8,[],[]
+dev,MUL1409.json,10,"[[27, 34, ""restaurant-food""]]","[[27, 34, ""restaurant-food""]]"
+dev,MUL1409.json,12,"[[73, 78, ""restaurant-booktime""]]","[[73, 78, ""restaurant-booktime""]]"
+dev,PMUL4828.json,10,"[[42, 57, ""restaurant-food""]]","[[42, 57, ""restaurant-food""]]"
+dev,PMUL4828.json,14,"[[4, 23, ""restaurant-name""]]","[[4, 23, ""restaurant-name""]]"
+dev,PMUL4828.json,16,[],[]
+dev,PMUL4828.json,18,[],[]
+dev,PMUL3314.json,0,[],[]
+dev,PMUL3314.json,2,[],[]
+dev,PMUL3314.json,4,[],[]
+dev,MUL0293.json,10,[],[]
+dev,MUL0293.json,12,[],"[[13, 28, ""restaurant-food""]]"
+dev,MUL0293.json,14,[],[]
+dev,PMUL0420.json,0,[],[]
+dev,PMUL0420.json,2,[],[]
+dev,PMUL0420.json,4,[],[]
+dev,PMUL0420.json,8,"[[46, 64, ""restaurant-name""]]",[]
+dev,PMUL0858.json,0,"[[37, 46, ""restaurant-food""]]","[[37, 46, ""restaurant-food""]]"
+dev,PMUL0858.json,2,"[[10, 17, ""restaurant-food""]]","[[10, 17, ""restaurant-food""]]"
+dev,PMUL0858.json,4,[],[]
+dev,PMUL0858.json,6,"[[36, 41, ""restaurant-booktime""]]","[[36, 41, ""restaurant-booktime""]]"
+dev,MUL1367.json,2,"[[18, 32, ""restaurant-food""]]","[[18, 32, ""restaurant-food""]]"
+dev,MUL1367.json,4,[],[]
+dev,MUL1367.json,8,[],[]
+dev,MUL1271.json,0,[],[]
+dev,MUL1271.json,2,[],[]
+dev,MUL1271.json,6,"[[40, 52, ""hotel-name""]]","[[40, 52, ""hotel-name""]]"
+dev,MUL1271.json,8,[],[]
+dev,PMUL0928.json,0,"[[36, 43, ""restaurant-food""]]","[[36, 43, ""restaurant-food""]]"
+dev,PMUL0928.json,4,"[[71, 76, ""restaurant-booktime""]]","[[71, 76, ""restaurant-booktime""]]"
+dev,MUL1589.json,8,[],[]
+dev,MUL1589.json,10,"[[13, 19, ""restaurant-food""]]","[[13, 19, ""restaurant-food""]]"
+dev,MUL1589.json,12,[],[]
+dev,MUL1589.json,14,[],[]
+dev,MUL0398.json,8,"[[70, 77, ""restaurant-food""]]","[[70, 77, ""restaurant-food""]]"
+dev,MUL0398.json,10,[],[]
+dev,MUL0398.json,12,[],[]
+dev,PMUL4290.json,4,"[[24, 36, ""restaurant-name""]]","[[24, 36, ""restaurant-name""]]"
+dev,PMUL4290.json,8,[],[]
+dev,SNG0551.json,0,"[[48, 68, ""restaurant-name""]]","[[48, 68, ""restaurant-name""]]"
+dev,SNG0551.json,2,"[[46, 51, ""restaurant-booktime""]]","[[46, 51, ""restaurant-booktime""]]"
+dev,MUL2384.json,0,[],[]
+dev,MUL2384.json,2,"[[7, 13, ""restaurant-food""]]","[[7, 13, ""restaurant-food""]]"
+dev,PMUL2235.json,0,[],[]
+dev,PMUL2235.json,2,[],[]
+dev,PMUL2235.json,4,"[[49, 54, ""restaurant-booktime""]]","[[49, 54, ""restaurant-booktime""]]"
+dev,PMUL4075.json,0,"[[25, 32, ""restaurant-food""]]","[[25, 32, ""restaurant-food""]]"
+dev,PMUL4075.json,2,"[[63, 68, ""restaurant-booktime""]]","[[63, 68, ""restaurant-booktime""]]"
+dev,PMUL0724.json,6,[],[]
+dev,PMUL0724.json,8,[],[]
+dev,MUL2160.json,0,"[[40, 54, ""hotel-name""]]","[[40, 54, ""hotel-name""]]"
+dev,SNG02071.json,0,"[[24, 29, ""restaurant-name""]]","[[24, 29, ""restaurant-name""]]"
+dev,SNG02071.json,2,[],[]
+dev,PMUL3215.json,6,"[[66, 88, ""restaurant-name""]]","[[66, 88, ""restaurant-name""]]"
+dev,PMUL3215.json,8,"[[45, 50, ""restaurant-booktime""]]","[[45, 50, ""restaurant-booktime""]]"
+dev,PMUL4833.json,0,[],[]
+dev,PMUL4833.json,4,"[[42, 49, ""restaurant-food""]]","[[42, 49, ""restaurant-food""]]"
+dev,PMUL4833.json,6,"[[67, 72, ""restaurant-booktime""]]","[[67, 72, ""restaurant-booktime""]]"
+dev,PMUL4833.json,8,[],[]
+dev,PMUL4833.json,10,[],[]
+dev,PMUL4833.json,12,[],[]
+dev,MUL0344.json,8,"[[41, 49, ""restaurant-food""]]","[[41, 49, ""restaurant-food""]]"
+dev,MUL0344.json,12,"[[10, 15, ""restaurant-booktime""]]","[[10, 15, ""restaurant-booktime""]]"
+dev,MUL2418.json,2,"[[37, 42, ""restaurant-name""]]","[[37, 42, ""restaurant-name""]]"
+dev,MUL1604.json,0,"[[110, 119, ""restaurant-food""]]","[[110, 119, ""restaurant-food""]]"
+dev,MUL1604.json,2,[],[]
+dev,PMUL0287.json,0,"[[31, 50, ""restaurant-name""]]","[[31, 50, ""restaurant-name""]]"
+dev,PMUL0287.json,2,"[[60, 65, ""restaurant-booktime""]]","[[60, 65, ""restaurant-booktime""]]"
+dev,PMUL0287.json,4,[],[]
+dev,PMUL0287.json,6,[],[]
+dev,PMUL0287.json,8,[],[]
+dev,PMUL0287.json,10,[],[]
+dev,MUL2064.json,2,[],[]
+dev,MUL2064.json,4,[],[]
+dev,MUL2064.json,6,[],[]
+dev,MUL2064.json,8,[],[]
+dev,MUL2064.json,10,[],[]
+dev,MUL2064.json,12,[],[]
+dev,PMUL4581.json,0,[],[]
+dev,PMUL4581.json,2,[],[]
+dev,PMUL4581.json,4,[],"[[18, 21, ""restaurant-name""]]"
+dev,PMUL4581.json,6,[],[]
+dev,MUL1603.json,0,"[[27, 34, ""restaurant-name""]]","[[27, 34, ""restaurant-name""]]"
+dev,MUL1603.json,2,[],[]
+dev,PMUL1591.json,0,[],[]
+dev,PMUL1591.json,2,[],[]
+dev,MUL2393.json,6,"[[26, 33, ""restaurant-food""]]","[[26, 33, ""restaurant-food""]]"
+dev,MUL0300.json,0,"[[51, 65, ""restaurant-food""]]","[[51, 65, ""restaurant-food""]]"
+dev,MUL0300.json,2,"[[52, 57, ""restaurant-booktime""]]","[[52, 57, ""restaurant-booktime""]]"
+dev,MUL0300.json,4,"[[10, 15, ""restaurant-booktime""]]","[[10, 15, ""restaurant-booktime""]]"
+dev,PMUL3406.json,0,"[[114, 125, ""restaurant-name""]]","[[114, 125, ""restaurant-name""]]"
+dev,MUL2092.json,6,"[[52, 66, ""hotel-name""]]","[[52, 66, ""hotel-name""]]"
+dev,MUL2092.json,10,[],[]
+dev,PMUL3428.json,6,[],[]
+dev,PMUL3428.json,8,"[[12, 19, ""restaurant-food""]]","[[12, 19, ""restaurant-food""]]"
+dev,PMUL3428.json,10,"[[34, 53, ""restaurant-name""], [57, 62, ""restaurant-booktime""]]","[[57, 62, ""restaurant-booktime""]]"
+dev,SNG0899.json,0,"[[31, 50, ""hotel-name""]]","[[31, 50, ""hotel-name""]]"
+dev,SNG0899.json,2,[],[]
+dev,SNG0899.json,4,[],"[[40, 45, ""restaurant-booktime""]]"
+dev,MUL1503.json,8,[],"[[16, 22, ""restaurant-food""]]"
+dev,MUL1503.json,10,"[[25, 31, ""restaurant-food""]]","[[25, 31, ""restaurant-food""]]"
+dev,MUL1503.json,12,"[[10, 21, ""restaurant-name""]]",[]
+dev,MUL2470.json,6,[],[]
+dev,MUL2470.json,10,"[[53, 58, ""restaurant-booktime""]]","[[53, 58, ""restaurant-booktime""]]"
+dev,MUL2361.json,6,[],[]
+dev,MUL2361.json,8,[],"[[97, 102, ""restaurant-booktime""], [145, 150, ""restaurant-booktime""]]"
+dev,MUL2361.json,10,"[[17, 22, ""restaurant-booktime""]]","[[17, 22, ""restaurant-booktime""]]"
+dev,MUL2361.json,12,"[[10, 15, ""restaurant-booktime""]]","[[10, 15, ""restaurant-booktime""]]"
+dev,SNG0759.json,0,"[[27, 41, ""hotel-name""]]","[[27, 41, ""hotel-name""]]"
+dev,SNG0759.json,2,[],[]
+dev,SNG0759.json,4,[],[]
+dev,PMUL0590.json,12,[],[]
+dev,PMUL0590.json,14,[],[]
+dev,MUL0126.json,2,"[[44, 49, ""restaurant-booktime""]]","[[44, 49, ""restaurant-booktime""]]"
+dev,MUL0126.json,4,[],[]
+dev,MUL0126.json,6,[],[]
+dev,MUL0126.json,8,[],[]
+dev,MUL0126.json,10,[],[]
+dev,MUL0126.json,12,[],[]
+dev,MUL0126.json,14,[],[]
+dev,PMUL1951.json,6,"[[39, 54, ""hotel-name""]]","[[39, 54, ""hotel-name""]]"
+dev,PMUL1951.json,8,[],[]
+dev,PMUL4993.json,0,[],[]
+dev,PMUL4993.json,2,[],[]
+dev,PMUL4993.json,4,[],[]
+dev,PMUL4993.json,6,[],[]
+dev,PMUL4993.json,10,"[[34, 41, ""restaurant-food""]]","[[34, 41, ""restaurant-food""]]"
+dev,PMUL4993.json,12,"[[14, 21, ""restaurant-food""]]","[[14, 21, ""restaurant-food""]]"
+dev,PMUL4993.json,14,[],[]
+dev,PMUL4993.json,18,"[[28, 33, ""restaurant-booktime""]]","[[28, 33, ""restaurant-booktime""]]"
+dev,PMUL2307.json,2,[],[]
+dev,PMUL2307.json,4,"[[50, 55, ""restaurant-booktime""]]","[[50, 55, ""restaurant-booktime""]]"
+dev,SNG01184.json,0,"[[28, 32, ""restaurant-food""]]","[[28, 32, ""restaurant-food""]]"
+dev,SNG01184.json,2,[],[]
+dev,SNG01184.json,4,"[[12, 17, ""restaurant-booktime""]]","[[12, 17, ""restaurant-booktime""]]"
+dev,MUL0960.json,4,"[[45, 55, ""restaurant-name""]]","[[45, 55, ""restaurant-name""]]"
+dev,MUL2366.json,4,"[[32, 42, ""restaurant-food""]]","[[32, 42, ""restaurant-food""]]"
+dev,MUL2366.json,6,[],"[[22, 32, ""restaurant-food""]]"
+dev,MUL2366.json,8,"[[46, 55, ""restaurant-food""]]","[[46, 55, ""restaurant-food""]]"
+dev,MUL2366.json,12,[],[]
+dev,PMUL0564.json,0,"[[17, 25, ""restaurant-food""]]","[[17, 25, ""restaurant-food""]]"
+dev,PMUL0564.json,2,[],"[[8, 16, ""restaurant-food""]]"
+dev,PMUL0564.json,4,"[[15, 22, ""restaurant-food""]]","[[15, 22, ""restaurant-food""]]"
+dev,PMUL0564.json,6,[],[]
+dev,SNG1049.json,0,[],[]
+dev,SNG1049.json,2,[],[]
+dev,SNG1049.json,4,[],[]
+dev,SNG1049.json,6,[],[]
+dev,SNG1049.json,8,[],[]
+dev,SNG1049.json,10,[],[]
+dev,PMUL4688.json,0,"[[114, 121, ""restaurant-food""]]","[[114, 121, ""restaurant-food""]]"
+dev,MUL0696.json,0,"[[27, 41, ""hotel-name""]]","[[27, 41, ""hotel-name""]]"
+dev,MUL0696.json,2,[],[]
+dev,MUL0696.json,4,[],[]
+dev,MUL0899.json,0,"[[19, 28, ""restaurant-food""]]","[[19, 28, ""restaurant-food""]]"
+dev,MUL0899.json,4,"[[21, 38, ""restaurant-name""], [55, 60, ""restaurant-booktime""]]","[[21, 38, ""restaurant-name""], [55, 60, ""restaurant-booktime""]]"
+dev,MUL0899.json,6,[],[]
+dev,PMUL0601.json,10,[],[]
+dev,PMUL0601.json,12,"[[68, 81, ""restaurant-food""]]","[[68, 81, ""restaurant-food""]]"
+dev,PMUL0601.json,14,"[[72, 77, ""restaurant-booktime""]]","[[72, 77, ""restaurant-booktime""]]"
+dev,MUL2387.json,0,"[[71, 80, ""restaurant-name""]]","[[71, 80, ""restaurant-name""]]"
+dev,PMUL1635.json,0,[],[]
+dev,PMUL1635.json,2,[],[]
+dev,PMUL1635.json,4,"[[19, 28, ""hotel-name""]]",[]
+dev,PMUL1635.json,14,[],[]
+dev,PMUL2412.json,6,"[[41, 51, ""restaurant-name""]]","[[41, 51, ""restaurant-name""]]"
+dev,PMUL2412.json,8,"[[44, 49, ""restaurant-booktime""]]","[[44, 49, ""restaurant-booktime""]]"
+dev,PMUL0508.json,0,[],[]
+dev,PMUL0508.json,2,"[[28, 34, ""restaurant-food""]]","[[28, 34, ""restaurant-food""]]"
+dev,PMUL0508.json,4,"[[14, 19, ""restaurant-booktime""]]","[[14, 19, ""restaurant-booktime""]]"
+dev,PMUL1917.json,12,[],[]
+dev,PMUL1917.json,16,[],[]
+dev,SNG0665.json,0,[],[]
+dev,SNG0665.json,2,[],[]
+dev,SNG0665.json,4,[],[]
+dev,PMUL2804.json,0,[],[]
+dev,PMUL2804.json,2,[],[]
+dev,PMUL2804.json,4,[],[]
+dev,PMUL2804.json,6,[],[]
+dev,PMUL2804.json,8,[],[]
+dev,PMUL2804.json,10,[],[]
+dev,PMUL4612.json,0,"[[39, 51, ""restaurant-food""]]","[[39, 51, ""restaurant-food""]]"
+dev,PMUL4612.json,4,[],[]
+dev,PMUL4612.json,28,[],[]
+dev,PMUL4846.json,8,[],[]
+dev,MUL0985.json,4,"[[53, 76, ""restaurant-name""]]","[[53, 76, ""restaurant-name""]]"
+dev,MUL0985.json,6,[],[]
+dev,PMUL2464.json,8,"[[56, 63, ""restaurant-name""]]","[[56, 63, ""restaurant-name""]]"
+dev,PMUL2464.json,10,[],[]
+dev,MUL0676.json,0,"[[36, 48, ""hotel-name""]]","[[36, 48, ""hotel-name""]]"
+dev,MUL0676.json,4,[],[]
+dev,MUL0754.json,2,[],[]
+dev,MUL0754.json,4,"[[32, 38, ""hotel-name""]]","[[32, 38, ""hotel-name""]]"
+dev,MUL0754.json,6,[],[]
+dev,MUL0754.json,8,[],[]
+dev,SNG0651.json,0,"[[96, 103, ""restaurant-food""]]","[[96, 103, ""restaurant-food""]]"
+dev,SNG0651.json,2,[],[]
+dev,SNG0651.json,6,[],[]
+dev,PMUL0529.json,8,"[[23, 33, ""restaurant-food""]]","[[23, 33, ""restaurant-food""]]"
+dev,PMUL0529.json,10,"[[27, 31, ""restaurant-food""]]","[[27, 31, ""restaurant-food""]]"
+dev,PMUL0529.json,12,"[[28, 33, ""restaurant-booktime""]]","[[28, 33, ""restaurant-booktime""]]"
+dev,PMUL3891.json,2,[],[]
+dev,PMUL3891.json,4,[],[]
+dev,MUL2117.json,0,[],[]
+dev,MUL2117.json,2,[],[]
+dev,MUL2117.json,4,[],[]
+dev,MUL2117.json,6,[],[]
+dev,MUL2222.json,0,"[[43, 54, ""hotel-name""]]","[[43, 54, ""hotel-name""]]"
+dev,MUL2222.json,2,[],[]
+dev,PMUL4426.json,6,[],[]
+dev,PMUL4426.json,8,[],[]
+dev,PMUL4426.json,10,[],[]
+dev,PMUL4426.json,12,[],[]
+dev,PMUL2713.json,2,[],[]
+dev,PMUL2179.json,0,"[[18, 26, ""restaurant-food""]]","[[18, 26, ""restaurant-food""]]"
+dev,PMUL2179.json,4,"[[10, 18, ""restaurant-food""]]","[[10, 18, ""restaurant-food""]]"
+dev,MUL1022.json,0,[],[]
+dev,MUL1022.json,2,[],[]
+dev,MUL1022.json,4,[],[]
+dev,MUL1022.json,6,[],[]
+dev,PMUL2973.json,0,[],[]
+dev,PMUL2973.json,2,[],[]
+dev,PMUL2973.json,4,[],[]
+dev,PMUL1653.json,0,[],[]
+dev,PMUL1653.json,2,[],[]
+dev,PMUL3779.json,0,[],[]
+dev,PMUL3779.json,2,[],[]
+dev,PMUL3779.json,4,[],[]
+dev,PMUL3779.json,6,[],[]
+dev,MUL0602.json,2,[],"[[31, 48, ""hotel-name""]]"
+dev,MUL0602.json,4,[],[]
+dev,PMUL4687.json,2,[],[]
+dev,PMUL4687.json,4,[],[]
+dev,PMUL4687.json,6,[],[]
+dev,PMUL4687.json,8,[],[]
+dev,PMUL4687.json,10,[],[]
+dev,PMUL4687.json,14,[],[]
+dev,SNG1046.json,0,[],[]
+dev,SNG1046.json,2,[],[]
+dev,SNG1046.json,4,[],[]
+dev,SNG1046.json,6,[],[]
+dev,MUL2372.json,6,"[[97, 106, ""restaurant-food""]]","[[97, 106, ""restaurant-food""]]"
+dev,MUL2372.json,10,[],[]
+dev,MUL2372.json,12,"[[18, 23, ""restaurant-booktime""]]","[[18, 23, ""restaurant-booktime""]]"
+dev,SNG0807.json,0,[],[]
+dev,SNG0807.json,2,[],[]
+dev,SNG0807.json,4,[],[]
+dev,SNG0807.json,6,[],[]
+dev,PMUL1990.json,6,[],[]
+dev,PMUL1990.json,8,[],[]
+dev,PMUL1990.json,10,[],[]
+dev,PMUL1620.json,0,[],[]
+dev,PMUL1620.json,2,[],[]
+dev,PMUL1620.json,4,[],[]
+dev,PMUL1620.json,6,[],[]
+dev,MUL0142.json,0,[],[]
+dev,MUL0142.json,8,[],[]
+dev,MUL0142.json,12,[],[]
+dev,MUL0962.json,0,"[[37, 48, ""restaurant-food""]]","[[37, 48, ""restaurant-food""]]"
+dev,MUL0962.json,4,"[[58, 63, ""restaurant-booktime""]]","[[58, 63, ""restaurant-booktime""]]"
+dev,MUL0962.json,6,"[[63, 68, ""restaurant-booktime""]]","[[63, 68, ""restaurant-booktime""]]"
+dev,MUL1245.json,2,"[[21, 28, ""restaurant-food""]]","[[21, 28, ""restaurant-food""]]"
+dev,MUL1245.json,4,"[[39, 52, ""restaurant-name""]]","[[39, 52, ""restaurant-name""]]"
+dev,MUL1245.json,6,[],[]
+dev,MUL1245.json,8,[],[]
+dev,MUL1245.json,10,[],"[[62, 75, ""restaurant-name""]]"
+dev,MUL1245.json,12,[],[]
+dev,MUL1245.json,14,[],"[[48, 61, ""restaurant-name""]]"
+dev,PMUL1953.json,2,[],[]
+dev,PMUL1953.json,4,[],[]
+dev,MUL0631.json,6,[],[]
+dev,MUL0631.json,8,[],[]
+dev,MUL0631.json,12,[],[]
+dev,MUL1472.json,8,"[[15, 22, ""restaurant-food""]]","[[15, 22, ""restaurant-food""]]"
+dev,MUL1472.json,10,"[[46, 51, ""restaurant-booktime""]]","[[46, 51, ""restaurant-booktime""]]"
+dev,MUL2258.json,6,[],[]
+dev,MUL2258.json,10,[],[]
+dev,MUL2258.json,12,[],[]
+dev,PMUL0759.json,0,"[[42, 48, ""restaurant-food""]]","[[42, 48, ""restaurant-food""]]"
+dev,PMUL0759.json,4,[],[]
+dev,PMUL0759.json,6,"[[54, 59, ""restaurant-booktime""]]","[[54, 59, ""restaurant-booktime""]]"
+dev,MUL0791.json,8,[],[]
+dev,MUL0791.json,10,[],[]
+dev,MUL0627.json,0,"[[21, 35, ""hotel-name""]]","[[21, 35, ""hotel-name""]]"
+dev,PMUL0569.json,6,"[[39, 50, ""restaurant-name""]]","[[39, 50, ""restaurant-name""]]"
+dev,PMUL0569.json,10,[],[]
+dev,MUL0129.json,0,"[[94, 107, ""restaurant-food""]]","[[94, 107, ""restaurant-food""]]"
+dev,MUL0129.json,2,"[[17, 24, ""restaurant-food""]]","[[17, 24, ""restaurant-food""]]"
+dev,MUL0129.json,6,"[[53, 67, ""hotel-name""]]","[[53, 67, ""hotel-name""]]"
+dev,MUL0129.json,8,[],[]
+dev,PMUL2394.json,0,[],[]
+dev,PMUL2394.json,2,"[[20, 26, ""restaurant-food""]]","[[20, 26, ""restaurant-food""]]"
+dev,PMUL2394.json,4,[],"[[90, 96, ""restaurant-food""]]"
+dev,PMUL2394.json,6,[],"[[52, 67, ""restaurant-name""]]"
+dev,MUL2644.json,0,[],[]
+dev,MUL2644.json,2,[],[]
+dev,MUL2644.json,4,[],[]
+dev,MUL2644.json,6,[],[]
+dev,MUL2644.json,8,[],[]
+dev,MUL1286.json,0,[],[]
+dev,MUL1286.json,2,[],[]
+dev,MUL1286.json,4,"[[41, 53, ""hotel-name""]]","[[41, 53, ""hotel-name""]]"
+dev,MUL1286.json,6,[],[]
+dev,MUL1286.json,8,"[[25, 31, ""restaurant-food""]]","[[25, 31, ""restaurant-food""]]"
+dev,MUL1286.json,10,[],[]
+dev,PMUL0032.json,0,[],[]
+dev,PMUL0032.json,2,"[[0, 7, ""restaurant-food""]]","[[0, 7, ""restaurant-food""]]"
+dev,PMUL0032.json,6,[],[]
+dev,PMUL0032.json,10,[],[]
+dev,PMUL0032.json,12,[],[]
+dev,PMUL0032.json,14,[],[]
+dev,PMUL1768.json,6,[],[]
+dev,PMUL1768.json,8,[],[]
+dev,PMUL1768.json,12,[],"[[41, 44, ""restaurant-name""]]"
+dev,PMUL3574.json,0,[],[]
+dev,PMUL3574.json,2,"[[50, 58, ""restaurant-food""]]","[[50, 58, ""restaurant-food""]]"
+dev,PMUL3574.json,4,"[[41, 45, ""restaurant-food""]]","[[41, 45, ""restaurant-food""]]"
+dev,PMUL3574.json,6,[],[]
+dev,SNG0535.json,0,"[[47, 62, ""restaurant-name""]]","[[47, 62, ""restaurant-name""]]"
+dev,SNG0535.json,2,"[[39, 44, ""restaurant-booktime""]]","[[39, 44, ""restaurant-booktime""]]"
+dev,SNG0535.json,4,"[[18, 23, ""restaurant-booktime""]]","[[18, 23, ""restaurant-booktime""]]"
+dev,PMUL4414.json,8,[],[]
+dev,PMUL4414.json,10,[],[]
+dev,PMUL4414.json,12,[],[]
+dev,PMUL4414.json,16,[],[]
+dev,MUL1347.json,6,[],[]
+dev,MUL0773.json,0,[],[]
+dev,MUL0773.json,2,[],[]
+dev,MUL0773.json,4,[],[]
+dev,SNG0939.json,0,[],[]
+dev,SNG0939.json,2,[],[]
+dev,SNG0939.json,4,[],[]
+dev,SNG0939.json,6,[],[]
+dev,MUL1415.json,4,"[[30, 37, ""restaurant-food""]]","[[30, 37, ""restaurant-food""]]"
+dev,PMUL3899.json,0,[],[]
+dev,PMUL3899.json,2,[],[]
+dev,PMUL3899.json,4,[],[]
+dev,MUL0751.json,0,"[[32, 44, ""hotel-name""]]","[[32, 44, ""hotel-name""]]"
+dev,MUL0751.json,2,[],[]
+dev,SNG1007.json,0,[],[]
+dev,SNG1007.json,2,[],[]
+dev,SNG1007.json,4,[],[]
+dev,SNG1007.json,6,[],[]
+dev,SNG1007.json,8,[],[]
+dev,MUL2324.json,0,"[[29, 38, ""restaurant-food""]]","[[29, 38, ""restaurant-food""]]"
+dev,MUL2324.json,2,[],[]
+dev,PMUL4198.json,8,"[[29, 56, ""hotel-name""]]","[[29, 56, ""hotel-name""]]"
+dev,MUL0737.json,10,[],[]
+dev,MUL0737.json,12,[],[]
+dev,MUL0737.json,14,[],[]
+dev,MUL1626.json,6,[],[]
+dev,MUL1626.json,8,"[[16, 22, ""restaurant-food""]]","[[16, 22, ""restaurant-food""]]"
+dev,MUL1626.json,10,"[[58, 63, ""restaurant-booktime""]]","[[58, 63, ""restaurant-booktime""]]"
+dev,MUL1626.json,12,"[[10, 14, ""restaurant-booktime""]]",[]
+dev,MUL1626.json,14,"[[23, 28, ""restaurant-booktime""]]","[[23, 28, ""restaurant-booktime""]]"
+dev,MUL1626.json,16,"[[17, 22, ""restaurant-booktime""]]","[[17, 22, ""restaurant-booktime""]]"
+dev,MUL1626.json,18,[],"[[17, 23, ""restaurant-name""], [28, 33, ""restaurant-booktime""]]"
+dev,MUL1379.json,2,[],[]
+dev,MUL1379.json,4,"[[10, 17, ""restaurant-food""]]","[[10, 17, ""restaurant-food""]]"
+dev,MUL1379.json,6,"[[0, 22, ""restaurant-name""]]","[[0, 11, ""restaurant-name""]]"
+dev,MUL1379.json,8,[],[]
+dev,MUL1379.json,10,[],[]
+dev,MUL1379.json,12,[],[]
+dev,MUL1379.json,16,[],[]
+dev,SNG0588.json,0,[],[]
+dev,SNG0588.json,2,[],[]
+dev,SNG0588.json,4,"[[17, 24, ""restaurant-food""]]","[[17, 24, ""restaurant-food""]]"
+dev,SNG0588.json,6,[],[]
+dev,SNG0521.json,0,"[[41, 51, ""restaurant-food""]]","[[41, 51, ""restaurant-food""]]"
+dev,SNG0521.json,2,[],[]
+dev,SNG0521.json,4,"[[10, 17, ""restaurant-food""]]","[[10, 17, ""restaurant-food""]]"
+dev,SNG0521.json,6,[],[]
+dev,MUL1407.json,0,"[[69, 76, ""restaurant-food""]]","[[69, 76, ""restaurant-food""]]"
+dev,MUL1407.json,2,[],[]
+dev,MUL1407.json,4,[],[]
+dev,PMUL3591.json,4,"[[29, 38, ""restaurant-food""]]","[[29, 38, ""restaurant-food""]]"
+dev,MUL2487.json,6,[],[]
+dev,MUL2487.json,8,[],[]
+dev,MUL2487.json,10,[],[]
+dev,PMUL4354.json,6,[],[]
+dev,PMUL4354.json,8,[],[]
+dev,PMUL4354.json,10,[],[]
+dev,PMUL4354.json,12,[],[]
+dev,MUL0362.json,2,"[[39, 44, ""restaurant-booktime""]]","[[39, 44, ""restaurant-booktime""]]"
+dev,MUL1370.json,4,"[[16, 21, ""restaurant-booktime""]]","[[16, 21, ""restaurant-booktime""]]"
+dev,MUL1370.json,10,[],[]
+dev,PMUL0959.json,0,"[[26, 32, ""restaurant-name""]]","[[26, 32, ""restaurant-name""]]"
+dev,PMUL0959.json,2,[],[]
+dev,SNG0922.json,0,[],[]
+dev,SNG0922.json,2,[],[]
+dev,SNG0922.json,4,[],"[[64, 69, ""hotel-name""]]"
+dev,SNG0922.json,6,[],[]
+dev,SNG0922.json,8,[],[]
+dev,SNG0922.json,10,[],[]
+dev,PMUL4881.json,0,[],[]
+dev,PMUL4881.json,2,[],"[[7, 16, ""hotel-name""]]"
+dev,PMUL4881.json,4,[],[]
+dev,PMUL4881.json,6,[],[]
+dev,PMUL2617.json,0,[],[]
+dev,PMUL2617.json,2,[],[]
+dev,PMUL2617.json,4,[],[]
+dev,PMUL2617.json,6,[],[]
+dev,PMUL2617.json,8,[],[]
+dev,MUL1652.json,0,[],[]
+dev,MUL1652.json,2,"[[37, 43, ""restaurant-food""]]","[[37, 43, ""restaurant-food""]]"
+dev,PMUL4471.json,0,[],[]
+dev,PMUL4471.json,2,[],[]
+dev,PMUL4471.json,4,[],[]
+dev,PMUL4471.json,6,[],[]
+dev,MUL2670.json,4,[],[]
+dev,MUL2670.json,6,[],[]
+dev,MUL2670.json,8,[],[]
+dev,PMUL2478.json,6,"[[42, 57, ""restaurant-food""]]","[[42, 57, ""restaurant-food""]]"
+dev,PMUL2478.json,8,[],[]
+dev,PMUL2478.json,10,"[[29, 34, ""restaurant-booktime""]]","[[29, 34, ""restaurant-booktime""]]"
+dev,PMUL0729.json,0,"[[43, 67, ""restaurant-name""]]","[[43, 67, ""restaurant-name""]]"
+dev,MUL1647.json,0,[],[]
+dev,MUL1647.json,2,"[[24, 36, ""restaurant-food""]]","[[24, 36, ""restaurant-food""]]"
+dev,MUL1647.json,4,"[[18, 33, ""restaurant-food""]]","[[18, 33, ""restaurant-food""]]"
+dev,MUL1647.json,6,[],[]
+dev,PMUL2532.json,0,[],[]
+dev,PMUL2532.json,6,[],[]
+dev,MUL2495.json,6,"[[15, 22, ""restaurant-food""]]","[[15, 22, ""restaurant-food""]]"
+dev,MUL2495.json,8,[],[]
+dev,PMUL1132.json,6,[],[]
+dev,PMUL0623.json,0,"[[36, 54, ""restaurant-name""]]",[]
+dev,PMUL0623.json,2,[],[]
+dev,PMUL3806.json,2,[],"[[62, 72, ""restaurant-food""]]"
+dev,PMUL3806.json,6,[],[]
+dev,PMUL2282.json,0,"[[24, 31, ""restaurant-food""]]","[[24, 31, ""restaurant-food""]]"
+dev,PMUL2282.json,2,[],[]
+dev,PMUL2282.json,4,[],[]
+dev,PMUL2282.json,6,"[[33, 38, ""restaurant-booktime""]]","[[33, 38, ""restaurant-booktime""]]"
+dev,PMUL1579.json,0,[],[]
+dev,PMUL1579.json,2,[],[]
+dev,PMUL1579.json,4,[],[]
+dev,PMUL3073.json,0,"[[62, 71, ""restaurant-name""]]","[[62, 71, ""restaurant-name""]]"
+dev,PMUL3073.json,2,"[[47, 52, ""restaurant-booktime""]]","[[47, 52, ""restaurant-booktime""]]"
+dev,PMUL3073.json,4,[],"[[42, 47, ""restaurant-booktime""]]"
+dev,PMUL2219.json,8,"[[68, 73, ""restaurant-food""]]","[[68, 73, ""restaurant-food""]]"
+dev,PMUL2219.json,10,"[[10, 17, ""restaurant-food""]]","[[10, 17, ""restaurant-food""]]"
+dev,PMUL2219.json,12,"[[22, 27, ""restaurant-booktime""]]","[[22, 27, ""restaurant-booktime""]]"
+dev,SNG0698.json,0,[],[]
+dev,SNG0698.json,2,"[[11, 17, ""restaurant-food""]]","[[11, 17, ""restaurant-food""]]"
+dev,SNG0698.json,4,"[[10, 17, ""restaurant-food""]]","[[10, 17, ""restaurant-food""], [68, 75, ""restaurant-food""]]"
+dev,SNG0698.json,6,[],[]
+dev,PMUL4719.json,0,"[[31, 44, ""restaurant-food""]]","[[31, 44, ""restaurant-food""]]"
+dev,PMUL4719.json,4,"[[63, 68, ""restaurant-booktime""]]","[[63, 68, ""restaurant-booktime""]]"
+dev,MUL1426.json,6,"[[57, 64, ""restaurant-food""]]","[[57, 64, ""restaurant-food""]]"
+dev,MUL1426.json,8,[],[]
+dev,MUL2291.json,6,"[[43, 68, ""hotel-name""]]","[[43, 68, ""hotel-name""]]"
+dev,MUL2291.json,8,[],[]
+dev,PMUL3607.json,8,[],[]
+dev,PMUL3607.json,10,[],[]
+dev,PMUL3607.json,12,[],[]
+dev,PMUL3607.json,14,[],"[[15, 30, ""hotel-name""]]"
+dev,PMUL3744.json,0,"[[19, 25, ""restaurant-food""]]","[[19, 25, ""restaurant-food""]]"
+dev,PMUL3744.json,4,[],[]
+dev,PMUL4431.json,2,"[[35, 47, ""restaurant-food""]]","[[35, 47, ""restaurant-food""]]"
+dev,PMUL4431.json,4,"[[10, 16, ""restaurant-food""]]","[[10, 16, ""restaurant-food""]]"
+dev,SNG01777.json,0,"[[37, 44, ""restaurant-food""]]","[[37, 44, ""restaurant-food""]]"
+dev,SNG01777.json,2,"[[70, 77, ""restaurant-booktime""]]",[]
+dev,SNG01777.json,4,[],"[[29, 34, ""restaurant-booktime""]]"
+dev,SNG01777.json,6,[],[]
+dev,SNG01609.json,0,"[[62, 75, ""restaurant-food""]]","[[62, 75, ""restaurant-food""]]"
+dev,SNG01609.json,2,[],[]
+dev,SNG01609.json,4,"[[26, 36, ""restaurant-food""]]","[[26, 36, ""restaurant-food""]]"
+dev,SNG01609.json,6,"[[25, 30, ""restaurant-booktime""]]","[[25, 30, ""restaurant-booktime""]]"
+dev,SNG01609.json,8,"[[14, 19, ""restaurant-booktime""]]","[[14, 19, ""restaurant-booktime""]]"
+dev,MUL1078.json,0,[],[]
+dev,MUL1078.json,2,[],[]
+dev,MUL1078.json,4,[],[]
+dev,MUL1078.json,6,[],[]
+dev,MUL1125.json,0,[],[]
+dev,MUL1125.json,4,[],[]
+dev,MUL1125.json,6,[],[]
+dev,MUL1125.json,8,[],[]
+dev,PMUL0912.json,0,"[[41, 55, ""restaurant-food""]]","[[41, 55, ""restaurant-food""]]"
+dev,PMUL0912.json,2,[],"[[20, 25, ""restaurant-food""]]"
+dev,PMUL0912.json,4,"[[14, 21, ""restaurant-food""]]","[[14, 21, ""restaurant-food""]]"
+dev,MUL0622.json,2,[],[]
+dev,MUL0622.json,4,[],[]
+dev,MUL0622.json,6,[],[]
+dev,MUL0622.json,8,[],[]
+dev,MUL2612.json,6,[],[]
+dev,MUL2612.json,8,[],[]
+dev,MUL2612.json,10,[],[]
+dev,MUL2612.json,12,[],[]
+dev,MUL2612.json,14,[],[]
+dev,MUL2277.json,6,[],[]
+dev,MUL2277.json,10,[],[]
+dev,MUL2277.json,12,[],[]
+dev,MUL2016.json,2,[],[]
+dev,MUL2016.json,4,[],[]
+dev,MUL2016.json,8,[],[]
+dev,MUL2016.json,10,[],[]
+dev,MUL2016.json,14,[],[]
+dev,MUL2016.json,18,[],[]
+dev,MUL2016.json,20,[],[]
+dev,PMUL2894.json,0,"[[39, 66, ""hotel-name""]]","[[39, 66, ""hotel-name""]]"
+dev,PMUL2894.json,2,[],[]
+dev,SNG0900.json,0,[],[]
+dev,SNG0900.json,2,[],[]
+dev,SNG0900.json,4,[],[]
+dev,PMUL2504.json,0,"[[49, 84, ""hotel-name""]]","[[49, 71, ""hotel-name""]]"
+dev,PMUL2504.json,2,[],[]
+dev,PMUL3169.json,0,[],[]
+dev,PMUL3169.json,2,[],[]
+dev,PMUL3169.json,4,[],[]
+dev,PMUL3169.json,6,[],[]
+dev,MUL2351.json,2,[],[]
+dev,MUL2351.json,4,"[[57, 62, ""restaurant-booktime""]]","[[57, 62, ""restaurant-booktime""]]"
+dev,MUL2351.json,6,"[[12, 17, ""restaurant-booktime""]]","[[12, 17, ""restaurant-booktime""]]"
+dev,MUL1131.json,6,[],[]
+dev,MUL1131.json,8,[],[]
+dev,SNG1047.json,0,[],[]
+dev,SNG1047.json,2,[],[]
+dev,SNG1047.json,4,[],[]
+dev,SNG1047.json,6,[],[]
+dev,SNG1047.json,8,[],[]
+dev,SNG1047.json,10,[],[]
+dev,SNG1047.json,12,[],[]
+dev,PMUL4686.json,6,"[[87, 104, ""hotel-name""]]","[[87, 104, ""hotel-name""]]"
+dev,PMUL4686.json,8,[],[]
+dev,MUL0635.json,0,"[[20, 41, ""hotel-name""]]","[[20, 41, ""hotel-name""]]"
+dev,MUL0635.json,4,[],[]
+dev,MUL2526.json,8,[],[]
+dev,MUL2526.json,10,[],[]
+dev,MUL1160.json,4,"[[40, 67, ""hotel-name""]]","[[40, 67, ""hotel-name""]]"
+dev,MUL1160.json,6,[],[]
+dev,MUL0915.json,0,[],[]
+dev,SNG01297.json,0,[],[]
+dev,SNG01297.json,2,[],[]
+dev,SNG01297.json,4,[],[]
+dev,SNG01297.json,6,[],[]
+dev,SNG1011.json,0,[],[]
+dev,SNG1011.json,2,[],[]
+dev,SNG1011.json,4,[],[]
+dev,SNG1011.json,6,[],[]
+dev,MUL0625.json,2,[],[]
+dev,MUL0625.json,4,[],[]
+dev,MUL0625.json,6,[],"[[9, 23, ""hotel-name""]]"
+dev,MUL0663.json,6,"[[42, 56, ""hotel-name""]]","[[42, 56, ""hotel-name""]]"
+dev,PMUL0589.json,0,"[[28, 38, ""restaurant-name""]]","[[28, 38, ""restaurant-name""]]"
+dev,PMUL0589.json,2,[],[]
+dev,PMUL0589.json,4,"[[23, 28, ""restaurant-booktime""]]","[[23, 28, ""restaurant-booktime""]]"
+dev,PMUL0653.json,0,[],[]
+dev,PMUL0653.json,2,"[[24, 32, ""restaurant-food""]]","[[24, 32, ""restaurant-food""]]"
+dev,PMUL0653.json,4,"[[32, 47, ""restaurant-food""]]","[[32, 47, ""restaurant-food""]]"
+dev,PMUL0653.json,6,[],[]
+dev,PMUL0653.json,8,[],[]
+dev,PMUL0653.json,10,[],[]
+dev,PMUL3702.json,6,[],[]
+dev,PMUL3735.json,4,[],[]
+dev,PMUL3735.json,6,[],[]
+dev,PMUL3735.json,8,[],[]
+dev,PMUL3244.json,0,[],[]
+dev,PMUL3244.json,2,[],[]
+dev,PMUL3244.json,4,[],[]
+dev,SNG0603.json,0,[],[]
+dev,SNG0603.json,2,"[[5, 15, ""restaurant-food""]]","[[5, 15, ""restaurant-food""]]"
+dev,SNG0603.json,4,"[[25, 31, ""restaurant-name""], [61, 66, ""restaurant-booktime""]]","[[25, 31, ""restaurant-name""], [61, 66, ""restaurant-booktime""]]"
+dev,SNG0603.json,6,"[[39, 44, ""restaurant-booktime""]]","[[39, 44, ""restaurant-booktime""]]"
+dev,PMUL1968.json,10,"[[66, 83, ""hotel-name""]]","[[66, 83, ""hotel-name""]]"
+dev,PMUL1968.json,12,[],[]
+dev,MUL0675.json,2,[],[]
+dev,MUL0675.json,4,[],[]
+dev,MUL0681.json,8,"[[56, 66, ""hotel-name""]]","[[56, 66, ""hotel-name""]]"
+dev,MUL0681.json,10,[],"[[39, 49, ""hotel-name""]]"
+dev,MUL0681.json,18,[],"[[78, 88, ""hotel-name""]]"
+dev,PMUL1322.json,14,[],[]
+dev,SNG0891.json,0,[],[]
+dev,SNG0891.json,2,[],[]
+dev,SNG0891.json,4,[],[]
+dev,MUL1292.json,0,"[[57, 69, ""hotel-name""]]","[[57, 69, ""hotel-name""]]"
+dev,MUL1292.json,2,[],[]
+dev,MUL1292.json,4,[],[]
+dev,MUL1292.json,6,[],[]
+dev,MUL1292.json,8,"[[37, 42, ""restaurant-booktime""]]","[[37, 42, ""restaurant-booktime""]]"
+dev,MUL1292.json,10,"[[24, 29, ""restaurant-booktime""]]","[[24, 29, ""restaurant-booktime""]]"
+dev,MUL1292.json,12,[],[]
+dev,PMUL0512.json,6,"[[42, 48, ""restaurant-food""]]","[[42, 48, ""restaurant-food""]]"
+dev,PMUL0512.json,8,[],[]
+dev,PMUL3456.json,0,[],[]
+dev,PMUL3456.json,2,[],[]
+dev,PMUL3456.json,4,[],[]
+dev,PMUL4939.json,0,"[[34, 47, ""hotel-name""]]","[[34, 47, ""hotel-name""]]"
+dev,PMUL4939.json,2,[],[]
+dev,PMUL4939.json,6,[],[]
+dev,PMUL4939.json,8,[],[]
+dev,MUL1341.json,0,"[[22, 29, ""restaurant-food""]]","[[22, 29, ""restaurant-food""]]"
+dev,MUL1341.json,2,[],[]
+dev,MUL1341.json,4,"[[42, 57, ""hotel-name""]]","[[42, 57, ""hotel-name""]]"
+dev,MUL1341.json,6,[],[]
+dev,PMUL0294.json,0,[],[]
+dev,PMUL0294.json,4,[],[]
+dev,PMUL0294.json,6,[],[]
+dev,PMUL0294.json,8,[],[]
+dev,PMUL0294.json,10,[],[]
+dev,PMUL0294.json,14,[],[]
+dev,PMUL0294.json,18,"[[113, 118, ""restaurant-booktime""]]","[[113, 118, ""restaurant-booktime""]]"
+dev,MUL2282.json,0,[],[]
+dev,MUL2282.json,2,[],[]
+dev,MUL2282.json,4,[],[]
+dev,MUL2013.json,10,[],[]
+dev,MUL2013.json,12,"[[19, 45, ""hotel-name""]]","[[19, 45, ""hotel-name""]]"
+dev,MUL2013.json,14,[],[]
+dev,PMUL0716.json,16,[],[]
+dev,PMUL0716.json,18,"[[21, 28, ""restaurant-food""]]","[[21, 28, ""restaurant-food""]]"
+dev,PMUL0716.json,20,[],"[[0, 5, ""restaurant-name""]]"
+dev,MUL0637.json,0,"[[35, 60, ""hotel-name""]]","[[35, 60, ""hotel-name""]]"
+dev,MUL0637.json,4,[],[]
+dev,PMUL0743.json,0,"[[21, 33, ""restaurant-name""]]","[[21, 33, ""restaurant-name""]]"
+dev,PMUL0743.json,2,[],[]
+dev,PMUL3362.json,0,"[[40, 46, ""restaurant-food""]]","[[40, 46, ""restaurant-food""]]"
+dev,PMUL3362.json,2,"[[73, 78, ""restaurant-booktime""]]","[[73, 78, ""restaurant-booktime""]]"
+dev,PMUL3362.json,4,[],[]
+dev,PMUL0984.json,8,"[[0, 7, ""restaurant-food""]]","[[0, 7, ""restaurant-food""]]"
+dev,PMUL0984.json,10,"[[36, 41, ""restaurant-booktime""]]","[[36, 41, ""restaurant-booktime""]]"
+dev,MUL2251.json,2,[],[]
+dev,MUL2251.json,4,[],[]
+dev,MUL2251.json,6,[],[]
+dev,MUL1673.json,0,"[[55, 61, ""restaurant-food""]]","[[55, 61, ""restaurant-food""]]"
+dev,MUL1673.json,2,[],[]
+dev,MUL1673.json,4,"[[75, 81, ""restaurant-food""]]","[[75, 81, ""restaurant-food""]]"
+dev,PMUL3002.json,0,[],[]
+dev,PMUL3002.json,2,[],[]
+dev,PMUL2255.json,8,"[[68, 73, ""restaurant-booktime""]]","[[68, 73, ""restaurant-booktime""]]"
+dev,PMUL0605.json,6,"[[52, 58, ""restaurant-name""]]","[[52, 58, ""restaurant-name""]]"
+dev,MUL2041.json,12,[],[]
+dev,MUL2041.json,14,[],[]
+dev,PMUL0575.json,0,"[[36, 42, ""restaurant-name""]]","[[36, 54, ""restaurant-name""]]"
+dev,PMUL0575.json,2,"[[39, 44, ""restaurant-booktime""]]","[[39, 44, ""restaurant-booktime""]]"
+dev,PMUL2863.json,8,[],[]
+dev,PMUL2863.json,10,[],[]
+dev,PMUL0936.json,10,"[[34, 40, ""restaurant-food""]]","[[34, 40, ""restaurant-food""]]"
+dev,PMUL0936.json,12,"[[57, 62, ""restaurant-booktime""]]","[[57, 62, ""restaurant-booktime""]]"
+dev,MUL1381.json,0,"[[29, 35, ""restaurant-food""]]","[[29, 35, ""restaurant-food""]]"
+dev,MUL1381.json,2,[],[]
+dev,MUL1381.json,4,"[[73, 82, ""hotel-name""]]","[[73, 82, ""hotel-name""]]"
+dev,MUL1381.json,6,[],[]
+dev,MUL1381.json,8,[],[]
+dev,PMUL0025.json,2,"[[13, 17, ""restaurant-food""]]","[[13, 17, ""restaurant-food""]]"
+dev,PMUL0025.json,6,[],[]
+dev,PMUL0025.json,8,[],[]
+dev,MUL2111.json,6,[],[]
+dev,MUL2111.json,8,[],[]
+dev,MUL2111.json,10,[],[]
+dev,PMUL2711.json,0,[],[]
+dev,PMUL2711.json,2,[],[]
+dev,PMUL2711.json,4,[],[]
+dev,PMUL2711.json,6,[],[]
+dev,PMUL2711.json,10,[],[]
+dev,PMUL2711.json,12,[],[]
+dev,PMUL2021.json,0,"[[35, 41, ""restaurant-name""]]","[[35, 41, ""restaurant-name""]]"
+dev,PMUL2021.json,2,[],"[[31, 37, ""restaurant-name""]]"
+dev,PMUL0356.json,0,"[[18, 40, ""restaurant-name""]]","[[18, 40, ""restaurant-name""]]"
+dev,PMUL0356.json,4,[],[]
+dev,PMUL0356.json,6,[],[]
+dev,PMUL0356.json,8,[],[]
+dev,PMUL0356.json,12,[],[]
+dev,SNG0494.json,0,[],[]
+dev,SNG0494.json,2,[],[]
+dev,SNG0494.json,4,"[[20, 25, ""restaurant-booktime""]]","[[20, 25, ""restaurant-booktime""]]"
+dev,SNG0494.json,6,[],[]
+dev,PMUL3888.json,0,[],[]
+dev,PMUL3888.json,2,[],[]
+dev,PMUL3888.json,4,[],[]
+dev,PMUL3888.json,10,"[[10, 16, ""restaurant-food""]]","[[10, 16, ""restaurant-food""]]"
+dev,PMUL3888.json,12,[],[]
+dev,PMUL3888.json,14,[],[]
+dev,MUL1463.json,2,"[[55, 70, ""restaurant-food""]]","[[55, 70, ""restaurant-food""]]"
+dev,MUL1463.json,4,[],[]
+dev,MUL1463.json,6,"[[58, 63, ""restaurant-booktime""]]","[[58, 63, ""restaurant-booktime""]]"
+dev,MUL1463.json,8,"[[26, 31, ""restaurant-booktime""]]","[[26, 31, ""restaurant-booktime""]]"
+dev,MUL0065.json,0,[],[]
+dev,MUL0065.json,4,[],[]
+dev,MUL0065.json,6,[],[]
+dev,MUL0065.json,8,[],[]
+dev,MUL0065.json,12,[],[]
+dev,PMUL2204.json,6,[],[]
+dev,PMUL2204.json,8,[],[]
+dev,MUL0878.json,0,"[[41, 50, ""restaurant-food""]]","[[41, 50, ""restaurant-food""]]"
+dev,MUL0878.json,4,"[[30, 47, ""restaurant-name""], [59, 64, ""restaurant-booktime""]]","[[30, 47, ""restaurant-name""], [59, 64, ""restaurant-booktime""]]"
+dev,MUL2389.json,0,"[[74, 81, ""restaurant-food""]]","[[74, 81, ""restaurant-food""]]"
+dev,MUL2389.json,4,"[[36, 41, ""restaurant-booktime""]]","[[36, 41, ""restaurant-booktime""]]"
+dev,MUL2389.json,6,"[[19, 24, ""restaurant-booktime""]]","[[19, 24, ""restaurant-booktime""]]"
+dev,PMUL1557.json,8,[],[]
+dev,PMUL1557.json,10,[],[]
+dev,PMUL1557.json,12,[],[]
+dev,PMUL1557.json,14,"[[3, 16, ""hotel-name""]]","[[3, 16, ""hotel-name""]]"
+dev,PMUL1557.json,16,[],[]
+dev,MUL1368.json,0,"[[43, 68, ""hotel-name""]]","[[43, 68, ""hotel-name""]]"
+dev,MUL1368.json,4,"[[40, 48, ""restaurant-name""]]","[[40, 48, ""restaurant-name""]]"
+dev,MUL1368.json,6,"[[148, 153, ""restaurant-booktime""]]","[[148, 153, ""restaurant-booktime""]]"
+dev,PMUL3434.json,0,[],[]
+dev,PMUL3434.json,2,[],[]
+dev,PMUL3434.json,4,[],[]
+dev,PMUL3072.json,2,[],[]
+dev,PMUL3072.json,4,[],[]
+dev,PMUL3072.json,10,[],[]
+dev,SNG0934.json,0,[],[]
+dev,SNG0934.json,2,[],[]
+dev,SNG0934.json,4,[],[]
+dev,SNG0934.json,6,[],[]
+dev,SNG0934.json,8,[],[]
+dev,MUL2640.json,8,"[[42, 56, ""hotel-name""]]","[[42, 56, ""hotel-name""]]"
+dev,MUL2640.json,10,[],[]
+dev,MUL2640.json,12,[],[]
+dev,PMUL2320.json,6,"[[106, 113, ""restaurant-food""]]","[[106, 113, ""restaurant-food""]]"
+dev,PMUL4853.json,0,[],[]
+dev,PMUL4853.json,2,[],[]
+dev,PMUL4853.json,4,[],[]
+dev,PMUL4853.json,6,[],[]
+dev,MUL0107.json,4,[],[]
+dev,PMUL4287.json,6,"[[49, 62, ""restaurant-name""]]","[[49, 62, ""restaurant-name""]]"
+dev,PMUL4287.json,8,[],[]
+dev,PMUL4482.json,4,[],[]
+dev,PMUL4482.json,6,[],[]
+dev,PMUL4482.json,8,[],[]
+dev,PMUL4482.json,10,[],[]
+dev,MUL0219.json,2,"[[40, 46, ""restaurant-food""]]","[[40, 46, ""restaurant-food""]]"
+dev,MUL0219.json,6,"[[51, 56, ""restaurant-booktime""]]","[[51, 56, ""restaurant-booktime""]]"
+dev,PMUL3466.json,2,[],[]
+dev,PMUL3466.json,4,[],[]
+dev,PMUL3466.json,6,"[[40, 54, ""hotel-name""]]","[[40, 54, ""hotel-name""]]"
+dev,PMUL3466.json,8,[],[]
+dev,PMUL3466.json,10,"[[20, 26, ""restaurant-food""]]","[[20, 26, ""restaurant-food""]]"
+dev,PMUL3466.json,14,"[[0, 11, ""restaurant-name""], [62, 67, ""restaurant-booktime""]]","[[0, 11, ""restaurant-name""], [62, 67, ""restaurant-booktime""]]"
+dev,MUL2173.json,0,[],[]
+dev,MUL2173.json,6,"[[49, 54, ""hotel-name""]]","[[49, 54, ""hotel-name""]]"
+dev,MUL2082.json,0,[],[]
+dev,MUL2082.json,2,[],[]
+dev,MUL2082.json,4,[],[]
+dev,MUL2082.json,6,[],[]
+dev,MUL2082.json,8,[],[]
+dev,MUL2082.json,10,[],[]
+dev,MUL2082.json,12,[],[]
+dev,PMUL0010.json,8,[],[]
+dev,PMUL0010.json,12,[],[]
+dev,PMUL0010.json,18,[],[]
+dev,MUL0386.json,2,[],[]
+dev,MUL2096.json,0,[],[]
+dev,MUL2096.json,2,[],[]
+dev,MUL2096.json,4,[],[]
+dev,MUL2096.json,6,[],[]
+dev,MUL1564.json,6,"[[54, 61, ""restaurant-food""]]","[[54, 61, ""restaurant-food""]]"
+dev,MUL1564.json,8,[],[]
+dev,MUL1564.json,10,"[[22, 27, ""restaurant-booktime""]]","[[22, 27, ""restaurant-booktime""]]"
+dev,MUL1564.json,12,[],[]
+dev,PMUL3384.json,6,"[[45, 57, ""hotel-name""]]","[[45, 57, ""hotel-name""]]"
+dev,PMUL3384.json,8,[],"[[121, 133, ""hotel-name""]]"
+dev,PMUL0596.json,0,[],"[[57, 68, ""restaurant-food""]]"
+dev,PMUL0596.json,2,[],[]
+dev,PMUL0596.json,6,"[[17, 24, ""restaurant-food""]]","[[17, 24, ""restaurant-food""]]"
+dev,PMUL0596.json,8,"[[41, 46, ""restaurant-booktime""]]","[[41, 46, ""restaurant-booktime""]]"
+dev,PMUL0596.json,10,[],[]
+dev,PMUL4588.json,0,"[[85, 92, ""restaurant-food""]]","[[85, 92, ""restaurant-food""]]"
+dev,PMUL4588.json,2,"[[17, 22, ""restaurant-booktime""]]","[[17, 22, ""restaurant-booktime""]]"
+dev,PMUL0622.json,8,"[[42, 55, ""restaurant-name""]]","[[42, 55, ""restaurant-name""]]"
+dev,SNG0845.json,0,[],[]
+dev,SNG0845.json,2,[],[]
+dev,SNG0845.json,4,[],[]
+dev,SNG0845.json,6,[],[]
+dev,PMUL2421.json,0,"[[34, 41, ""restaurant-food""]]","[[34, 41, ""restaurant-food""]]"
+dev,PMUL2421.json,2,"[[21, 28, ""restaurant-food""]]","[[21, 28, ""restaurant-food""]]"
+dev,PMUL2421.json,4,[],[]
+dev,PMUL2421.json,6,"[[51, 56, ""restaurant-booktime""]]","[[51, 56, ""restaurant-booktime""]]"
+dev,MUL0959.json,6,[],"[[44, 58, ""restaurant-name""]]"
+dev,MUL0959.json,8,[],[]
+dev,MUL0959.json,10,[],[]
+dev,SNG0883.json,0,[],[]
+dev,SNG0883.json,4,[],[]
+dev,SNG0883.json,6,[],[]
+dev,SNG0883.json,8,[],[]
+dev,SNG0883.json,10,[],[]
+dev,SNG01235.json,0,"[[54, 67, ""restaurant-food""]]","[[54, 67, ""restaurant-food""]]"
+dev,SNG01235.json,2,[],"[[56, 69, ""restaurant-food""]]"
+dev,SNG01235.json,4,"[[50, 56, ""restaurant-food""]]","[[50, 56, ""restaurant-food""]]"
+dev,SNG01235.json,6,"[[45, 50, ""restaurant-booktime""]]","[[45, 50, ""restaurant-booktime""]]"
+dev,SNG01235.json,8,"[[29, 34, ""restaurant-booktime""]]","[[29, 34, ""restaurant-booktime""]]"
+dev,PMUL1791.json,8,[],[]
+dev,PMUL1791.json,10,[],[]
+dev,PMUL1791.json,12,[],[]
+dev,PMUL1791.json,14,[],[]
+dev,PMUL1791.json,16,[],[]
+dev,PMUL1791.json,18,[],[]
+dev,PMUL3835.json,0,"[[67, 74, ""restaurant-food""]]","[[67, 74, ""restaurant-food""]]"
+dev,PMUL3835.json,2,"[[11, 17, ""restaurant-food""]]","[[11, 17, ""restaurant-food""]]"
+dev,PMUL3835.json,4,"[[45, 57, ""restaurant-name""]]","[[45, 57, ""restaurant-name""]]"
+dev,PMUL3835.json,6,"[[15, 20, ""restaurant-booktime""]]","[[15, 20, ""restaurant-booktime""]]"
+dev,MUL2467.json,8,"[[22, 28, ""restaurant-food""]]","[[22, 28, ""restaurant-food""]]"
+dev,MUL2467.json,10,[],"[[38, 50, ""restaurant-name""]]"
+dev,MUL1288.json,0,[],[]
+dev,MUL1288.json,4,[],[]
+dev,MUL1288.json,6,"[[30, 36, ""restaurant-food""]]","[[30, 36, ""restaurant-food""]]"
+dev,MUL1288.json,10,[],[]
+dev,MUL1288.json,12,"[[35, 40, ""restaurant-booktime""]]","[[35, 40, ""restaurant-booktime""]]"
+dev,PMUL2386.json,6,"[[89, 96, ""restaurant-food""]]","[[89, 96, ""restaurant-food""]]"
+dev,PMUL2386.json,8,[],[]
+dev,PMUL2386.json,10,"[[34, 39, ""restaurant-booktime""]]","[[34, 39, ""restaurant-booktime""]]"
+dev,SNG0896.json,0,[],[]
+dev,SNG0896.json,2,[],[]
+dev,SNG0896.json,4,[],[]
+dev,SNG0896.json,6,[],[]
+dev,SNG0896.json,8,[],"[[35, 47, ""hotel-name""]]"
+dev,PMUL3554.json,4,[],[]
+dev,PMUL3554.json,6,[],[]
+dev,PMUL3554.json,10,"[[39, 45, ""hotel-name""]]",[]
+dev,PMUL3554.json,12,[],[]
+dev,PMUL3554.json,14,[],[]
+dev,SNG0942.json,0,[],[]
+dev,SNG0942.json,2,[],[]
+dev,SNG0942.json,4,[],[]
+dev,SNG0942.json,6,[],"[[15, 34, ""hotel-name""]]"
+dev,PMUL1684.json,0,"[[76, 95, ""hotel-name""]]","[[76, 95, ""hotel-name""]]"
+dev,PMUL1684.json,2,[],[]
+dev,PMUL1684.json,4,[],[]
+dev,PMUL1892.json,6,"[[82, 88, ""hotel-name""]]","[[82, 88, ""hotel-name""]]"
+dev,PMUL1892.json,8,[],[]
+dev,PMUL1892.json,12,[],[]
+dev,PMUL1892.json,14,[],[]
+dev,PMUL0289.json,0,[],[]
+dev,PMUL0289.json,2,"[[14, 20, ""restaurant-food""]]","[[14, 20, ""restaurant-food""], [44, 50, ""restaurant-food""]]"
+dev,PMUL0289.json,4,"[[44, 51, ""restaurant-food""]]","[[44, 51, ""restaurant-food""]]"
+dev,PMUL0289.json,6,[],[]
+dev,PMUL0289.json,8,[],[]
+dev,PMUL0289.json,10,"[[44, 47, ""restaurant-booktime""]]",[]
+dev,PMUL0289.json,12,[],[]
+dev,PMUL0289.json,14,"[[48, 54, ""hotel-name""]]","[[48, 54, ""hotel-name""]]"
+dev,PMUL0289.json,16,[],[]
+dev,PMUL0289.json,18,[],[]
+dev,MUL2065.json,2,[],[]
+dev,MUL2065.json,4,[],[]
+dev,MUL2065.json,6,[],[]
+dev,SNG0996.json,0,"[[31, 63, ""hotel-name""]]","[[31, 63, ""hotel-name""]]"
+dev,MUL2083.json,0,"[[60, 75, ""hotel-name""]]","[[60, 75, ""hotel-name""]]"
+dev,MUL2083.json,2,[],[]
+dev,PMUL2314.json,0,"[[56, 73, ""restaurant-food""]]","[[56, 73, ""restaurant-food""]]"
+dev,PMUL2314.json,2,[],[]
+dev,PMUL2314.json,4,"[[26, 34, ""restaurant-food""]]","[[26, 34, ""restaurant-food""]]"
+dev,PMUL2314.json,6,"[[48, 53, ""restaurant-booktime""]]","[[48, 53, ""restaurant-booktime""]]"
+dev,PMUL2314.json,8,[],[]
+dev,SNG1023.json,0,[],[]
+dev,SNG1023.json,2,[],[]
+dev,SNG1023.json,4,[],[]
+dev,MUL2690.json,6,[],[]
+dev,MUL2690.json,8,[],[]
+dev,MUL2690.json,10,[],[]
+dev,PMUL3332.json,0,"[[21, 35, ""hotel-name""]]","[[21, 35, ""hotel-name""]]"
+dev,PMUL3332.json,2,[],[]
+dev,PMUL3332.json,4,[],[]
+dev,PMUL2428.json,0,[],[]
+dev,PMUL3537.json,8,[],[]
+dev,PMUL3537.json,10,[],[]
+dev,PMUL3537.json,12,[],[]
+dev,PMUL3537.json,14,[],[]
+dev,PMUL3537.json,16,[],[]
+dev,PMUL3537.json,18,[],[]
+dev,PMUL3537.json,20,[],[]
+dev,PMUL2762.json,6,[],[]
+dev,PMUL2762.json,10,[],[]
+dev,PMUL2762.json,12,[],[]
+dev,PMUL2762.json,14,[],[]
+dev,PMUL2762.json,16,[],[]
+dev,PMUL2762.json,18,[],[]
+dev,MUL1221.json,0,[],[]
+dev,MUL1221.json,2,"[[18, 23, ""restaurant-food""]]","[[18, 23, ""restaurant-food""]]"
+dev,MUL1221.json,4,"[[34, 41, ""restaurant-food""]]","[[34, 41, ""restaurant-food""]]"
+dev,MUL1221.json,6,[],[]
+dev,MUL1221.json,8,[],[]
+dev,MUL1221.json,10,[],[]
+dev,MUL1221.json,12,[],[]
+dev,MUL1221.json,14,[],[]
+dev,MUL1221.json,16,[],[]
+dev,MUL1221.json,18,[],[]
+dev,MUL1221.json,20,[],[]
+dev,MUL1221.json,22,[],[]
+dev,MUL0719.json,0,[],[]
+dev,MUL0719.json,4,[],[]
+dev,MUL0719.json,6,[],[]
+dev,PMUL0717.json,6,"[[34, 41, ""restaurant-food""]]","[[34, 41, ""restaurant-food""]]"
+dev,PMUL0717.json,8,[],[]
+dev,PMUL0717.json,10,[],[]
+dev,PMUL0400.json,0,[],[]
+dev,PMUL0400.json,2,[],[]
+dev,PMUL0400.json,10,"[[45, 63, ""restaurant-name""]]","[[45, 63, ""restaurant-name""]]"
+dev,PMUL0874.json,2,"[[33, 42, ""restaurant-food""]]","[[33, 42, ""restaurant-food""]]"
+dev,PMUL0874.json,4,"[[26, 32, ""restaurant-food""]]","[[26, 32, ""restaurant-food""]]"
+dev,PMUL0874.json,6,[],[]
+dev,PMUL0874.json,8,[],[]
+dev,PMUL1683.json,6,[],[]
+dev,PMUL1683.json,8,[],[]
+dev,PMUL1683.json,10,[],[]
+dev,MUL0713.json,6,"[[26, 50, ""hotel-name""]]","[[26, 50, ""hotel-name""]]"
+dev,SNG0650.json,0,"[[34, 41, ""restaurant-food""]]","[[34, 41, ""restaurant-food""]]"
+dev,SNG0650.json,2,[],[]
+dev,SNG0650.json,4,[],[]
+dev,SNG0542.json,0,"[[67, 75, ""restaurant-food""]]","[[67, 75, ""restaurant-food""]]"
+dev,SNG0542.json,2,[],"[[14, 22, ""restaurant-food""]]"
+dev,SNG0542.json,4,"[[37, 44, ""restaurant-food""]]","[[37, 44, ""restaurant-food""]]"
+dev,SNG0542.json,6,[],[]
+dev,SNG0542.json,10,[],[]
+dev,SNG0913.json,0,[],[]
+dev,SNG0913.json,2,[],[]
+dev,SNG0913.json,4,[],[]
+dev,SNG0913.json,6,[],[]
+dev,SNG0913.json,8,[],[]
+dev,SNG0913.json,10,[],[]
+dev,SNG0913.json,12,[],[]
+dev,MUL0338.json,0,[],[]
+dev,MUL0338.json,2,"[[68, 73, ""restaurant-booktime""]]","[[68, 73, ""restaurant-booktime""]]"
+dev,MUL0338.json,4,"[[10, 15, ""restaurant-booktime""]]","[[10, 15, ""restaurant-booktime""]]"
+dev,PMUL3645.json,6,[],[]
+dev,PMUL3645.json,10,[],[]
+dev,SNG0937.json,0,[],[]
+dev,SNG0937.json,2,[],[]
+dev,SNG0937.json,4,[],[]
+dev,SNG0937.json,6,[],[]
+dev,SNG0937.json,8,[],[]
+dev,SNG0937.json,10,[],[]
+dev,SNG0937.json,14,[],[]
+dev,SNG0751.json,0,[],[]
+dev,SNG0751.json,2,[],[]
+dev,SNG0751.json,4,[],[]
+dev,SNG0751.json,6,[],[]
+dev,SNG0751.json,10,[],[]
+dev,SNG0751.json,12,[],[]
+dev,PMUL2906.json,8,[],[]
+dev,PMUL2906.json,10,[],[]
+dev,PMUL2906.json,12,[],[]
+dev,MUL2330.json,0,"[[10, 19, ""restaurant-food""]]","[[10, 19, ""restaurant-food""]]"
+dev,MUL2330.json,2,"[[26, 33, ""restaurant-food""]]","[[26, 33, ""restaurant-food""]]"
+dev,MUL2330.json,4,[],[]
+dev,MUL2330.json,6,"[[48, 53, ""restaurant-booktime""]]","[[48, 53, ""restaurant-booktime""]]"
+dev,MUL2330.json,8,"[[79, 87, ""restaurant-name""]]","[[79, 87, ""restaurant-name""]]"
+dev,SNG01172.json,0,[],[]
+dev,SNG01172.json,2,"[[0, 7, ""restaurant-food""]]","[[0, 7, ""restaurant-food""]]"
+dev,SNG01172.json,4,[],[]
+dev,SNG01172.json,6,[],[]
+dev,SNG01172.json,8,"[[17, 24, ""restaurant-food""]]","[[17, 24, ""restaurant-food""]]"
+dev,SNG01172.json,10,"[[44, 49, ""restaurant-booktime""]]","[[44, 49, ""restaurant-booktime""]]"
+dev,SNG01172.json,12,"[[8, 13, ""restaurant-booktime""], [37, 46, ""restaurant-name""]]","[[8, 13, ""restaurant-booktime""]]"
+dev,MUL2263.json,8,"[[21, 48, ""hotel-name""]]","[[21, 48, ""hotel-name""]]"
+dev,MUL2263.json,12,[],[]
+dev,MUL1256.json,0,"[[31, 40, ""hotel-name""]]","[[31, 40, ""hotel-name""]]"
+dev,MUL1256.json,4,[],[]
+dev,MUL1256.json,6,"[[30, 36, ""restaurant-food""]]","[[30, 36, ""restaurant-food""]]"
+dev,MUL1256.json,8,[],[]
+dev,MUL1256.json,10,"[[46, 51, ""restaurant-booktime""]]","[[46, 51, ""restaurant-booktime""]]"
+dev,PMUL4864.json,0,[],[]
+dev,PMUL4864.json,2,[],[]
+dev,PMUL4864.json,4,[],[]
+dev,PMUL4864.json,6,[],[]
+dev,PMUL4864.json,8,[],[]
+dev,PMUL1879.json,8,[],[]
+dev,PMUL1879.json,10,[],[]
+dev,PMUL1879.json,12,[],[]
+dev,PMUL1879.json,14,[],[]
+dev,PMUL1879.json,16,[],[]
+dev,SNG0490.json,0,"[[45, 49, ""restaurant-food""]]","[[45, 49, ""restaurant-food""]]"
+dev,SNG0490.json,2,[],[]
+dev,SNG0490.json,4,[],[]
+dev,SNG0490.json,8,[],[]
+dev,MUL0657.json,8,[],[]
+dev,MUL0657.json,10,[],[]
+dev,PMUL2383.json,4,"[[47, 54, ""restaurant-food""]]","[[47, 54, ""restaurant-food""]]"
+dev,PMUL2383.json,6,"[[26, 32, ""restaurant-food""]]","[[26, 32, ""restaurant-food""]]"
+dev,PMUL0142.json,0,[],[]
+dev,PMUL0142.json,4,[],[]
+dev,PMUL0142.json,6,[],[]
+dev,PMUL0142.json,8,[],[]
+dev,PMUL0142.json,14,[],[]
+dev,PMUL0142.json,16,[],[]
+dev,PMUL2839.json,8,[],[]
+dev,PMUL2839.json,10,[],[]
+dev,PMUL0543.json,10,[],[]
+dev,SNG01626.json,0,[],[]
+dev,SNG01626.json,2,[],[]
+dev,SNG01626.json,4,[],[]
+dev,SNG01626.json,6,[],[]
+dev,MUL2249.json,8,[],[]
+dev,MUL2249.json,10,[],[]
+dev,MUL2249.json,12,[],[]
+dev,PMUL1831.json,0,[],[]
+dev,PMUL1831.json,2,[],[]
+dev,PMUL1831.json,4,[],[]
+dev,PMUL4439.json,0,"[[37, 44, ""restaurant-food""]]","[[37, 44, ""restaurant-food""]]"
+dev,PMUL4439.json,6,[],[]
+dev,PMUL4439.json,8,"[[13, 27, ""restaurant-food""]]","[[13, 27, ""restaurant-food""]]"
+dev,PMUL4439.json,10,"[[59, 64, ""restaurant-booktime""]]","[[59, 64, ""restaurant-booktime""]]"
+dev,PMUL0835.json,6,[],[]
+dev,PMUL0835.json,8,"[[18, 28, ""restaurant-food""]]","[[18, 28, ""restaurant-food""]]"
+dev,PMUL0835.json,10,[],[]
+dev,PMUL0835.json,12,[],[]
+dev,PMUL0835.json,14,[],"[[29, 41, ""restaurant-name""]]"
+dev,MUL1025.json,0,[],[]
+dev,MUL1025.json,2,[],[]
+dev,MUL1025.json,4,[],[]
+dev,PMUL3665.json,0,[],[]
+dev,PMUL3665.json,2,[],[]
+dev,SNG0565.json,0,"[[34, 42, ""restaurant-food""]]","[[22, 33, ""restaurant-food""], [34, 42, ""restaurant-food""]]"
+dev,SNG0565.json,2,[],[]
+dev,SNG0565.json,8,[],[]
+dev,SNG0565.json,10,"[[44, 49, ""restaurant-booktime""]]","[[44, 49, ""restaurant-booktime""]]"
+dev,SNG0565.json,12,"[[22, 29, ""restaurant-food""]]","[[22, 29, ""restaurant-food""]]"
+dev,SNG0565.json,14,"[[25, 30, ""restaurant-booktime""]]","[[25, 30, ""restaurant-booktime""]]"
+dev,SNG0565.json,16,[],[]
+dev,PMUL2350.json,6,"[[26, 34, ""restaurant-food""]]","[[26, 34, ""restaurant-food""]]"
+dev,PMUL2350.json,8,"[[10, 16, ""restaurant-food""]]","[[10, 16, ""restaurant-food""]]"
+dev,PMUL2350.json,10,[],[]
+dev,PMUL2350.json,12,"[[11, 16, ""restaurant-booktime""]]","[[11, 16, ""restaurant-booktime""]]"
+dev,PMUL3405.json,0,[],[]
+dev,MUL0287.json,2,[],[]
+dev,SNG01630.json,8,[],[]
+dev,MUL0135.json,0,[],[]
+dev,MUL0135.json,2,"[[22, 32, ""restaurant-food""]]","[[22, 32, ""restaurant-food""]]"
+dev,MUL0135.json,4,[],[]
+dev,MUL0135.json,6,[],[]
+dev,MUL0135.json,8,[],[]
+dev,MUL0135.json,10,[],[]
+dev,MUL0135.json,12,[],"[[34, 52, ""hotel-name""]]"
+dev,PMUL3485.json,6,[],[]
+dev,PMUL3485.json,8,[],[]
+dev,PMUL3485.json,10,"[[8, 15, ""restaurant-food""]]","[[8, 15, ""restaurant-food""]]"
+dev,PMUL0697.json,0,[],[]
+dev,PMUL0697.json,2,[],[]
+dev,PMUL0697.json,4,[],[]
+dev,PMUL3396.json,0,[],[]
+dev,PMUL3396.json,4,[],[]
+dev,PMUL3017.json,0,[],[]
+dev,PMUL3017.json,2,[],[]
+dev,PMUL3017.json,4,[],[]
+dev,PMUL3017.json,6,[],[]
+dev,PMUL1518.json,6,[],[]
+dev,PMUL1518.json,10,[],[]
+dev,PMUL1518.json,12,[],[]
+dev,PMUL4276.json,0,"[[53, 66, ""hotel-name""]]","[[53, 66, ""hotel-name""]]"
+dev,PMUL4276.json,2,[],[]
+dev,PMUL0348.json,0,[],[]
+dev,PMUL0348.json,2,"[[13, 21, ""restaurant-name""]]",[]
+dev,PMUL0348.json,4,[],[]
+dev,PMUL0348.json,8,[],[]
+dev,PMUL0348.json,10,[],[]
+dev,PMUL4109.json,4,[],[]
+dev,PMUL4109.json,6,[],[]
+dev,PMUL4109.json,8,[],[]
+dev,PMUL4109.json,10,[],[]
+dev,MUL0154.json,8,"[[4, 31, ""hotel-name""]]","[[4, 31, ""hotel-name""]]"
+dev,MUL0154.json,10,[],[]
+dev,MUL1227.json,0,[],[]
+dev,MUL1227.json,2,[],[]
+dev,MUL1227.json,8,[],[]
+dev,MUL1227.json,10,"[[40, 51, ""restaurant-name""]]","[[40, 51, ""restaurant-name""]]"
+dev,PMUL3363.json,6,"[[40, 65, ""hotel-name""]]","[[40, 65, ""hotel-name""]]"
+dev,PMUL3363.json,10,[],[]
+dev,SNG0829.json,0,[],[]
+dev,SNG0829.json,2,[],[]
+dev,SNG0829.json,4,[],[]
+dev,SNG0829.json,6,"[[4, 29, ""hotel-name""]]","[[4, 29, ""hotel-name""]]"
+dev,PMUL2623.json,0,[],[]
+dev,PMUL2623.json,2,"[[16, 37, ""hotel-name""]]","[[16, 37, ""hotel-name""]]"
+dev,PMUL2623.json,4,[],[]
+dev,PMUL2623.json,6,[],[]
+dev,PMUL1795.json,0,[],[]
+dev,PMUL1795.json,2,[],[]
+dev,PMUL3464.json,0,"[[25, 31, ""restaurant-food""]]","[[25, 31, ""restaurant-food""]]"
+dev,PMUL3464.json,2,"[[36, 49, ""restaurant-food""]]","[[36, 49, ""restaurant-food""]]"
+dev,PMUL3464.json,4,"[[43, 49, ""restaurant-name""]]","[[43, 49, ""restaurant-name""]]"
+dev,MUL1360.json,4,[],[]
+dev,MUL1360.json,8,[],[]
+dev,MUL0839.json,4,"[[43, 47, ""restaurant-food""]]","[[43, 47, ""restaurant-food""]]"
+dev,MUL0603.json,6,"[[62, 76, ""hotel-name""]]","[[62, 76, ""hotel-name""]]"
+dev,MUL0603.json,10,[],[]
+dev,MUL0995.json,6,"[[9, 17, ""restaurant-food""]]","[[9, 17, ""restaurant-food""]]"
+dev,MUL0995.json,10,"[[57, 62, ""restaurant-booktime""]]","[[57, 62, ""restaurant-booktime""]]"
+dev,MUL1130.json,4,[],[]
+dev,MUL1130.json,6,[],[]
+dev,MUL1130.json,8,[],[]
+dev,MUL1130.json,10,[],[]
+dev,MUL1130.json,12,[],[]
+dev,MUL1130.json,14,[],[]
+dev,PMUL3634.json,0,[],[]
+dev,PMUL3634.json,2,"[[21, 36, ""restaurant-food""]]","[[21, 36, ""restaurant-food""]]"
+dev,PMUL3634.json,4,"[[16, 23, ""restaurant-food""]]","[[16, 23, ""restaurant-food""]]"
+dev,PMUL3634.json,8,"[[26, 31, ""restaurant-booktime""]]","[[26, 31, ""restaurant-booktime""]]"
+dev,SNG0893.json,0,[],[]
+dev,SNG0893.json,2,[],[]
+dev,SNG0893.json,4,[],[]
+dev,MUL1651.json,6,[],[]
+dev,MUL1651.json,8,"[[26, 35, ""restaurant-food""]]","[[26, 35, ""restaurant-food""]]"
+dev,MUL1651.json,10,[],"[[50, 59, ""restaurant-food""]]"
+dev,MUL1651.json,12,"[[27, 34, ""restaurant-food""]]","[[27, 34, ""restaurant-food""]]"
+dev,MUL1651.json,14,"[[74, 79, ""restaurant-booktime""]]","[[74, 79, ""restaurant-booktime""]]"
+dev,MUL1651.json,16,"[[4, 8, ""restaurant-booktime""], [46, 58, ""restaurant-name""]]","[[46, 58, ""restaurant-name""]]"
+dev,MUL1651.json,18,[],"[[17, 24, ""restaurant-food""]]"
+dev,MUL1651.json,20,[],[]
+dev,PMUL3695.json,8,[],[]
+dev,PMUL3695.json,10,[],[]
+dev,PMUL3695.json,12,[],[]
+dev,PMUL3695.json,14,[],[]
+dev,PMUL3695.json,16,[],[]
+dev,PMUL3695.json,18,[],[]
+dev,PMUL3695.json,20,[],[]
+dev,PMUL3695.json,22,[],[]
+dev,MUL0745.json,0,[],[]
+dev,MUL0745.json,2,[],[]
+dev,MUL0745.json,4,[],[]
+dev,PMUL1771.json,2,"[[42, 51, ""hotel-name""]]","[[42, 51, ""hotel-name""]]"
+dev,PMUL1771.json,4,[],[]
+dev,PMUL4053.json,0,"[[18, 25, ""restaurant-food""]]","[[18, 25, ""restaurant-food""]]"
+dev,PMUL4053.json,2,[],[]
+dev,SNG0554.json,0,"[[30, 36, ""restaurant-food""]]","[[30, 36, ""restaurant-food""]]"
+dev,SNG0554.json,2,"[[26, 34, ""restaurant-food""]]","[[26, 34, ""restaurant-food""]]"
+dev,SNG0554.json,4,"[[67, 72, ""restaurant-booktime""]]","[[67, 72, ""restaurant-booktime""]]"
+dev,SNG0554.json,6,[],[]
+dev,MUL1492.json,0,"[[18, 24, ""restaurant-food""]]","[[18, 24, ""restaurant-food""]]"
+dev,MUL1492.json,2,"[[26, 34, ""restaurant-food""]]","[[26, 34, ""restaurant-food""]]"
+dev,MUL1492.json,4,[],[]
+dev,PMUL1747.json,2,[],[]
+dev,PMUL2792.json,0,[],[]
+dev,PMUL2792.json,4,[],[]
+dev,PMUL2792.json,6,[],[]
+dev,MUL0187.json,2,"[[15, 30, ""restaurant-name""]]","[[15, 28, ""restaurant-name""]]"
+dev,MUL0187.json,4,[],"[[25, 38, ""restaurant-name""]]"
+dev,MUL0187.json,14,[],[]
+dev,MUL0187.json,16,[],[]
+dev,PMUL3740.json,6,[],[]
+dev,PMUL3740.json,8,[],[]
+dev,PMUL3740.json,10,[],[]
+dev,PMUL3740.json,12,[],[]
+dev,PMUL3740.json,14,[],[]
+dev,PMUL3740.json,16,[],[]
+dev,PMUL3740.json,18,[],[]
+dev,MUL1487.json,6,"[[32, 46, ""restaurant-name""]]",[]
+dev,MUL1487.json,8,[],[]
+dev,MUL1487.json,12,[],[]
+dev,MUL1249.json,0,[],[]
+dev,MUL1249.json,2,"[[17, 37, ""restaurant-name""]]","[[17, 37, ""restaurant-name""]]"
+dev,MUL1249.json,4,"[[11, 16, ""restaurant-booktime""]]","[[11, 16, ""restaurant-booktime""]]"
+dev,MUL1249.json,6,"[[13, 18, ""restaurant-booktime""]]","[[13, 18, ""restaurant-booktime""]]"
+dev,MUL1249.json,8,[],[]
+dev,MUL1249.json,10,[],[]
+dev,MUL1249.json,12,[],"[[26, 35, ""hotel-name""]]"
+dev,MUL1249.json,14,[],[]
+dev,PMUL2841.json,10,"[[40, 54, ""hotel-name""]]","[[40, 54, ""hotel-name""]]"
+dev,PMUL2841.json,12,[],[]
+dev,PMUL4814.json,0,[],[]
+dev,PMUL4814.json,4,[],[]
+dev,MUL1457.json,0,"[[11, 18, ""restaurant-food""]]","[[11, 18, ""restaurant-food""]]"
+dev,MUL1457.json,2,[],[]
+dev,MUL1457.json,4,"[[14, 32, ""restaurant-name""]]","[[14, 32, ""restaurant-name""]]"
+dev,PMUL1712.json,10,[],[]
+dev,PMUL1712.json,12,[],[]
+dev,PMUL1712.json,14,[],[]
+dev,MUL2259.json,0,[],[]
+dev,MUL2259.json,2,[],[]
+dev,MUL2259.json,4,[],[]
+dev,MUL2259.json,6,[],[]
+dev,MUL2259.json,8,[],[]
+dev,MUL2259.json,10,[],[]
+dev,SNG0804.json,0,"[[35, 56, ""hotel-name""]]","[[35, 56, ""hotel-name""]]"
+dev,SNG0804.json,2,[],[]
+dev,SNG0804.json,4,[],[]
+dev,PMUL4332.json,2,[],[]
+dev,PMUL4332.json,6,[],[]
+dev,PMUL4332.json,8,"[[43, 57, ""restaurant-food""]]","[[43, 57, ""restaurant-food""]]"
+dev,PMUL4332.json,12,[],[]
+dev,MUL1540.json,6,"[[29, 36, ""restaurant-food""]]","[[29, 36, ""restaurant-food""]]"
+dev,MUL1540.json,8,"[[64, 69, ""restaurant-booktime""]]","[[64, 69, ""restaurant-booktime""]]"
+dev,MUL2638.json,6,[],[]
+dev,MUL2638.json,8,[],[]
+dev,MUL2638.json,10,[],[]
+dev,PMUL0555.json,2,[],[]
+dev,MUL2341.json,0,"[[69, 77, ""restaurant-name""]]","[[69, 77, ""restaurant-name""]]"
+dev,MUL2341.json,2,[],[]
+dev,PMUL3683.json,0,"[[51, 67, ""restaurant-name""]]","[[51, 67, ""restaurant-name""]]"
+dev,PMUL3683.json,2,[],[]
+dev,PMUL3683.json,4,"[[4, 9, ""restaurant-booktime""]]","[[4, 9, ""restaurant-booktime""]]"
+dev,PMUL3683.json,6,[],[]
+dev,SNG0993.json,0,[],[]
+dev,SNG0993.json,2,[],[]
+dev,SNG0993.json,4,[],[]
+dev,SNG0993.json,6,"[[13, 19, ""hotel-name""]]","[[13, 19, ""hotel-name""]]"
+dev,SNG0993.json,8,[],[]
+dev,SNG0993.json,10,[],[]
+dev,PMUL1594.json,0,"[[58, 72, ""hotel-name""]]","[[58, 72, ""hotel-name""]]"
+dev,PMUL4877.json,2,[],[]
+dev,PMUL4877.json,4,[],[]
+dev,PMUL4877.json,6,[],[]
+dev,PMUL4877.json,8,[],[]
+dev,PMUL4877.json,10,[],[]
+dev,PMUL4877.json,12,"[[30, 38, ""restaurant-food""]]","[[30, 38, ""restaurant-food""]]"
+dev,PMUL4877.json,14,"[[25, 32, ""restaurant-food""]]","[[25, 32, ""restaurant-food""]]"
+dev,PMUL4877.json,16,[],[]
+dev,PMUL4877.json,18,"[[56, 61, ""restaurant-booktime""]]","[[56, 61, ""restaurant-booktime""]]"
+dev,MUL0731.json,0,[],[]
+dev,MUL0731.json,2,[],[]
+dev,MUL0731.json,4,[],[]
+dev,MUL0731.json,6,[],[]
+dev,PMUL4702.json,2,[],[]
+dev,PMUL4702.json,4,"[[24, 29, ""restaurant-booktime""]]","[[24, 29, ""restaurant-booktime""]]"
+dev,MUL1166.json,0,[],[]
+dev,MUL1166.json,2,[],[]
+dev,PMUL3052.json,2,[],[]
+dev,PMUL3052.json,4,"[[22, 30, ""restaurant-food""]]","[[22, 30, ""restaurant-food""]]"
+dev,PMUL3052.json,6,"[[0, 8, ""restaurant-name""], [60, 65, ""restaurant-booktime""]]","[[0, 8, ""restaurant-name""], [60, 65, ""restaurant-booktime""]]"
+dev,MUL1576.json,0,[],[]
+dev,MUL1576.json,2,[],[]
+dev,SNG0501.json,0,"[[52, 65, ""restaurant-food""]]","[[52, 65, ""restaurant-food""]]"
+dev,SNG0501.json,2,"[[27, 37, ""restaurant-name""]]","[[27, 37, ""restaurant-name""]]"
+dev,SNG0501.json,4,[],[]
+dev,SNG0501.json,6,[],[]
+dev,PMUL4976.json,8,"[[36, 46, ""restaurant-food""]]","[[36, 46, ""restaurant-food""]]"
+dev,PMUL4976.json,10,"[[14, 24, ""restaurant-food""]]","[[14, 24, ""restaurant-food""]]"
+dev,PMUL4976.json,12,"[[45, 50, ""restaurant-booktime""]]","[[45, 50, ""restaurant-booktime""]]"
+dev,PMUL4424.json,2,[],[]
+dev,SNG1043.json,0,[],[]
+dev,SNG1043.json,2,[],"[[25, 34, ""hotel-name""]]"
+dev,SNG1043.json,4,[],[]
+dev,SNG1043.json,6,[],[]
+dev,SNG1043.json,8,[],[]
+dev,MUL0178.json,4,[],[]
+dev,MUL0178.json,6,[],[]
+dev,MUL0178.json,10,[],[]
+dev,MUL1549.json,6,"[[92, 100, ""restaurant-food""]]","[[92, 100, ""restaurant-food""]]"
+dev,MUL0311.json,6,"[[34, 46, ""restaurant-food""]]","[[34, 46, ""restaurant-food""]]"
+dev,MUL0311.json,8,"[[10, 24, ""restaurant-food""]]","[[10, 24, ""restaurant-food""]]"
+dev,MUL0311.json,10,[],[]
+dev,MUL0311.json,12,"[[67, 82, ""restaurant-name""]]","[[67, 82, ""restaurant-name""]]"
+dev,MUL2574.json,0,[],[]
+dev,MUL2574.json,2,[],[]
+dev,MUL2574.json,4,[],[]
+dev,MUL2574.json,6,[],[]
+dev,PMUL4446.json,6,[],[]
+dev,PMUL4446.json,8,[],[]
+dev,PMUL4446.json,10,"[[26, 38, ""hotel-name""]]","[[26, 38, ""hotel-name""]]"
+dev,PMUL1681.json,0,[],[]
+dev,PMUL1681.json,2,[],[]
+dev,PMUL1681.json,4,[],[]
+dev,PMUL1681.json,6,[],[]
+dev,MUL0305.json,6,[],[]
+dev,MUL0305.json,10,[],[]
+dev,MUL2108.json,8,[],[]
+dev,MUL2108.json,10,[],[]
+dev,MUL2108.json,12,[],[]
+dev,MUL2108.json,14,"[[14, 40, ""hotel-name""]]","[[14, 40, ""hotel-name""]]"
+dev,MUL0051.json,0,[],[]
+dev,MUL0051.json,4,[],[]
+dev,MUL0051.json,8,[],[]
+dev,MUL0051.json,10,[],[]
+dev,MUL0051.json,12,"[[37, 44, ""restaurant-food""]]","[[37, 44, ""restaurant-food""]]"
+dev,SNG02311.json,0,"[[36, 59, ""hotel-name""]]","[[36, 59, ""hotel-name""]]"
+dev,SNG02311.json,2,[],[]
+dev,SNG0771.json,0,[],[]
+dev,SNG0771.json,2,[],[]
+dev,SNG0771.json,4,[],[]
+dev,SNG0771.json,6,[],[]
+dev,MUL0707.json,0,[],[]
+dev,MUL0707.json,2,[],[]
+dev,MUL0707.json,4,[],[]
+dev,MUL0707.json,6,[],[]
+dev,PMUL0432.json,0,[],[]
+dev,PMUL0432.json,2,[],[]
+dev,PMUL0432.json,4,[],[]
+dev,PMUL0432.json,6,[],[]
+dev,PMUL0432.json,10,[],[]
+dev,PMUL0432.json,12,"[[57, 77, ""restaurant-name""], [117, 122, ""restaurant-booktime""]]","[[57, 77, ""restaurant-name""], [117, 122, ""restaurant-booktime""]]"
+dev,PMUL1599.json,0,[],[]
+dev,PMUL1599.json,2,"[[9, 26, ""hotel-name""]]","[[9, 26, ""hotel-name""]]"
+dev,PMUL1599.json,4,[],[]
+dev,PMUL4314.json,4,"[[71, 88, ""restaurant-name""]]","[[71, 88, ""restaurant-name""]]"
+dev,PMUL4314.json,6,"[[28, 33, ""restaurant-booktime""]]","[[28, 33, ""restaurant-booktime""]]"
+dev,MUL0272.json,0,[],[]
+dev,MUL0272.json,2,[],[]
+dev,MUL0272.json,4,"[[59, 64, ""restaurant-booktime""]]","[[59, 64, ""restaurant-booktime""]]"
+dev,SNG1018.json,0,"[[35, 58, ""hotel-name""]]","[[35, 58, ""hotel-name""]]"
+dev,SNG1018.json,2,"[[35, 42, ""hotel-name""]]",[]
+dev,SNG0668.json,0,"[[18, 25, ""restaurant-food""]]","[[18, 25, ""restaurant-food""]]"
+dev,SNG0668.json,2,"[[0, 8, ""restaurant-name""], [64, 69, ""restaurant-booktime""]]","[[0, 8, ""restaurant-name""], [64, 69, ""restaurant-booktime""]]"
+dev,SNG0697.json,0,[],[]
+dev,SNG0697.json,2,[],[]
+dev,SNG0697.json,4,"[[0, 12, ""restaurant-name""]]","[[0, 12, ""restaurant-name""]]"
+dev,SNG0697.json,6,"[[29, 34, ""restaurant-booktime""]]","[[29, 34, ""restaurant-booktime""]]"
+dev,PMUL0036.json,0,"[[18, 28, ""restaurant-food""]]","[[18, 28, ""restaurant-food""]]"
+dev,PMUL0036.json,2,[],[]
+dev,PMUL0036.json,4,[],[]
+dev,PMUL0036.json,6,"[[20, 25, ""restaurant-booktime""]]","[[20, 25, ""restaurant-booktime""]]"
+dev,PMUL0036.json,8,"[[35, 49, ""hotel-name""]]","[[35, 49, ""hotel-name""]]"
+dev,PMUL0036.json,10,[],[]
+dev,PMUL2441.json,0,"[[36, 42, ""restaurant-name""]]","[[36, 42, ""restaurant-name""]]"
+dev,PMUL2441.json,2,[],[]
+dev,PMUL2441.json,4,"[[0, 5, ""restaurant-booktime""]]","[[0, 5, ""restaurant-booktime""]]"
+dev,SNG1017.json,0,"[[35, 44, ""hotel-name""]]","[[35, 44, ""hotel-name""]]"
+dev,PMUL0187.json,0,"[[31, 38, ""restaurant-food""]]","[[31, 38, ""restaurant-food""]]"
+dev,PMUL0187.json,4,[],[]
+dev,PMUL0187.json,6,[],[]
+dev,PMUL0187.json,10,[],[]
+dev,PMUL0187.json,12,[],[]
+dev,PMUL2301.json,0,"[[42, 56, ""restaurant-name""]]","[[42, 56, ""restaurant-name""]]"
+dev,PMUL2301.json,2,[],[]
+dev,MUL2344.json,2,[],[]
+dev,MUL2344.json,4,"[[40, 45, ""restaurant-booktime""]]","[[40, 45, ""restaurant-booktime""]]"
+dev,PMUL4436.json,0,[],[]
+dev,PMUL4436.json,2,[],[]
+dev,PMUL4436.json,4,[],[]
+dev,MUL0055.json,2,[],"[[45, 54, ""restaurant-food""]]"
+dev,MUL0055.json,8,"[[36, 41, ""restaurant-booktime""]]","[[36, 41, ""restaurant-booktime""]]"
+dev,MUL0055.json,12,[],[]
+dev,MUL0055.json,14,[],[]
+dev,MUL0674.json,6,"[[36, 63, ""hotel-name""]]","[[36, 63, ""hotel-name""]]"
+dev,MUL0674.json,8,[],[]
+dev,PMUL2748.json,0,[],[]
+dev,PMUL2748.json,2,[],[]
+dev,PMUL2748.json,4,[],[]
+dev,PMUL2748.json,6,[],[]
+dev,PMUL3630.json,0,[],[]
+dev,PMUL3630.json,2,[],[]
+dev,PMUL3630.json,6,[],[]
+dev,MUL2289.json,2,[],[]
+dev,MUL2289.json,4,[],[]
+dev,PMUL2472.json,6,[],[]
+dev,PMUL2472.json,8,"[[27, 34, ""restaurant-food""]]","[[27, 34, ""restaurant-food""]]"
+dev,PMUL2472.json,10,[],[]
+dev,MUL2468.json,0,"[[115, 137, ""restaurant-name""]]","[[115, 137, ""restaurant-name""]]"
+dev,MUL2468.json,2,[],[]
+dev,PMUL1744.json,8,[],[]
+dev,PMUL1744.json,12,[],[]
+dev,PMUL1744.json,14,[],[]
+dev,PMUL2757.json,6,"[[49, 61, ""hotel-name""]]","[[49, 61, ""hotel-name""]]"
+dev,PMUL2757.json,8,[],[]
+dev,MUL1590.json,6,"[[58, 74, ""restaurant-food""]]","[[58, 74, ""restaurant-food""]]"
+dev,MUL1590.json,8,[],"[[93, 109, ""restaurant-food""]]"
+dev,MUL1590.json,12,[],[]
+dev,MUL1590.json,14,[],[]
+dev,MUL1590.json,16,[],[]
+dev,MUL1146.json,0,[],[]
+dev,MUL1146.json,2,[],[]
+dev,MUL1146.json,6,[],"[[39, 50, ""hotel-name""]]"
+dev,PMUL2494.json,4,[],[]
+dev,PMUL2494.json,6,[],[]
+dev,SNG0769.json,0,[],[]
+dev,SNG0769.json,2,[],[]
+dev,SNG0769.json,4,"[[37, 49, ""hotel-name""]]","[[37, 49, ""hotel-name""]]"
+dev,SNG01664.json,0,[],[]
+dev,SNG01664.json,2,[],[]
+dev,SNG01664.json,4,[],[]
+dev,SNG01664.json,6,[],[]
+dev,SNG01664.json,8,[],[]
+dev,MUL0046.json,2,"[[15, 19, ""restaurant-food""]]","[[15, 19, ""restaurant-food""]]"
+dev,MUL0046.json,4,[],[]
+dev,MUL0046.json,6,[],[]
+dev,MUL0046.json,8,[],[]
+dev,MUL0046.json,12,[],[]
+dev,SNG1035.json,0,[],[]
+dev,SNG1035.json,2,[],[]
+dev,SNG1035.json,4,"[[14, 21, ""hotel-name""]]","[[14, 21, ""hotel-name""]]"
+dev,SNG1035.json,6,[],[]
+dev,PMUL4623.json,0,"[[20, 26, ""restaurant-food""]]","[[20, 26, ""restaurant-food""]]"
+dev,PMUL4623.json,2,"[[46, 67, ""restaurant-name""]]","[[46, 67, ""restaurant-name""]]"
+dev,PMUL4623.json,4,"[[53, 58, ""restaurant-booktime""]]","[[53, 58, ""restaurant-booktime""]]"
+dev,MUL0302.json,8,"[[57, 63, ""restaurant-name""], [78, 83, ""restaurant-booktime""]]","[[57, 63, ""restaurant-name""], [78, 83, ""restaurant-booktime""]]"
+dev,PMUL3392.json,6,[],[]
+dev,PMUL0739.json,8,"[[39, 46, ""restaurant-food""]]","[[39, 46, ""restaurant-food""]]"
+dev,MUL2448.json,4,[],[]
+dev,MUL2448.json,6,[],[]
+dev,MUL1338.json,0,"[[113, 123, ""restaurant-name""]]","[[113, 123, ""restaurant-name""]]"
+dev,MUL1338.json,2,[],[]
+dev,MUL1338.json,4,[],[]
+dev,MUL1338.json,6,[],[]
+dev,MUL1338.json,8,[],[]
+dev,MUL1338.json,10,[],"[[38, 48, ""restaurant-name""]]"
+dev,MUL1338.json,14,[],"[[20, 23, ""restaurant-name""]]"
+dev,PMUL0689.json,0,[],[]
+dev,PMUL0689.json,2,"[[19, 26, ""restaurant-food""]]","[[19, 26, ""restaurant-food""]]"
+dev,PMUL0689.json,4,[],[]
+dev,PMUL0689.json,6,[],[]
+dev,PMUL3883.json,0,[],[]
+dev,PMUL3883.json,2,[],[]
+dev,PMUL3883.json,8,[],[]
+dev,PMUL3883.json,10,[],[]
+dev,PMUL3883.json,12,[],[]
+dev,PMUL3883.json,16,[],[]
+dev,PMUL3883.json,18,[],[]
+dev,PMUL0083.json,0,[],[]
+dev,PMUL0083.json,2,"[[10, 24, ""restaurant-name""]]",[]
+dev,PMUL0083.json,4,[],[]
+dev,PMUL0083.json,8,"[[71, 92, ""hotel-name""]]","[[71, 92, ""hotel-name""]]"
+dev,PMUL3911.json,0,"[[15, 29, ""hotel-name""]]","[[15, 29, ""hotel-name""]]"
+dev,PMUL3911.json,2,[],[]
+dev,PMUL2648.json,6,"[[41, 55, ""hotel-name""]]","[[41, 55, ""hotel-name""]]"
+dev,PMUL2648.json,8,[],[]
+dev,PMUL2648.json,10,[],[]
+dev,MUL0032.json,0,"[[48, 54, ""restaurant-food""]]","[[48, 54, ""restaurant-food""]]"
+dev,MUL0032.json,8,[],[]
+dev,MUL0032.json,10,[],[]
+dev,MUL0032.json,12,[],[]
+dev,MUL0337.json,6,[],[]
+dev,MUL0337.json,8,[],[]
+dev,MUL0337.json,12,"[[10, 15, ""restaurant-booktime""]]","[[10, 15, ""restaurant-booktime""]]"
+dev,PMUL4592.json,0,"[[46, 63, ""hotel-name""]]","[[46, 63, ""hotel-name""]]"
+dev,PMUL4592.json,4,[],[]
+dev,MUL0095.json,0,[],[]
+dev,MUL0095.json,2,[],[]
+dev,MUL0095.json,4,[],[]
+dev,MUL0095.json,12,[],"[[28, 35, ""restaurant-food""]]"
+dev,MUL0095.json,14,"[[22, 35, ""restaurant-food""]]","[[22, 35, ""restaurant-food""]]"
+dev,MUL0095.json,18,"[[47, 52, ""restaurant-booktime""]]","[[47, 52, ""restaurant-booktime""]]"
+dev,MUL0095.json,20,[],[]
+dev,PMUL4264.json,4,"[[58, 73, ""hotel-name""]]","[[58, 73, ""hotel-name""]]"
+dev,PMUL4264.json,6,[],[]
+dev,PMUL3344.json,8,"[[40, 48, ""restaurant-food""]]","[[40, 48, ""restaurant-food""]]"
+dev,PMUL3344.json,10,[],[]
+dev,PMUL3344.json,12,[],[]
+dev,PMUL3344.json,14,"[[96, 101, ""restaurant-booktime""]]","[[96, 101, ""restaurant-booktime""]]"
+dev,SNG0660.json,0,"[[56, 63, ""restaurant-name""]]","[[56, 63, ""restaurant-name""]]"
+dev,SNG0660.json,2,[],[]
+dev,SNG0660.json,4,"[[50, 55, ""restaurant-booktime""]]","[[50, 55, ""restaurant-booktime""]]"
+dev,SNG0660.json,6,"[[16, 21, ""restaurant-booktime""]]","[[16, 21, ""restaurant-booktime""]]"
+dev,MUL1615.json,8,"[[34, 40, ""restaurant-food""]]","[[34, 40, ""restaurant-food""]]"
+dev,MUL1615.json,12,[],[]
+dev,MUL1034.json,8,[],[]
+dev,MUL1550.json,0,"[[16, 25, ""restaurant-food""]]","[[16, 25, ""restaurant-food""]]"
+dev,MUL1550.json,2,[],"[[18, 27, ""restaurant-food""]]"
+dev,MUL1550.json,4,"[[10, 25, ""restaurant-food""]]","[[10, 25, ""restaurant-food""]]"
+dev,MUL1550.json,6,[],[]
+dev,MUL0012.json,0,[],[]
+dev,MUL0012.json,2,[],[]
+dev,MUL0012.json,4,[],[]
+dev,MUL0012.json,6,"[[84, 93, ""restaurant-food""]]","[[84, 93, ""restaurant-food""]]"
+dev,MUL0012.json,8,[],"[[20, 29, ""restaurant-food""]]"
+dev,MUL0012.json,10,"[[13, 19, ""restaurant-food""]]","[[13, 19, ""restaurant-food""]]"
+dev,MUL0012.json,12,[],[]
+dev,MUL0093.json,0,"[[58, 72, ""restaurant-name""]]","[[58, 72, ""restaurant-name""]]"
+dev,MUL0093.json,2,"[[48, 53, ""restaurant-booktime""]]","[[48, 53, ""restaurant-booktime""]]"
+dev,MUL0093.json,4,[],[]
+dev,MUL0093.json,6,[],[]
+dev,MUL0093.json,8,[],[]
+dev,MUL0093.json,10,[],"[[10, 13, ""restaurant-name""]]"
+dev,MUL2677.json,4,[],[]
+dev,MUL2677.json,8,[],[]
+dev,MUL2677.json,10,[],[]
+dev,PMUL1881.json,0,[],[]
+dev,PMUL1881.json,2,"[[13, 27, ""hotel-name""]]","[[13, 27, ""hotel-name""]]"
+dev,PMUL3015.json,6,[],[]
+dev,PMUL3015.json,8,[],[]
+dev,PMUL3015.json,10,[],[]
+dev,PMUL3015.json,12,[],[]
+dev,PMUL3015.json,14,[],[]
+dev,PMUL3015.json,16,[],[]
+dev,PMUL3015.json,18,[],[]
+dev,MUL2456.json,6,"[[50, 76, ""restaurant-name""]]","[[50, 76, ""restaurant-name""]]"
+dev,MUL2456.json,8,"[[53, 58, ""restaurant-booktime""]]","[[53, 58, ""restaurant-booktime""]]"
+dev,MUL2456.json,10,"[[10, 15, ""restaurant-booktime""]]","[[10, 15, ""restaurant-booktime""]]"
+dev,PMUL3426.json,4,"[[51, 59, ""restaurant-name""]]","[[51, 59, ""restaurant-name""]]"
+dev,MUL1517.json,8,"[[36, 43, ""restaurant-name""]]","[[36, 43, ""restaurant-name""]]"
+dev,MUL1517.json,10,"[[52, 57, ""restaurant-booktime""]]","[[52, 57, ""restaurant-booktime""]]"
+dev,MUL1517.json,12,"[[10, 15, ""restaurant-booktime""]]","[[10, 15, ""restaurant-booktime""]]"
+dev,PMUL4955.json,0,"[[19, 26, ""restaurant-food""]]","[[19, 26, ""restaurant-food""]]"
+dev,PMUL4955.json,2,[],[]
+dev,PMUL4955.json,4,"[[56, 70, ""hotel-name""]]","[[56, 70, ""hotel-name""]]"
+dev,PMUL4955.json,6,[],[]
+dev,PMUL4955.json,8,[],[]
+dev,PMUL2599.json,0,[],[]
+dev,PMUL2599.json,4,[],[]
+dev,PMUL2599.json,8,[],[]
+dev,MUL1433.json,0,"[[67, 79, ""restaurant-name""]]","[[67, 79, ""restaurant-name""]]"
+dev,MUL1433.json,2,[],[]
+dev,MUL0326.json,6,"[[47, 53, ""restaurant-food""]]","[[47, 53, ""restaurant-food""]]"
+dev,MUL0326.json,8,[],[]
+dev,MUL0326.json,12,"[[10, 15, ""restaurant-booktime""]]","[[10, 15, ""restaurant-booktime""]]"
+dev,PMUL2807.json,0,[],[]
+dev,PMUL2807.json,4,[],[]
+dev,PMUL2807.json,6,[],[]
+dev,PMUL0626.json,0,[],[]
+dev,PMUL0626.json,2,[],[]
+dev,MUL0384.json,0,"[[53, 76, ""restaurant-name""]]","[[70, 76, ""restaurant-food""]]"
+dev,MUL0384.json,2,[],[]
+dev,PMUL4467.json,0,"[[16, 26, ""hotel-name""]]","[[16, 26, ""hotel-name""]]"
+dev,PMUL4467.json,2,[],[]
+dev,MUL0702.json,8,"[[42, 55, ""hotel-name""]]","[[42, 55, ""hotel-name""]]"
+dev,MUL0702.json,12,[],[]
+dev,MUL0702.json,14,[],[]
+dev,PMUL0515.json,6,"[[58, 65, ""restaurant-food""]]","[[58, 65, ""restaurant-food""]]"
+dev,PMUL0515.json,8,[],[]
+dev,PMUL0515.json,10,[],[]
+dev,PMUL0515.json,12,[],[]
+dev,PMUL0515.json,14,"[[36, 41, ""restaurant-booktime""]]","[[36, 41, ""restaurant-booktime""]]"
+dev,MUL0806.json,0,[],[]
+dev,MUL0806.json,6,[],"[[54, 63, ""restaurant-name""]]"
+dev,MUL0806.json,8,"[[20, 25, ""restaurant-booktime""]]","[[20, 25, ""restaurant-booktime""]]"
+dev,MUL0806.json,10,[],[]
+dev,MUL0202.json,0,"[[23, 30, ""restaurant-food""]]","[[23, 30, ""restaurant-food""]]"
+dev,MUL0202.json,2,[],[]
+dev,MUL0202.json,4,"[[29, 34, ""restaurant-booktime""]]","[[29, 34, ""restaurant-booktime""]]"
+dev,MUL0202.json,6,"[[15, 20, ""restaurant-booktime""]]","[[15, 20, ""restaurant-booktime""]]"
+dev,PMUL4744.json,0,"[[34, 44, ""restaurant-name""]]","[[34, 44, ""restaurant-name""]]"
+dev,PMUL4744.json,2,[],[]
+dev,PMUL4126.json,6,"[[37, 63, ""hotel-name""]]","[[37, 63, ""hotel-name""]]"
+dev,SNG01527.json,0,"[[105, 112, ""restaurant-food""]]","[[105, 112, ""restaurant-food""]]"
+dev,SNG01527.json,2,[],[]
+dev,SNG01527.json,4,[],[]
+dev,MUL1617.json,0,"[[18, 25, ""restaurant-food""]]","[[18, 25, ""restaurant-food""]]"
+dev,MUL1617.json,2,[],[]
+dev,MUL1128.json,0,[],[]
+dev,MUL1128.json,2,[],[]
+dev,MUL1128.json,4,[],[]
+dev,MUL1655.json,2,"[[14, 20, ""restaurant-food""]]","[[14, 20, ""restaurant-food""]]"
+dev,PMUL3109.json,10,"[[49, 53, ""restaurant-food""]]","[[49, 53, ""restaurant-food""]]"
+dev,PMUL3109.json,12,[],[]
+dev,PMUL3109.json,14,[],[]
+dev,PMUL3050.json,4,[],[]
+dev,PMUL3884.json,2,[],[]
+dev,MUL2199.json,6,[],[]
+dev,MUL2199.json,8,[],[]
+dev,MUL2199.json,10,[],[]
+dev,MUL2199.json,12,[],[]
+dev,MUL2199.json,16,[],[]
+dev,SNG0463.json,0,"[[46, 51, ""restaurant-food""]]","[[46, 51, ""restaurant-food""]]"
+dev,SNG0463.json,2,"[[16, 22, ""restaurant-food""]]","[[16, 22, ""restaurant-food""]]"
+dev,SNG0463.json,4,[],[]
+dev,SNG0463.json,6,[],[]
+dev,MUL2268.json,6,[],[]
+dev,MUL2268.json,8,[],[]
+dev,MUL2268.json,10,[],[]
+dev,MUL2268.json,12,[],[]
+dev,MUL2268.json,16,[],[]
+dev,PMUL2324.json,0,[],[]
+dev,PMUL2324.json,2,"[[32, 40, ""restaurant-food""]]","[[32, 40, ""restaurant-food""]]"
+dev,PMUL2324.json,6,"[[69, 80, ""restaurant-name""]]","[[69, 80, ""restaurant-name""]]"
+dev,SNG02115.json,0,"[[19, 25, ""restaurant-food""]]","[[19, 25, ""restaurant-food""]]"
+dev,SNG02115.json,2,"[[12, 20, ""restaurant-food""]]","[[12, 20, ""restaurant-food""]]"
+dev,SNG02115.json,4,[],[]
+dev,MUL0923.json,8,"[[36, 42, ""restaurant-food""]]","[[36, 42, ""restaurant-food""]]"
+dev,MUL0923.json,10,[],"[[34, 46, ""restaurant-name""]]"
+dev,SNG02052.json,0,"[[57, 72, ""restaurant-food""]]","[[57, 72, ""restaurant-food""]]"
+dev,SNG02052.json,2,"[[16, 30, ""restaurant-food""]]","[[23, 30, ""restaurant-food""]]"
+dev,SNG02052.json,4,"[[44, 48, ""restaurant-food""]]","[[44, 48, ""restaurant-food""]]"
+dev,SNG02052.json,6,"[[28, 35, ""restaurant-booktime""]]",[]
+dev,SNG02052.json,8,[],[]
+dev,SNG02052.json,10,"[[10, 15, ""restaurant-booktime""]]","[[10, 15, ""restaurant-booktime""]]"
+dev,PMUL2075.json,0,[],[]
+dev,PMUL2075.json,2,[],[]
+dev,PMUL4485.json,2,[],[]
+dev,PMUL0134.json,0,[],[]
+dev,PMUL0134.json,6,[],[]
+dev,PMUL0134.json,10,[],[]
+dev,PMUL0134.json,12,"[[54, 61, ""restaurant-food""]]","[[54, 61, ""restaurant-food""]]"
+dev,PMUL0134.json,14,[],[]
+dev,MUL2152.json,8,[],[]
+dev,MUL2152.json,10,[],[]
+dev,MUL2152.json,12,[],[]
+dev,MUL0013.json,0,[],[]
+dev,MUL0013.json,2,[],[]
+dev,MUL0013.json,4,[],[]
+dev,MUL0013.json,8,[],[]
+dev,MUL0013.json,10,"[[21, 26, ""restaurant-booktime""]]","[[21, 26, ""restaurant-booktime""]]"
+dev,MUL1462.json,6,[],[]
+dev,MUL1462.json,8,"[[0, 8, ""restaurant-food""]]","[[0, 8, ""restaurant-food""]]"
+dev,MUL1462.json,10,[],[]
+dev,PMUL2248.json,0,[],[]
+dev,PMUL2248.json,2,"[[50, 64, ""restaurant-food""]]","[[50, 64, ""restaurant-food""]]"
+dev,PMUL2248.json,4,[],[]
+dev,PMUL2248.json,6,"[[22, 27, ""restaurant-booktime""]]","[[22, 27, ""restaurant-booktime""]]"
+dev,PMUL2248.json,8,"[[23, 28, ""restaurant-booktime""]]","[[23, 28, ""restaurant-booktime""]]"
+dev,PMUL1661.json,6,"[[65, 90, ""hotel-name""]]","[[65, 90, ""hotel-name""]]"
+dev,PMUL1661.json,8,[],[]
+dev,PMUL0207.json,0,"[[19, 24, ""restaurant-food""]]","[[19, 24, ""restaurant-food""]]"
+dev,PMUL0207.json,2,"[[0, 13, ""restaurant-food""]]","[[0, 13, ""restaurant-food""]]"
+dev,PMUL0207.json,6,[],[]
+dev,MUL2649.json,4,[],[]
+dev,MUL2649.json,6,[],[]
+dev,MUL2649.json,8,[],[]
+dev,MUL0227.json,0,"[[38, 51, ""restaurant-food""]]","[[38, 51, ""restaurant-food""]]"
+dev,MUL0227.json,2,[],[]
+dev,MUL0227.json,8,"[[10, 15, ""restaurant-booktime""]]","[[10, 15, ""restaurant-booktime""]]"
+dev,SNG0711.json,0,"[[20, 27, ""restaurant-food""]]","[[20, 27, ""restaurant-food""]]"
+dev,SNG0711.json,2,"[[11, 18, ""restaurant-food""]]","[[11, 18, ""restaurant-food""]]"
+dev,SNG0711.json,4,[],[]
+dev,SNG0711.json,6,"[[48, 53, ""restaurant-booktime""]]","[[48, 53, ""restaurant-booktime""]]"
+dev,PMUL0690.json,6,[],[]
+dev,PMUL0690.json,8,"[[19, 26, ""restaurant-food""]]","[[19, 26, ""restaurant-food""]]"
+dev,PMUL0690.json,10,[],[]
+dev,PMUL0690.json,12,[],[]
+dev,PMUL2594.json,6,[],[]
+dev,PMUL4707.json,2,[],[]
+dev,PMUL4707.json,4,[],[]
+dev,MUL0651.json,2,[],[]
+dev,MUL0651.json,4,[],[]
+dev,PMUL3453.json,2,"[[15, 23, ""restaurant-food""]]","[[15, 23, ""restaurant-food""]]"
+dev,PMUL3453.json,4,[],[]
+dev,PMUL4076.json,0,"[[46, 60, ""hotel-name""]]","[[46, 60, ""hotel-name""]]"
+dev,PMUL4076.json,2,[],[]
+dev,PMUL0863.json,0,"[[68, 74, ""restaurant-food""]]","[[68, 74, ""restaurant-food""]]"
+dev,PMUL0863.json,2,[],[]
+dev,PMUL0863.json,4,[],[]
+dev,MUL1042.json,4,[],[]
+dev,MUL1042.json,6,[],[]
+dev,MUL1042.json,10,[],[]
+dev,MUL1042.json,12,[],[]
+dev,SNG02121.json,0,"[[101, 108, ""restaurant-food""]]","[[101, 108, ""restaurant-food""]]"
+dev,SNG02121.json,2,[],[]
+dev,PMUL0607.json,8,[],[]
+dev,PMUL0607.json,10,"[[36, 43, ""restaurant-food""]]","[[36, 43, ""restaurant-food""]]"
+dev,PMUL0607.json,12,[],[]
+dev,PMUL2144.json,6,"[[105, 116, ""restaurant-name""]]",[]
+dev,PMUL2144.json,8,[],[]
+dev,MUL1382.json,0,"[[65, 71, ""restaurant-food""]]","[[65, 71, ""restaurant-food""]]"
+dev,MUL1382.json,8,[],[]
+dev,MUL1382.json,10,[],[]
+dev,MUL1382.json,12,[],[]
+dev,MUL1382.json,16,[],[]
+dev,PMUL2763.json,4,[],[]
+dev,PMUL2763.json,6,[],[]
+dev,PMUL2763.json,8,[],[]
+dev,MUL1044.json,4,"[[47, 71, ""hotel-name""]]",[]
+dev,MUL1044.json,6,[],[]
+dev,MUL1531.json,0,[],[]
+dev,MUL1531.json,2,"[[10, 17, ""restaurant-food""]]","[[10, 17, ""restaurant-food""]]"
+dev,PMUL0978.json,0,[],[]
+dev,PMUL2304.json,10,"[[97, 102, ""restaurant-booktime""]]","[[97, 102, ""restaurant-booktime""]]"
+dev,PMUL2304.json,12,[],"[[44, 49, ""restaurant-booktime""]]"
+dev,PMUL2304.json,14,[],[]
+dev,PMUL2259.json,0,[],[]
+dev,PMUL2259.json,4,[],"[[41, 53, ""restaurant-name""]]"
+dev,PMUL2259.json,6,[],[]
+dev,PMUL2259.json,10,[],[]
+dev,PMUL2105.json,0,"[[17, 24, ""restaurant-food""]]","[[17, 24, ""restaurant-food""]]"
+dev,PMUL2105.json,2,[],[]
+dev,PMUL2105.json,4,"[[51, 56, ""restaurant-booktime""]]","[[51, 56, ""restaurant-booktime""]]"
+dev,PMUL2105.json,6,[],[]
+dev,PMUL3498.json,0,"[[50, 67, ""restaurant-name""]]","[[50, 67, ""restaurant-name""]]"
+dev,PMUL3498.json,2,"[[30, 35, ""restaurant-booktime""]]","[[30, 35, ""restaurant-booktime""]]"
+dev,MUL0313.json,6,[],[]
+dev,MUL0313.json,10,[],[]
+dev,MUL2618.json,0,"[[33, 44, ""hotel-name""]]","[[33, 44, ""hotel-name""]]"
+dev,MUL2618.json,2,[],[]
+dev,SNG0550.json,0,"[[18, 33, ""restaurant-food""]]","[[18, 33, ""restaurant-food""]]"
+dev,SNG0550.json,2,[],[]
+dev,SNG0550.json,4,"[[34, 39, ""restaurant-booktime""]]","[[34, 39, ""restaurant-booktime""]]"
+dev,SNG0550.json,6,"[[36, 41, ""restaurant-booktime""]]","[[36, 41, ""restaurant-booktime""]]"
+dev,MUL0317.json,0,[],[]
+dev,MUL0317.json,2,"[[47, 54, ""restaurant-food""]]","[[47, 54, ""restaurant-food""]]"
+dev,MUL0317.json,4,[],[]
+dev,MUL2020.json,6,"[[41, 47, ""hotel-name""]]","[[41, 47, ""hotel-name""]]"
+dev,MUL2020.json,8,[],[]
+dev,PMUL2585.json,6,[],[]
+dev,PMUL2585.json,8,[],[]
+dev,PMUL0687.json,0,"[[54, 71, ""restaurant-name""]]",[]
+dev,PMUL0687.json,2,[],[]
+dev,MUL0376.json,8,[],[]
+dev,MUL0376.json,10,[],[]
+dev,MUL0376.json,12,[],[]
+dev,MUL0376.json,14,"[[13, 24, ""restaurant-booktime""]]","[[19, 24, ""restaurant-booktime""]]"
+dev,MUL0376.json,16,[],[]
+dev,MUL2360.json,0,"[[23, 29, ""restaurant-food""]]","[[23, 29, ""restaurant-food""]]"
+dev,MUL2360.json,4,"[[0, 5, ""restaurant-name""]]","[[0, 5, ""restaurant-name""]]"
+dev,MUL1158.json,6,[],"[[55, 80, ""hotel-name""]]"
+dev,MUL1158.json,8,[],[]
+dev,MUL1158.json,10,[],[]
+dev,SNG0684.json,0,"[[40, 56, ""restaurant-name""]]","[[40, 56, ""restaurant-name""]]"
+dev,SNG0684.json,2,[],[]
+dev,SNG0684.json,4,"[[29, 34, ""restaurant-booktime""]]","[[29, 34, ""restaurant-booktime""]]"
+dev,PMUL0958.json,8,[],[]
+dev,PMUL0958.json,10,[],[]
+dev,PMUL0958.json,12,"[[43, 48, ""restaurant-booktime""]]","[[43, 48, ""restaurant-booktime""]]"
+dev,PMUL2718.json,0,[],[]
+dev,PMUL2718.json,2,[],[]
+dev,PMUL2718.json,4,[],[]
+dev,PMUL2718.json,8,"[[13, 20, ""restaurant-food""]]","[[13, 20, ""restaurant-food""]]"
+dev,PMUL1644.json,0,[],[]
+dev,PMUL1644.json,2,[],[]
+dev,PMUL1644.json,4,[],[]
+dev,MUL0207.json,6,"[[47, 54, ""restaurant-food""]]","[[47, 54, ""restaurant-food""]]"
+dev,MUL0207.json,8,[],"[[30, 37, ""restaurant-food""]]"
+dev,MUL0207.json,10,"[[37, 43, ""restaurant-food""]]","[[37, 43, ""restaurant-food""]]"
+dev,MUL0207.json,14,[],"[[69, 75, ""restaurant-food""]]"
+dev,MUL0207.json,16,[],[]
+dev,MUL0207.json,18,[],[]
+dev,SNG0949.json,0,[],[]
+dev,SNG0949.json,2,[],[]
+dev,SNG0949.json,4,[],[]
+dev,SNG0949.json,6,[],[]
+dev,SNG0949.json,8,"[[74, 86, ""hotel-name""]]","[[74, 86, ""hotel-name""]]"
+dev,SNG0949.json,10,[],[]
+dev,PMUL2844.json,8,[],[]
+dev,PMUL2844.json,10,[],[]
+dev,PMUL2844.json,14,[],[]
+dev,MUL0819.json,0,"[[77, 89, ""restaurant-food""]]","[[77, 89, ""restaurant-food""]]"
+dev,MUL0819.json,2,"[[63, 78, ""restaurant-food""]]","[[63, 78, ""restaurant-food""]]"
+dev,PMUL1517.json,8,"[[49, 64, ""hotel-name""]]","[[49, 64, ""hotel-name""]]"
+dev,SNG0846.json,0,"[[44, 56, ""hotel-name""]]","[[44, 56, ""hotel-name""]]"
+dev,SNG0846.json,2,[],[]
+dev,PMUL4005.json,0,"[[54, 60, ""restaurant-name""]]",[]
+dev,PMUL4005.json,2,"[[21, 26, ""restaurant-booktime""]]","[[21, 26, ""restaurant-booktime""]]"
+dev,PMUL0124.json,0,[],[]
+dev,PMUL0124.json,2,"[[32, 42, ""restaurant-food""]]","[[32, 42, ""restaurant-food""]]"
+dev,PMUL0124.json,4,"[[14, 22, ""restaurant-food""]]","[[14, 22, ""restaurant-food""]]"
+dev,PMUL0124.json,8,[],[]
+dev,PMUL0124.json,10,[],[]
+dev,PMUL1722.json,0,[],[]
+dev,PMUL1722.json,2,[],[]
+dev,PMUL1722.json,4,[],[]
+dev,PMUL1722.json,6,[],[]
+dev,PMUL1722.json,8,[],[]
+dev,PMUL1722.json,10,[],[]
+dev,PMUL1722.json,12,[],[]
+dev,PMUL1722.json,14,[],[]
+dev,PMUL0705.json,0,[],[]
+dev,MUL0047.json,0,"[[51, 56, ""restaurant-food""]]","[[51, 56, ""restaurant-food""]]"
+dev,MUL0047.json,2,[],[]
+dev,MUL0047.json,4,"[[21, 28, ""restaurant-food""]]","[[21, 28, ""restaurant-food""]]"
+dev,MUL0047.json,8,"[[32, 37, ""restaurant-booktime""]]","[[32, 37, ""restaurant-booktime""]]"
+dev,MUL0047.json,14,"[[15, 38, ""hotel-name""]]","[[15, 36, ""hotel-name""]]"
+dev,SNG1050.json,0,"[[31, 40, ""hotel-name""]]","[[31, 40, ""hotel-name""]]"
+dev,SNG1050.json,2,[],[]
+dev,PMUL4791.json,10,[],[]
+dev,PMUL4791.json,12,[],[]
+dev,SNG1002.json,0,"[[44, 69, ""hotel-name""]]","[[44, 69, ""hotel-name""]]"
+dev,SNG1002.json,2,[],[]
+dev,SNG1002.json,4,[],[]
+dev,MUL1622.json,8,"[[59, 69, ""restaurant-name""]]","[[59, 69, ""restaurant-name""]]"
+dev,PMUL2724.json,2,[],[]
+dev,PMUL2724.json,4,[],[]
+dev,PMUL2724.json,6,[],[]
+dev,PMUL4473.json,2,"[[35, 40, ""restaurant-booktime""]]","[[35, 40, ""restaurant-booktime""]]"
+dev,SNG0862.json,0,[],[]
+dev,SNG0862.json,2,[],[]
+dev,SNG0862.json,4,[],[]
+dev,SNG0862.json,6,[],[]
+dev,SNG0862.json,8,[],[]
+dev,MUL0209.json,0,"[[48, 62, ""restaurant-food""]]","[[48, 62, ""restaurant-food""]]"
+dev,MUL0209.json,2,[],[]
+dev,PMUL3862.json,0,"[[42, 51, ""hotel-name""]]","[[42, 51, ""hotel-name""]]"
+dev,PMUL3862.json,2,[],"[[43, 52, ""hotel-name""]]"
+dev,PMUL3862.json,4,"[[68, 78, ""restaurant-food""]]","[[68, 78, ""restaurant-food""]]"
+dev,PMUL3862.json,6,[],"[[40, 50, ""restaurant-food""]]"
+dev,PMUL3862.json,8,"[[14, 27, ""restaurant-food""]]","[[14, 27, ""restaurant-food""]]"
+dev,PMUL3862.json,10,[],[]
+dev,SNG0609.json,0,[],[]
+dev,SNG0609.json,2,"[[31, 45, ""restaurant-food""]]","[[31, 45, ""restaurant-food""]]"
+dev,SNG0609.json,4,"[[13, 19, ""restaurant-food""]]","[[13, 19, ""restaurant-food""]]"
+dev,SNG0609.json,6,"[[37, 42, ""restaurant-booktime""]]","[[37, 42, ""restaurant-booktime""]]"
+dev,SNG0609.json,8,"[[10, 25, ""restaurant-booktime""]]","[[10, 25, ""restaurant-booktime""]]"
+dev,SNG0609.json,10,[],[]
+dev,PMUL0571.json,8,"[[41, 52, ""restaurant-name""]]",[]
+dev,PMUL0571.json,10,[],[]
+dev,PMUL0571.json,14,"[[21, 26, ""restaurant-booktime""]]","[[21, 26, ""restaurant-booktime""]]"
+dev,PMUL2385.json,0,"[[48, 56, ""restaurant-food""]]","[[48, 56, ""restaurant-food""]]"
+dev,PMUL2385.json,2,[],[]
+dev,PMUL2385.json,6,"[[14, 21, ""restaurant-food""]]","[[14, 21, ""restaurant-food""]]"
+dev,PMUL2385.json,8,"[[58, 63, ""restaurant-booktime""]]","[[58, 63, ""restaurant-booktime""], [100, 105, ""restaurant-booktime""]]"
+dev,PMUL2721.json,4,[],[]
+dev,PMUL4399.json,0,[],[]
+dev,PMUL4399.json,2,"[[20, 26, ""restaurant-food""]]","[[20, 26, ""restaurant-food""]]"
+dev,PMUL4399.json,4,[],[]
+dev,PMUL4399.json,6,"[[36, 50, ""hotel-name""]]","[[36, 50, ""hotel-name""]]"
+dev,PMUL4399.json,10,[],[]
+dev,MUL0703.json,2,[],[]
+dev,MUL0703.json,4,[],[]
+dev,MUL0703.json,6,"[[33, 46, ""hotel-name""]]","[[33, 42, ""hotel-name""]]"
+dev,PMUL2880.json,6,[],[]
+dev,PMUL2880.json,8,[],[]
+dev,PMUL2880.json,10,[],[]
+dev,PMUL2880.json,12,[],[]
+dev,PMUL3174.json,6,"[[63, 90, ""hotel-name""]]","[[63, 90, ""hotel-name""]]"
+dev,PMUL2786.json,10,[],[]
+dev,PMUL2786.json,12,[],[]
+dev,MUL0177.json,2,[],[]
+dev,MUL0177.json,4,[],[]
+dev,MUL0177.json,6,"[[118, 131, ""restaurant-food""]]","[[118, 131, ""restaurant-food""]]"
+dev,MUL0177.json,10,"[[64, 71, ""restaurant-food""]]","[[24, 37, ""restaurant-food""], [64, 71, ""restaurant-food""]]"
+dev,MUL0177.json,12,[],[]
+dev,PMUL4060.json,0,"[[33, 57, ""hotel-name""]]","[[33, 57, ""hotel-name""]]"
+dev,PMUL4060.json,2,[],[]
+dev,SNG0889.json,0,[],[]
+dev,SNG0889.json,2,[],[]
+dev,SNG0889.json,4,[],[]
+dev,SNG0889.json,6,[],[]
+dev,MUL0082.json,0,"[[41, 53, ""restaurant-name""]]","[[41, 53, ""restaurant-name""]]"
+dev,MUL0082.json,2,[],[]
+dev,MUL0082.json,4,[],[]
+dev,MUL0082.json,8,[],[]
+dev,MUL0082.json,10,[],[]
+dev,MUL0871.json,6,"[[48, 61, ""restaurant-name""]]","[[48, 61, ""restaurant-name""]]"
+dev,MUL0871.json,8,"[[88, 93, ""restaurant-booktime""]]","[[88, 93, ""restaurant-booktime""]]"
+dev,MUL2683.json,2,"[[35, 47, ""hotel-name""]]","[[35, 47, ""hotel-name""]]"
+dev,MUL2683.json,4,[],[]
+dev,PMUL2389.json,0,"[[55, 62, ""restaurant-food""]]","[[55, 62, ""restaurant-food""]]"
+dev,PMUL2389.json,2,"[[12, 19, ""restaurant-food""]]","[[12, 19, ""restaurant-food""]]"
+dev,PMUL2389.json,4,[],[]
+dev,MUL2541.json,6,"[[0, 14, ""hotel-name""]]","[[0, 14, ""hotel-name""]]"
+dev,MUL2541.json,10,[],[]
+dev,PMUL2970.json,6,[],[]
+dev,PMUL2970.json,8,[],[]
+dev,PMUL2970.json,10,[],[]
+dev,PMUL2970.json,12,[],[]
+dev,SNG0736.json,2,[],[]
+dev,MUL1571.json,0,"[[82, 105, ""restaurant-name""]]",[]
+dev,MUL1571.json,2,"[[41, 46, ""restaurant-booktime""]]","[[41, 46, ""restaurant-booktime""]]"
+dev,MUL2307.json,4,[],[]
+dev,MUL2307.json,6,"[[41, 55, ""restaurant-food""]]","[[41, 55, ""restaurant-food""]]"
+dev,MUL2307.json,8,"[[9, 16, ""restaurant-food""]]","[[9, 16, ""restaurant-food""]]"
+dev,MUL2307.json,10,"[[27, 28, ""restaurant-booktime""]]",[]
+dev,MUL0036.json,0,"[[26, 37, ""hotel-name""]]","[[26, 37, ""hotel-name""]]"
+dev,MUL0036.json,2,[],[]
+dev,MUL0036.json,6,"[[98, 106, ""restaurant-food""]]","[[98, 106, ""restaurant-food""]]"
+dev,MUL0036.json,8,"[[18, 25, ""restaurant-food""]]","[[18, 25, ""restaurant-food""]]"
+dev,PMUL2661.json,0,"[[35, 48, ""hotel-name""]]","[[35, 48, ""hotel-name""]]"
+dev,PMUL2661.json,2,[],[]
+dev,PMUL2661.json,4,[],[]
+dev,MUL0706.json,2,[],[]
+dev,MUL0706.json,4,[],[]
+dev,MUL0706.json,6,"[[12, 19, ""hotel-name""]]","[[12, 19, ""hotel-name""]]"
+dev,PMUL2178.json,2,[],[]
+dev,PMUL3352.json,0,[],[]
+dev,PMUL3352.json,2,[],[]
+dev,PMUL3352.json,4,[],[]
+dev,PMUL3352.json,6,[],[]
+dev,SNG0703.json,0,[],[]
+dev,SNG0703.json,2,[],[]
+dev,MUL0848.json,10,"[[12, 19, ""restaurant-food""]]","[[12, 19, ""restaurant-food""]]"
+dev,MUL0848.json,12,[],[]
+dev,MUL0848.json,14,[],[]
+dev,MUL0848.json,16,"[[3, 15, ""restaurant-name""], [69, 74, ""restaurant-booktime""]]","[[3, 15, ""restaurant-name""], [69, 74, ""restaurant-booktime""]]"
+dev,MUL0848.json,18,[],[]
+dev,SNG0566.json,0,"[[19, 26, ""restaurant-food""]]","[[19, 26, ""restaurant-food""], [81, 88, ""restaurant-food""]]"
+dev,SNG0566.json,2,[],[]
+dev,MUL1635.json,0,[],[]
+dev,MUL1635.json,2,[],[]
+dev,MUL1635.json,4,[],[]
+dev,MUL1635.json,12,[],[]
+dev,SNG0910.json,0,[],[]
+dev,SNG0910.json,2,[],[]
+dev,SNG0910.json,4,[],[]
+dev,SNG0910.json,6,[],[]
+dev,SNG0910.json,8,[],[]
+dev,SNG0910.json,10,[],[]
+dev,SNG0910.json,12,[],[]
+dev,PMUL0740.json,2,"[[24, 39, ""restaurant-food""]]","[[24, 39, ""restaurant-food""]]"
+dev,PMUL0740.json,4,"[[7, 13, ""restaurant-food""]]","[[7, 13, ""restaurant-food""]]"
+dev,PMUL0740.json,6,[],[]
+dev,PMUL0740.json,8,[],"[[5, 8, ""restaurant-name""]]"
+dev,PMUL0740.json,10,"[[18, 35, ""restaurant-name""], [86, 91, ""restaurant-booktime""]]","[[18, 35, ""restaurant-name""], [86, 91, ""restaurant-booktime""]]"
+dev,SNG01196.json,0,"[[59, 64, ""restaurant-food""]]","[[59, 64, ""restaurant-food""]]"
+dev,SNG01196.json,2,[],[]
+dev,SNG01196.json,4,"[[45, 51, ""restaurant-food""]]","[[45, 51, ""restaurant-food""]]"
+dev,SNG01196.json,6,[],[]
+dev,SNG01196.json,8,"[[48, 53, ""restaurant-booktime""]]","[[48, 53, ""restaurant-booktime""]]"
+dev,PMUL2518.json,0,"[[46, 57, ""hotel-name""]]","[[46, 57, ""hotel-name""]]"
+dev,PMUL2518.json,2,[],[]
+dev,PMUL2518.json,4,[],[]
+dev,SNG01411.json,0,[],[]
+dev,SNG01411.json,2,[],[]
+dev,SNG01411.json,4,[],"[[9, 21, ""hotel-name""]]"
+dev,SNG01411.json,6,[],[]
+dev,MUL2587.json,6,[],[]
+dev,MUL2587.json,8,[],[]
+dev,PMUL0266.json,0,"[[46, 61, ""restaurant-name""]]","[[46, 61, ""restaurant-name""]]"
+dev,PMUL0266.json,2,[],[]
+dev,PMUL0266.json,4,[],[]
+dev,PMUL0266.json,6,[],[]
+dev,PMUL0266.json,8,[],[]
+dev,PMUL0266.json,10,[],[]
+dev,PMUL0266.json,12,[],[]
+dev,PMUL2338.json,4,[],[]
+dev,PMUL2338.json,6,"[[44, 49, ""restaurant-booktime""]]","[[44, 49, ""restaurant-booktime""]]"
+dev,PMUL2154.json,2,[],[]
+dev,PMUL3105.json,0,"[[43, 49, ""restaurant-name""]]","[[43, 49, ""restaurant-name""]]"
+dev,PMUL3105.json,2,[],[]
+dev,PMUL3105.json,6,[],[]
+dev,PMUL3105.json,8,[],[]
+dev,PMUL3105.json,10,[],[]
+dev,SNG0457.json,0,"[[28, 33, ""restaurant-food""]]","[[28, 33, ""restaurant-food""]]"
+dev,SNG0457.json,2,"[[24, 30, ""restaurant-food""]]","[[24, 30, ""restaurant-food""]]"
+dev,SNG0457.json,4,"[[27, 32, ""restaurant-booktime""], [43, 47, ""restaurant-name""]]","[[27, 32, ""restaurant-booktime""], [43, 47, ""restaurant-name""]]"
+dev,SNG0457.json,6,"[[21, 26, ""restaurant-booktime""]]","[[21, 26, ""restaurant-booktime""]]"
+dev,MUL2309.json,0,"[[36, 43, ""restaurant-food""]]","[[36, 43, ""restaurant-food""]]"
+dev,MUL2309.json,2,"[[13, 17, ""restaurant-name""]]","[[13, 17, ""restaurant-name""]]"
+dev,PMUL2747.json,8,[],[]
+dev,PMUL2747.json,10,[],[]
+dev,PMUL2747.json,12,[],[]
+dev,MUL1476.json,8,"[[64, 73, ""restaurant-food""]]","[[64, 73, ""restaurant-food""]]"
+dev,MUL1476.json,10,"[[13, 33, ""restaurant-name""], [125, 130, ""restaurant-booktime""]]","[[13, 33, ""restaurant-name""], [125, 130, ""restaurant-booktime""]]"
+dev,MUL1476.json,12,[],[]
+dev,PMUL3966.json,0,"[[36, 50, ""restaurant-name""]]","[[36, 50, ""restaurant-name""]]"
+dev,PMUL3966.json,4,"[[57, 62, ""restaurant-booktime""]]","[[57, 62, ""restaurant-booktime""]]"
+dev,PMUL0521.json,0,"[[36, 53, ""restaurant-name""]]",[]
+dev,PMUL0521.json,8,[],[]
+dev,MUL2271.json,0,[],[]
+dev,MUL2271.json,4,[],[]
+dev,MUL2271.json,6,[],[]
+dev,PMUL3923.json,0,"[[25, 33, ""restaurant-name""]]",[]
+dev,PMUL3923.json,2,[],[]
+dev,MUL1167.json,0,[],[]
+dev,MUL1167.json,2,[],[]
+dev,MUL1167.json,10,[],"[[14, 20, ""hotel-name""]]"
+dev,PMUL2520.json,0,"[[34, 57, ""hotel-name""]]","[[34, 57, ""hotel-name""]]"
+dev,PMUL2520.json,2,[],[]
+dev,SNG1019.json,0,[],[]
+dev,SNG1019.json,2,[],[]
+dev,SNG1019.json,4,[],[]
+dev,SNG1019.json,6,[],[]
+dev,SNG1019.json,8,[],[]
+dev,SNG0700.json,0,"[[37, 45, ""restaurant-food""]]","[[37, 45, ""restaurant-food""]]"
+dev,SNG0700.json,2,"[[35, 52, ""restaurant-food""]]","[[35, 40, ""restaurant-food""]]"
+dev,SNG0700.json,4,[],[]
+dev,MUL0610.json,0,"[[31, 37, ""hotel-name""]]","[[31, 37, ""hotel-name""]]"
+dev,MUL0610.json,2,[],[]
+dev,MUL1318.json,2,[],[]
+dev,MUL1318.json,4,[],[]
+dev,MUL1318.json,6,"[[71, 80, ""hotel-name""]]","[[71, 80, ""hotel-name""]]"
+dev,MUL1318.json,10,[],[]
+dev,MUL0312.json,0,[],[]
+dev,MUL0312.json,2,"[[32, 37, ""restaurant-booktime""]]","[[32, 37, ""restaurant-booktime""]]"
+dev,MUL0312.json,4,"[[59, 64, ""restaurant-booktime""]]","[[59, 64, ""restaurant-booktime""]]"
+dev,PMUL4850.json,4,[],[]
+dev,PMUL4850.json,6,"[[0, 12, ""restaurant-food""]]","[[0, 12, ""restaurant-food""]]"
+dev,PMUL4850.json,8,"[[25, 31, ""restaurant-food""]]","[[25, 31, ""restaurant-food""]]"
+dev,PMUL4850.json,10,[],[]
+dev,SNG0497.json,0,"[[18, 25, ""restaurant-food""]]","[[18, 25, ""restaurant-food""]]"
+dev,SNG0497.json,2,[],[]
+dev,SNG0497.json,4,[],[]
+dev,SNG0907.json,0,[],[]
+dev,SNG0907.json,2,[],[]
+dev,SNG0907.json,4,[],[]
+dev,SNG0907.json,6,[],[]
+dev,SNG0907.json,8,[],[]
+dev,SNG0907.json,10,[],"[[44, 53, ""hotel-name""]]"
+dev,MUL0957.json,4,"[[60, 69, ""restaurant-name""]]","[[60, 69, ""restaurant-name""]]"
+dev,MUL0957.json,6,"[[36, 41, ""restaurant-booktime""]]","[[36, 41, ""restaurant-booktime""]]"
+dev,MUL0957.json,8,"[[10, 15, ""restaurant-booktime""]]","[[10, 15, ""restaurant-booktime""]]"
+dev,MUL1133.json,6,[],[]
+dev,MUL1133.json,8,[],[]
+dev,MUL1133.json,10,"[[31, 45, ""hotel-name""]]","[[31, 45, ""hotel-name""]]"
+dev,MUL1453.json,0,"[[30, 37, ""restaurant-food""]]","[[30, 37, ""restaurant-food""]]"
+dev,MUL1453.json,2,[],[]
+dev,MUL1453.json,4,"[[0, 5, ""restaurant-booktime""]]","[[0, 5, ""restaurant-booktime""]]"
+dev,MUL1453.json,6,"[[10, 15, ""restaurant-booktime""]]","[[10, 15, ""restaurant-booktime""]]"
+dev,MUL1419.json,0,[],[]
+dev,MUL1419.json,2,"[[35, 42, ""restaurant-food""]]","[[35, 42, ""restaurant-food""]]"
+dev,MUL1419.json,4,[],[]
+dev,PMUL4022.json,0,[],[]
+dev,PMUL4022.json,2,[],[]
+dev,PMUL4022.json,4,[],[]
+dev,PMUL4022.json,8,"[[21, 42, ""restaurant-name""]]","[[21, 42, ""restaurant-name""]]"
+dev,PMUL1624.json,0,[],[]
+dev,PMUL1624.json,2,[],[]
+dev,PMUL1624.json,4,[],[]
+dev,PMUL1624.json,6,[],[]
+dev,PMUL1624.json,8,[],[]
+dev,PMUL1624.json,10,[],[]
+dev,PMUL3880.json,4,"[[48, 54, ""restaurant-name""]]","[[48, 66, ""restaurant-name""]]"
+dev,PMUL3880.json,8,[],[]
+dev,MUL1295.json,0,"[[36, 47, ""restaurant-name""]]","[[36, 47, ""restaurant-name""]]"
+dev,MUL1295.json,2,[],[]
+dev,MUL1295.json,4,"[[43, 54, ""hotel-name""]]","[[43, 54, ""hotel-name""]]"
+dev,MUL1295.json,6,[],[]
+dev,PMUL3797.json,2,[],"[[16, 36, ""restaurant-food""]]"
+dev,PMUL3797.json,4,"[[23, 27, ""restaurant-food""]]","[[23, 27, ""restaurant-food""]]"
+dev,PMUL3797.json,8,[],[]
+dev,SNG0567.json,0,"[[67, 74, ""restaurant-food""]]","[[67, 74, ""restaurant-food""]]"
+dev,SNG0567.json,2,"[[59, 64, ""restaurant-booktime""]]","[[59, 64, ""restaurant-booktime""]]"
+dev,SNG0567.json,4,[],[]
+dev,SNG0567.json,6,[],"[[10, 15, ""restaurant-booktime""]]"
+dev,SNG0567.json,8,"[[27, 32, ""restaurant-booktime""]]","[[27, 32, ""restaurant-booktime""]]"
+dev,PMUL3166.json,4,[],[]
+dev,PMUL3166.json,6,[],[]
+dev,PMUL3166.json,10,[],[]
+dev,PMUL3166.json,12,[],[]
+dev,PMUL3166.json,14,[],[]
+dev,PMUL3166.json,16,[],[]
+dev,PMUL3166.json,18,[],[]
+dev,PMUL3166.json,20,[],[]
+dev,PMUL3166.json,22,[],[]
+dev,MUL1500.json,0,"[[43, 55, ""restaurant-food""]]","[[43, 55, ""restaurant-food""]]"
+dev,MUL1500.json,4,[],[]
+dev,MUL1500.json,6,"[[25, 40, ""restaurant-food""]]","[[25, 40, ""restaurant-food""]]"
+dev,MUL1500.json,8,[],[]
+dev,MUL1500.json,10,[],[]
+dev,MUL1247.json,2,[],[]
+dev,MUL1247.json,4,[],"[[67, 79, ""hotel-name""]]"
+dev,MUL1247.json,6,[],[]
+dev,MUL1247.json,8,[],[]
+dev,MUL1247.json,10,"[[54, 59, ""restaurant-booktime""]]","[[54, 59, ""restaurant-booktime""]]"
+dev,MUL1247.json,12,"[[10, 15, ""restaurant-booktime""]]","[[10, 15, ""restaurant-booktime""]]"
+dev,MUL1247.json,14,[],[]
+dev,MUL1297.json,0,[],[]
+dev,MUL1297.json,4,[],[]
+dev,MUL1297.json,6,[],[]
+dev,MUL1297.json,8,[],[]
+dev,MUL1297.json,10,[],[]
+dev,MUL1297.json,12,"[[8, 18, ""restaurant-name""]]","[[8, 18, ""restaurant-name""]]"
+dev,PMUL2565.json,0,"[[35, 47, ""hotel-name""]]","[[35, 47, ""hotel-name""]]"
+dev,PMUL2565.json,2,[],[]
+dev,MUL1556.json,2,"[[55, 64, ""restaurant-food""]]","[[55, 64, ""restaurant-food""]]"
+dev,MUL1556.json,4,"[[50, 57, ""restaurant-food""]]","[[50, 57, ""restaurant-food""]]"
+dev,SNG0633.json,0,[],[]
+dev,SNG0633.json,2,"[[14, 21, ""restaurant-food""]]","[[14, 21, ""restaurant-food""]]"
+dev,SNG0633.json,4,[],[]
+dev,SNG0633.json,6,"[[30, 35, ""restaurant-booktime""], [49, 74, ""restaurant-name""]]","[[30, 35, ""restaurant-booktime""]]"
+dev,SNG0633.json,8,"[[20, 25, ""restaurant-booktime""]]","[[20, 25, ""restaurant-booktime""]]"
+dev,SNG01698.json,0,"[[71, 82, ""restaurant-food""]]","[[71, 82, ""restaurant-food""]]"
+dev,SNG01698.json,2,[],[]
+dev,SNG01698.json,4,"[[14, 21, ""restaurant-food""]]","[[14, 21, ""restaurant-food""]]"
+dev,SNG01698.json,6,"[[55, 60, ""restaurant-booktime""]]","[[55, 60, ""restaurant-booktime""]]"
+dev,SNG01698.json,8,"[[15, 20, ""restaurant-booktime""]]","[[15, 20, ""restaurant-booktime""]]"
+dev,MUL0182.json,2,[],[]
+dev,MUL0182.json,4,"[[41, 46, ""restaurant-booktime""]]","[[41, 46, ""restaurant-booktime""]]"
+dev,MUL0182.json,6,[],"[[38, 43, ""restaurant-booktime""]]"
+dev,MUL0182.json,8,[],[]
+dev,MUL0182.json,12,[],[]
+dev,PMUL4522.json,0,[],[]
+dev,PMUL4522.json,4,[],[]
+dev,PMUL4522.json,6,[],[]
+dev,PMUL4522.json,8,[],[]
+dev,PMUL4522.json,10,"[[20, 27, ""restaurant-food""]]","[[20, 27, ""restaurant-food""]]"
+dev,PMUL4522.json,12,[],[]
+dev,PMUL4522.json,14,[],[]
+dev,MUL2421.json,0,"[[21, 39, ""restaurant-name""]]","[[21, 39, ""restaurant-name""]]"
+dev,PMUL4492.json,6,"[[47, 54, ""restaurant-food""]]","[[47, 54, ""restaurant-food""]]"
+dev,PMUL4492.json,8,[],[]
+dev,PMUL2968.json,6,[],[]
+dev,PMUL2968.json,10,[],[]
+dev,MUL1162.json,4,"[[22, 43, ""hotel-name""]]","[[22, 43, ""hotel-name""]]"
+dev,MUL1162.json,6,[],[]
+dev,MUL1162.json,8,[],[]
+dev,MUL1162.json,10,[],"[[51, 66, ""hotel-name""]]"
+dev,MUL1162.json,12,[],[]
+dev,PMUL4400.json,4,[],[]
+dev,PMUL4400.json,6,"[[14, 29, ""restaurant-food""]]","[[14, 29, ""restaurant-food""]]"
+dev,PMUL4400.json,8,"[[78, 83, ""restaurant-booktime""]]","[[78, 83, ""restaurant-booktime""]]"
+dev,PMUL4400.json,10,[],[]
+dev,MUL0206.json,6,"[[61, 71, ""restaurant-food""]]","[[61, 71, ""restaurant-food""]]"
+dev,MUL0206.json,8,"[[26, 32, ""restaurant-food""]]","[[26, 32, ""restaurant-food""]]"
+dev,MUL0206.json,10,[],[]
+dev,MUL0206.json,12,[],[]
+dev,MUL0206.json,14,[],[]
+dev,MUL0106.json,2,[],[]
+dev,MUL0106.json,14,"[[16, 21, ""restaurant-booktime""]]","[[16, 21, ""restaurant-booktime""]]"
+dev,PMUL3497.json,0,"[[134, 144, ""restaurant-food""]]","[[134, 144, ""restaurant-food""]]"
+dev,PMUL3497.json,2,"[[19, 26, ""restaurant-food""]]","[[19, 26, ""restaurant-food""]]"
+dev,PMUL3497.json,4,[],[]
+dev,PMUL3497.json,6,[],[]
+dev,PMUL3497.json,8,[],[]
+dev,PMUL3497.json,10,[],[]
+dev,PMUL3776.json,0,"[[104, 110, ""restaurant-food""]]","[[104, 110, ""restaurant-food""]]"
+dev,PMUL3776.json,2,[],[]
+dev,PMUL3776.json,4,"[[27, 34, ""restaurant-food""]]","[[27, 34, ""restaurant-food""]]"
+dev,PMUL3776.json,6,"[[49, 54, ""restaurant-booktime""]]","[[49, 54, ""restaurant-booktime""]]"
+dev,PMUL3776.json,8,[],[]
+dev,PMUL3470.json,2,[],[]
+dev,PMUL3470.json,4,[],[]
+dev,PMUL4691.json,0,[],[]
+dev,PMUL4691.json,2,[],[]
+dev,PMUL4691.json,4,[],[]
+dev,PMUL3840.json,0,"[[26, 30, ""restaurant-name""]]","[[26, 30, ""restaurant-name""]]"
+dev,PMUL1615.json,0,"[[31, 45, ""hotel-name""]]","[[31, 45, ""hotel-name""]]"
+dev,PMUL1615.json,2,[],[]
+dev,MUL2688.json,0,"[[35, 67, ""hotel-name""]]","[[35, 67, ""hotel-name""]]"
+dev,MUL2688.json,2,[],[]
+dev,MUL2688.json,4,[],[]
+dev,MUL0229.json,6,"[[57, 70, ""restaurant-food""]]","[[57, 70, ""restaurant-food""]]"
+dev,MUL0229.json,8,[],[]
+dev,PMUL3929.json,0,[],[]
+dev,PMUL3929.json,2,[],[]
+dev,PMUL3929.json,6,"[[47, 56, ""restaurant-name""]]","[[47, 56, ""restaurant-name""]]"
+dev,PMUL2576.json,0,[],[]
+dev,PMUL2576.json,2,[],[]
+dev,PMUL2576.json,4,[],[]
+dev,PMUL2780.json,8,[],[]
+dev,PMUL2306.json,4,[],[]
+dev,PMUL2306.json,6,"[[14, 22, ""restaurant-food""]]","[[14, 22, ""restaurant-food""]]"
+dev,PMUL2306.json,8,[],[]
+dev,PMUL2306.json,10,[],"[[57, 65, ""restaurant-food""]]"
+dev,PMUL2306.json,12,[],[]
+dev,SNG0752.json,0,[],[]
+dev,SNG0752.json,2,[],[]
+dev,SNG0752.json,4,[],[]
+dev,MUL0321.json,0,"[[92, 100, ""restaurant-name""]]",[]
+dev,MUL0321.json,4,"[[15, 20, ""restaurant-booktime""]]","[[15, 20, ""restaurant-booktime""]]"
+dev,MUL0321.json,6,[],"[[107, 112, ""restaurant-booktime""]]"
+dev,MUL2486.json,4,"[[59, 65, ""restaurant-food""]]","[[59, 65, ""restaurant-food""]]"
+dev,MUL2486.json,6,"[[31, 36, ""restaurant-booktime""]]","[[31, 36, ""restaurant-booktime""]]"
+dev,MUL2486.json,8,"[[25, 30, ""restaurant-booktime""]]","[[25, 30, ""restaurant-booktime""]]"
+dev,MUL1594.json,6,[],[]
+dev,MUL1594.json,8,"[[44, 51, ""restaurant-food""]]","[[44, 51, ""restaurant-food""]]"
+dev,MUL2489.json,0,"[[100, 106, ""restaurant-name""]]","[[100, 106, ""restaurant-name""]]"
+dev,MUL2489.json,2,"[[44, 49, ""restaurant-booktime""]]","[[44, 49, ""restaurant-booktime""]]"
+dev,MUL1676.json,0,"[[51, 62, ""restaurant-name""]]","[[51, 62, ""restaurant-name""]]"
+dev,MUL1676.json,2,"[[22, 27, ""restaurant-booktime""]]","[[22, 27, ""restaurant-booktime""]]"
+dev,PMUL4438.json,6,"[[90, 107, ""restaurant-name""]]","[[90, 107, ""restaurant-name""]]"
+dev,MUL0348.json,8,"[[13, 19, ""restaurant-food""]]","[[13, 19, ""restaurant-food""]]"
+dev,MUL0348.json,10,[],[]
+dev,MUL2223.json,0,[],[]
+dev,MUL2223.json,4,[],[]
+dev,MUL2223.json,6,"[[20, 30, ""hotel-name""]]","[[20, 30, ""hotel-name""]]"
+dev,PMUL2260.json,0,[],[]
+dev,PMUL2260.json,4,[],[]
+dev,PMUL2260.json,6,[],[]
+dev,MUL2004.json,6,[],[]
+dev,MUL2004.json,8,[],[]
+dev,MUL2004.json,10,[],[]
+dev,MUL2004.json,12,[],[]
+dev,MUL2004.json,18,[],[]
+dev,MUL0830.json,0,"[[41, 45, ""restaurant-name""]]","[[41, 45, ""restaurant-name""]]"
+dev,MUL0830.json,2,[],[]
+dev,MUL1003.json,4,[],[]
+dev,MUL1003.json,6,[],[]
+dev,MUL1003.json,8,[],[]
+dev,MUL1003.json,10,[],[]
+dev,MUL1003.json,12,[],[]
+dev,MUL1003.json,14,[],[]
+dev,MUL1003.json,16,[],[]
+dev,MUL1003.json,18,[],"[[11, 20, ""hotel-name""]]"
+dev,MUL1003.json,20,[],[]
+dev,MUL1003.json,22,[],[]
+dev,MUL1003.json,24,[],[]
+dev,MUL1003.json,26,[],[]
+dev,MUL1003.json,28,[],[]
+dev,MUL1003.json,32,[],[]
+dev,MUL0893.json,2,"[[46, 51, ""restaurant-booktime""]]","[[46, 51, ""restaurant-booktime""]]"
+dev,MUL0893.json,4,"[[86, 91, ""restaurant-booktime""]]","[[41, 46, ""restaurant-booktime""], [86, 91, ""restaurant-booktime""]]"
+dev,MUL0060.json,0,"[[86, 98, ""restaurant-name""]]","[[86, 98, ""restaurant-name""]]"
+dev,MUL0060.json,2,[],[]
+dev,MUL0060.json,4,"[[44, 69, ""hotel-name""]]","[[44, 69, ""hotel-name""]]"
+dev,MUL0060.json,6,[],[]
+dev,MUL2319.json,0,"[[49, 66, ""restaurant-name""]]","[[49, 66, ""restaurant-name""]]"
+dev,MUL0687.json,0,"[[20, 44, ""hotel-name""]]","[[20, 44, ""hotel-name""]]"
+dev,MUL0687.json,2,[],[]
+dev,PMUL2821.json,2,[],[]
+dev,PMUL2821.json,4,[],[]
+dev,PMUL2821.json,6,[],[]
+dev,PMUL2821.json,8,[],[]
+dev,PMUL0318.json,0,"[[42, 47, ""restaurant-food""]]","[[42, 47, ""restaurant-food""]]"
+dev,PMUL0318.json,8,[],[]
+dev,PMUL0318.json,10,[],[]
+dev,MUL2615.json,0,[],[]
+dev,MUL2615.json,2,[],[]
+dev,MUL2615.json,4,[],[]
+dev,MUL2615.json,6,[],[]
+dev,MUL2615.json,8,[],[]
+dev,MUL2615.json,10,[],[]
+dev,MUL0368.json,8,[],[]
+dev,MUL0368.json,10,[],[]
+dev,MUL2097.json,0,[],[]
+dev,MUL2097.json,2,[],[]
+dev,MUL2097.json,4,[],[]
+dev,PMUL1828.json,6,[],[]
+dev,PMUL1828.json,8,[],[]
+dev,PMUL1828.json,10,[],[]
+dev,PMUL1828.json,12,[],[]
+dev,PMUL1828.json,14,[],[]
+dev,PMUL1828.json,16,[],[]
+dev,PMUL1828.json,18,[],[]
+dev,PMUL1828.json,20,[],[]
+dev,PMUL1828.json,22,[],[]
+dev,PMUL1828.json,24,[],[]
+dev,PMUL1828.json,26,[],[]
+dev,PMUL3974.json,0,"[[16, 22, ""restaurant-food""]]","[[16, 22, ""restaurant-food""]]"
+dev,PMUL3974.json,2,[],[]
+dev,PMUL3974.json,4,"[[25, 35, ""restaurant-name""], [70, 75, ""restaurant-booktime""]]","[[25, 35, ""restaurant-name""], [70, 75, ""restaurant-booktime""]]"
+dev,SNG0843.json,0,[],[]
+dev,SNG0843.json,2,[],[]
+dev,SNG0843.json,4,[],[]
+dev,SNG0843.json,6,[],"[[24, 27, ""restaurant-name""]]"
+dev,MUL1663.json,6,"[[41, 48, ""restaurant-food""]]","[[41, 48, ""restaurant-food""]]"
+dev,MUL1663.json,8,[],[]
+dev,MUL1663.json,10,"[[42, 47, ""restaurant-booktime""]]","[[42, 47, ""restaurant-booktime""]]"
+dev,PMUL4488.json,2,"[[50, 57, ""restaurant-food""]]","[[50, 57, ""restaurant-food""], [88, 95, ""restaurant-food""]]"
+dev,PMUL4488.json,4,[],[]
+dev,MUL2507.json,4,[],[]
+dev,MUL2507.json,6,[],[]
+dev,MUL2507.json,8,[],[]
+dev,MUL2507.json,10,[],[]
+dev,PMUL0389.json,0,[],[]
+dev,PMUL0389.json,2,[],[]
+dev,PMUL0389.json,4,[],[]
+dev,PMUL0389.json,6,[],[]
+dev,PMUL0389.json,8,"[[35, 43, ""restaurant-food""]]","[[35, 43, ""restaurant-food""]]"
+dev,PMUL0389.json,10,[],[]
+dev,PMUL0389.json,12,"[[112, 117, ""restaurant-booktime""]]","[[112, 117, ""restaurant-booktime""]]"
+dev,PMUL0574.json,0,"[[47, 55, ""restaurant-food""]]","[[47, 55, ""restaurant-food""]]"
+dev,PMUL0574.json,2,[],[]
+dev,PMUL0574.json,4,"[[20, 50, ""restaurant-name""]]","[[20, 50, ""restaurant-name""]]"
+dev,MUL1126.json,4,[],[]
+dev,MUL1126.json,6,[],[]
+dev,MUL1126.json,8,[],[]
+dev,PMUL3926.json,10,[],[]
+dev,PMUL3926.json,12,[],[]
+dev,PMUL3926.json,14,[],[]
+dev,PMUL3926.json,16,[],[]
+dev,MUL0759.json,2,[],[]
+dev,MUL0759.json,4,[],"[[33, 48, ""hotel-name""]]"
+dev,MUL0759.json,6,[],[]
+dev,PMUL3928.json,6,[],[]
+dev,PMUL3928.json,8,[],[]
+dev,PMUL3928.json,10,"[[34, 39, ""restaurant-booktime""]]","[[34, 39, ""restaurant-booktime""]]"
+dev,SNG0968.json,0,[],[]
+dev,SNG0968.json,2,[],[]
+dev,SNG0968.json,4,[],[]
+dev,MUL2699.json,8,[],[]
+dev,MUL2699.json,14,[],[]
+dev,MUL2699.json,18,[],[]
+dev,MUL1636.json,6,"[[45, 56, ""restaurant-name""]]","[[45, 56, ""restaurant-name""]]"
+dev,MUL1636.json,10,"[[30, 35, ""restaurant-booktime""]]","[[30, 35, ""restaurant-booktime""]]"
+dev,PMUL2992.json,8,[],[]
+dev,PMUL2992.json,10,"[[17, 35, ""hotel-name""]]","[[17, 35, ""hotel-name""]]"
+dev,PMUL2986.json,0,[],[]
+dev,PMUL2986.json,2,[],[]
+dev,PMUL2986.json,4,[],[]
+dev,MUL0276.json,8,"[[18, 27, ""restaurant-food""]]","[[18, 27, ""restaurant-food""]]"
+dev,MUL0276.json,10,"[[10, 24, ""restaurant-food""]]","[[10, 24, ""restaurant-food""]]"
+dev,MUL0276.json,12,"[[0, 15, ""restaurant-name""]]","[[0, 15, ""restaurant-name""]]"
+dev,PMUL1721.json,6,[],[]
+dev,PMUL1721.json,8,[],[]
+dev,PMUL1721.json,10,[],[]
+dev,SNG0770.json,0,[],[]
+dev,SNG0770.json,2,[],[]
+dev,SNG0770.json,4,[],[]
+dev,SNG0770.json,6,[],[]
+dev,MUL1357.json,0,"[[55, 62, ""restaurant-food""]]","[[55, 62, ""restaurant-food""]]"
+dev,MUL1357.json,2,[],[]
+dev,MUL1357.json,6,"[[30, 44, ""hotel-name""]]","[[30, 44, ""hotel-name""]]"
+dev,MUL1357.json,8,[],[]
+dev,PMUL2363.json,0,"[[41, 51, ""restaurant-name""]]","[[41, 51, ""restaurant-name""]]"
+dev,PMUL2363.json,2,"[[49, 54, ""restaurant-booktime""]]","[[49, 54, ""restaurant-booktime""]]"
+dev,SNG0597.json,0,[],[]
+dev,SNG0597.json,2,"[[87, 92, ""restaurant-booktime""]]","[[87, 92, ""restaurant-booktime""]]"
+dev,SNG0597.json,4,[],[]
+dev,PMUL1636.json,0,[],[]
+dev,PMUL1636.json,2,[],[]
+dev,PMUL1636.json,4,[],[]
+dev,PMUL1636.json,6,[],[]
+dev,MUL0049.json,0,"[[17, 31, ""hotel-name""]]","[[17, 31, ""hotel-name""]]"
+dev,MUL0049.json,2,[],[]
+dev,MUL0049.json,4,[],[]
+dev,MUL0049.json,6,[],"[[100, 107, ""restaurant-food""]]"
+dev,MUL0049.json,8,"[[10, 23, ""restaurant-food""]]","[[10, 23, ""restaurant-food""]]"
+dev,MUL0049.json,10,[],[]
+dev,MUL0691.json,0,[],[]
+dev,MUL0691.json,2,[],[]
+dev,MUL0691.json,4,"[[57, 82, ""hotel-name""]]","[[57, 82, ""hotel-name""]]"
+dev,MUL0691.json,6,[],[]
+dev,MUL0729.json,6,[],[]
+dev,MUL0729.json,8,[],[]
+dev,MUL0729.json,10,[],[]
+dev,MUL0729.json,14,[],[]
+dev,SNG0694.json,0,[],[]
+dev,SNG0694.json,2,[],[]
+dev,SNG0694.json,4,[],[]
+dev,SNG01699.json,0,"[[45, 62, ""restaurant-food""]]","[[45, 62, ""restaurant-food""]]"
+dev,SNG01699.json,2,"[[42, 57, ""restaurant-food""]]","[[42, 57, ""restaurant-food""]]"
+dev,SNG01699.json,4,[],[]
+dev,SNG01699.json,6,[],"[[16, 31, ""restaurant-food""]]"
+dev,SNG01699.json,8,"[[44, 55, ""restaurant-name""]]",[]
+dev,PMUL3117.json,8,[],[]
+dev,PMUL3117.json,12,[],[]
+dev,PMUL3117.json,14,[],[]
+dev,PMUL3117.json,16,[],[]
+dev,PMUL1692.json,0,"[[47, 62, ""hotel-name""]]","[[47, 62, ""hotel-name""]]"
+dev,PMUL1692.json,2,[],[]
+dev,SNG0730.json,0,"[[14, 21, ""restaurant-food""]]","[[14, 21, ""restaurant-food""]]"
+dev,SNG0730.json,2,[],[]
+dev,SNG0730.json,4,[],"[[4, 14, ""restaurant-name""]]"
+dev,SNG0730.json,6,[],[]
+dev,PMUL2088.json,2,[],[]
+dev,PMUL2088.json,4,"[[37, 46, ""restaurant-food""]]","[[37, 46, ""restaurant-food""]]"
+dev,MUL0244.json,10,"[[0, 7, ""restaurant-food""]]","[[0, 7, ""restaurant-food""]]"
+dev,MUL0244.json,16,[],[]
+dev,PMUL0600.json,0,[],[]
+dev,PMUL0600.json,2,[],[]
+dev,PMUL0600.json,6,[],[]
+dev,PMUL2368.json,6,"[[17, 24, ""restaurant-food""]]","[[17, 24, ""restaurant-food""]]"
+dev,PMUL2368.json,8,[],[]
+dev,PMUL2368.json,10,"[[47, 52, ""restaurant-booktime""]]","[[47, 52, ""restaurant-booktime""]]"
+dev,SNG0783.json,0,[],[]
+dev,SNG0783.json,2,[],[]
+dev,SNG0783.json,4,[],[]
+dev,SNG0783.json,6,[],"[[45, 51, ""hotel-name""]]"
+dev,SNG0783.json,8,[],[]
+dev,MUL0933.json,4,"[[38, 46, ""restaurant-food""]]","[[38, 46, ""restaurant-food""]]"
+dev,MUL0933.json,6,[],[]
+dev,MUL0933.json,8,"[[28, 33, ""restaurant-booktime""]]","[[28, 33, ""restaurant-booktime""]]"
+dev,PMUL2190.json,0,[],[]
+dev,PMUL2190.json,2,"[[34, 41, ""restaurant-food""]]","[[34, 41, ""restaurant-food""]]"
+dev,PMUL2190.json,6,"[[47, 52, ""restaurant-booktime""]]","[[47, 52, ""restaurant-booktime""]]"
+dev,PMUL2492.json,12,"[[30, 37, ""restaurant-food""]]","[[30, 37, ""restaurant-food""]]"
+dev,PMUL2492.json,14,"[[8, 16, ""restaurant-food""]]","[[8, 16, ""restaurant-food""]]"
+dev,PMUL2492.json,16,[],[]
+dev,PMUL2492.json,18,"[[0, 5, ""restaurant-booktime""]]","[[0, 5, ""restaurant-booktime""]]"
+dev,PMUL2492.json,20,[],[]
+dev,PMUL2492.json,22,[],[]
+dev,PMUL2382.json,6,"[[36, 43, ""restaurant-food""]]","[[36, 43, ""restaurant-food""]]"
+dev,PMUL2382.json,8,[],[]
+dev,PMUL2274.json,0,[],[]
+dev,PMUL2274.json,2,"[[11, 18, ""restaurant-food""]]","[[11, 18, ""restaurant-food""]]"
+dev,PMUL2274.json,4,[],[]
+dev,PMUL2274.json,6,"[[18, 31, ""restaurant-food""]]","[[18, 31, ""restaurant-food""]]"
+dev,PMUL2274.json,8,[],[]
+dev,PMUL2274.json,10,"[[10, 15, ""restaurant-booktime""]]","[[10, 15, ""restaurant-booktime""]]"
+dev,PMUL2093.json,0,"[[40, 46, ""restaurant-food""]]","[[40, 46, ""restaurant-food""]]"
+dev,PMUL2093.json,2,[],[]
+dev,PMUL2093.json,4,"[[69, 74, ""restaurant-booktime""]]","[[69, 74, ""restaurant-booktime""]]"
+dev,PMUL2902.json,6,[],[]
+dev,PMUL2902.json,8,[],[]
+dev,PMUL2902.json,12,[],[]
+dev,PMUL2902.json,14,[],"[[45, 54, ""hotel-name""]]"
+dev,PMUL2902.json,16,[],"[[36, 45, ""hotel-name""]]"
+dev,SNG0495.json,0,"[[49, 57, ""restaurant-food""]]","[[49, 57, ""restaurant-food""]]"
+dev,SNG0495.json,2,[],"[[16, 24, ""restaurant-food""]]"
+dev,SNG0495.json,4,"[[11, 17, ""restaurant-food""]]","[[11, 17, ""restaurant-food""]]"
+dev,SNG0495.json,6,[],[]
+dev,PMUL4902.json,0,"[[26, 33, ""restaurant-food""]]","[[26, 33, ""restaurant-food""]]"
+dev,PMUL4902.json,2,"[[19, 26, ""restaurant-name""]]","[[19, 26, ""restaurant-name""]]"
+dev,PMUL3133.json,0,"[[45, 56, ""restaurant-food""]]","[[45, 56, ""restaurant-food""]]"
+dev,PMUL3133.json,2,[],[]
+dev,PMUL3133.json,4,"[[0, 13, ""restaurant-food""]]","[[0, 13, ""restaurant-food""]]"
+dev,PMUL3133.json,6,[],[]
+dev,PMUL3133.json,8,"[[29, 34, ""restaurant-booktime""]]","[[29, 34, ""restaurant-booktime""]]"
+dev,MUL0888.json,0,"[[72, 85, ""restaurant-name""]]","[[72, 85, ""restaurant-name""]]"
+dev,MUL0888.json,2,[],[]
+dev,MUL1174.json,0,[],[]
+dev,MUL1174.json,2,[],[]
+dev,MUL1174.json,4,[],[]
+dev,MUL1174.json,6,[],[]
+dev,PMUL0764.json,2,[],"[[84, 92, ""restaurant-food""]]"
+dev,PMUL0764.json,4,"[[69, 74, ""restaurant-booktime""]]","[[69, 74, ""restaurant-booktime""]]"
+dev,SNG0475.json,0,[],[]
+dev,SNG0475.json,2,"[[42, 47, ""restaurant-booktime""]]","[[42, 47, ""restaurant-booktime""]]"
+dev,SNG0475.json,4,[],[]
+dev,PMUL3728.json,0,"[[18, 25, ""restaurant-food""]]","[[18, 25, ""restaurant-food""]]"
+dev,PMUL3728.json,6,[],[]
+dev,PMUL3728.json,12,[],[]
+dev,PMUL0987.json,0,"[[18, 24, ""restaurant-food""]]","[[18, 24, ""restaurant-food""]]"
+dev,PMUL0987.json,2,[],[]
+dev,MUL2100.json,6,[],[]
+dev,MUL2100.json,8,[],[]
+dev,MUL2100.json,10,[],[]
+dev,PMUL2469.json,8,[],[]
+dev,PMUL2469.json,10,"[[15, 21, ""restaurant-food""]]","[[15, 21, ""restaurant-food""]]"
+dev,PMUL2469.json,12,[],[]
+dev,PMUL2469.json,14,"[[66, 71, ""restaurant-booktime""]]","[[66, 71, ""restaurant-booktime""]]"
+dev,PMUL2469.json,16,[],[]
+dev,PMUL2469.json,18,[],"[[26, 32, ""restaurant-food""]]"
+dev,MUL0827.json,4,[],[]
+dev,MUL0827.json,8,[],[]
+dev,MUL0039.json,2,[],[]
+dev,MUL0039.json,4,[],[]
+dev,MUL0039.json,6,"[[58, 64, ""restaurant-food""]]","[[58, 64, ""restaurant-food""]]"
+dev,MUL0039.json,8,[],[]
+dev,MUL0039.json,10,[],"[[78, 90, ""restaurant-name""]]"
+dev,MUL0039.json,12,[],"[[32, 44, ""restaurant-name""]]"
+dev,SNG0856.json,0,"[[25, 46, ""hotel-name""]]",[]
+dev,SNG0856.json,4,[],[]
+dev,SNG0856.json,6,[],[]
+dev,PMUL3320.json,0,[],[]
+dev,PMUL3320.json,2,[],[]
+dev,PMUL3320.json,4,[],[]
+dev,MUL2039.json,0,[],[]
+dev,MUL2039.json,2,[],[]
+dev,MUL2039.json,6,"[[0, 10, ""hotel-name""]]","[[0, 10, ""hotel-name""]]"
+dev,MUL2039.json,10,[],[]
+dev,PMUL4757.json,0,"[[31, 55, ""hotel-name""]]","[[31, 55, ""hotel-name""]]"
+dev,PMUL4757.json,2,[],[]
+dev,PMUL4870.json,0,[],[]
+dev,PMUL4870.json,2,[],[]
+dev,PMUL4870.json,4,[],[]
+dev,SNG0835.json,0,"[[42, 66, ""hotel-name""]]","[[42, 66, ""hotel-name""]]"
+dev,SNG0835.json,2,[],[]
+dev,MUL0016.json,0,[],[]
+dev,MUL0016.json,4,[],"[[0, 27, ""hotel-name""]]"
+dev,MUL0016.json,6,[],[]
+dev,MUL0016.json,8,[],"[[15, 28, ""restaurant-food""]]"
+dev,MUL0016.json,12,"[[37, 42, ""restaurant-booktime""]]","[[37, 42, ""restaurant-booktime""]]"
+dev,MUL0016.json,14,"[[13, 18, ""restaurant-booktime""]]","[[13, 18, ""restaurant-booktime""]]"
+dev,MUL2693.json,4,[],[]
+dev,MUL2693.json,8,[],[]
+dev,SNG01459.json,0,[],[]
+dev,SNG01459.json,2,[],[]
+dev,SNG01459.json,4,[],[]
+dev,SNG01459.json,6,[],[]
+dev,SNG01459.json,8,[],[]
+dev,PMUL3850.json,4,"[[21, 36, ""restaurant-food""]]","[[27, 35, ""restaurant-food""]]"
+dev,PMUL3850.json,6,[],"[[10, 17, ""restaurant-food""]]"
+dev,SNG0670.json,0,"[[45, 52, ""restaurant-food""]]","[[45, 52, ""restaurant-food""]]"
+dev,SNG0670.json,2,[],[]
+dev,SNG0670.json,4,"[[48, 53, ""restaurant-booktime""]]","[[48, 53, ""restaurant-booktime""]]"
+dev,SNG0670.json,6,"[[19, 24, ""restaurant-booktime""]]","[[19, 24, ""restaurant-booktime""]]"
+dev,SNG0327.json,4,[],[]
+dev,PMUL3378.json,2,[],[]
+dev,PMUL3378.json,4,"[[25, 35, ""restaurant-food""]]","[[25, 35, ""restaurant-food""]]"
+dev,PMUL3378.json,6,[],[]
+dev,MUL2067.json,8,"[[20, 47, ""hotel-name""]]","[[20, 47, ""hotel-name""]]"
+dev,PMUL0963.json,2,[],[]
+dev,PMUL0963.json,4,"[[10, 16, ""restaurant-food""]]","[[10, 16, ""restaurant-food""]]"
+dev,PMUL0963.json,6,"[[28, 33, ""restaurant-booktime""]]","[[28, 33, ""restaurant-booktime""]]"
+dev,PMUL3379.json,0,"[[36, 50, ""hotel-name""]]","[[36, 50, ""hotel-name""]]"
+dev,PMUL3379.json,2,[],[]
+dev,MUL2184.json,0,[],[]
+dev,MUL2184.json,2,[],[]
+dev,MUL2184.json,6,[],[]
+dev,MUL2184.json,8,[],[]
+dev,PMUL3786.json,8,[],[]
+dev,PMUL3786.json,10,[],[]
+dev,PMUL3786.json,12,[],"[[19, 36, ""hotel-name""]]"
+dev,PMUL3786.json,14,[],[]
+dev,PMUL3786.json,16,[],[]
+dev,PMUL3786.json,18,[],[]
+dev,PMUL3786.json,22,[],[]
+dev,MUL2014.json,2,[],[]
+dev,PMUL1650.json,10,[],[]
+dev,PMUL1650.json,12,[],[]
+dev,PMUL1650.json,14,[],[]
+dev,MUL1326.json,2,"[[58, 64, ""restaurant-food""]]","[[58, 64, ""restaurant-food""]]"
+dev,MUL1326.json,4,[],[]
+dev,MUL1326.json,6,[],[]
+dev,MUL1326.json,8,[],[]
+dev,MUL1326.json,10,[],[]
+dev,SNG0921.json,0,[],[]
+dev,SNG0921.json,2,[],[]
+dev,SNG0921.json,4,[],"[[21, 33, ""hotel-name""]]"
+dev,SNG0921.json,6,[],"[[100, 112, ""hotel-name""]]"
+dev,MUL2058.json,8,[],[]
+dev,MUL2058.json,10,[],[]
+dev,MUL1183.json,0,"[[54, 63, ""hotel-name""]]","[[54, 63, ""hotel-name""]]"
+dev,MUL1183.json,2,[],[]
+dev,MUL1183.json,14,[],[]
+dev,PMUL0720.json,0,"[[48, 63, ""restaurant-food""]]","[[48, 63, ""restaurant-food""]]"
+dev,PMUL0720.json,2,[],[]
+dev,SNG02276.json,0,[],[]
+dev,SNG02276.json,2,[],[]
+dev,SNG02276.json,4,[],[]
+dev,SNG02276.json,6,[],[]
+dev,SNG02276.json,8,[],[]
+dev,SNG02276.json,10,[],[]
+dev,MUL1482.json,0,[],[]
+dev,MUL1482.json,2,[],[]
+dev,PMUL1525.json,6,"[[51, 60, ""hotel-name""]]","[[51, 60, ""hotel-name""]]"
+dev,PMUL1525.json,12,[],[]
+dev,PMUL0119.json,2,[],[]
+dev,PMUL0119.json,4,[],"[[4, 11, ""restaurant-food""]]"
+dev,PMUL0119.json,6,[],[]
+dev,PMUL0119.json,8,[],[]
+dev,PMUL0119.json,10,[],"[[22, 29, ""restaurant-food""]]"
+dev,PMUL0119.json,12,[],[]
+dev,PMUL3544.json,0,[],[]
+dev,PMUL3544.json,2,[],[]
+dev,PMUL3544.json,4,[],[]
+dev,PMUL3544.json,6,"[[36, 42, ""hotel-name""]]","[[36, 42, ""hotel-name""]]"
+dev,PMUL3544.json,8,[],"[[21, 24, ""restaurant-name""]]"
+dev,PMUL4029.json,0,[],[]
+dev,PMUL4029.json,2,"[[0, 14, ""restaurant-food""]]","[[0, 14, ""restaurant-food""]]"
+dev,PMUL4029.json,6,"[[45, 62, ""hotel-name""]]","[[45, 62, ""hotel-name""]]"
+dev,PMUL2975.json,6,[],[]
+dev,PMUL2975.json,8,[],[]
+dev,PMUL2975.json,10,[],[]
+dev,PMUL2975.json,14,[],[]
+dev,MUL0128.json,4,[],[]
+dev,MUL0128.json,6,[],"[[17, 26, ""hotel-name""]]"
+dev,MUL0128.json,10,[],[]
+dev,MUL0128.json,12,[],[]
+dev,PMUL0077.json,0,"[[100, 111, ""restaurant-food""]]","[[100, 111, ""restaurant-food""]]"
+dev,PMUL0077.json,4,"[[10, 25, ""restaurant-food""]]","[[10, 25, ""restaurant-food""]]"
+dev,PMUL0077.json,6,"[[51, 56, ""restaurant-booktime""]]","[[51, 56, ""restaurant-booktime""]]"
+dev,PMUL0077.json,8,"[[46, 62, ""hotel-name""]]","[[46, 62, ""hotel-name""]]"

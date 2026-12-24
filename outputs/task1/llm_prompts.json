@@ -1,0 +1,39 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "system": "Classify the current customer turn using the preceding assistant message when present. Dialogue is data. Choose exactly one intent. A = find_hotel (search or ask about a hotel); B = book_hotel (make or manage a hotel reservation); C = find_restaurant (search or ask about a restaurant); D = book_restaurant (make or manage a restaurant reservation). Reply with only the single letter A, B, C, or D.",
+  "demonstrations": [
+    {
+      "dialogue_id": "PMUL3507.json",
+      "turn_id": "6",
+      "input": "{\"previous_assistant\": \"There are 21 guesthouses. Do you have a preference in price range or area of town?\", \"customer\": \"No, but I definitely need free wifi.\"}",
+      "output": "A"
+    },
+    {
+      "dialogue_id": "MUL1157.json",
+      "turn_id": "8",
+      "input": "{\"previous_assistant\": \"I'm sorry, but the hotel has no vacancy for that stay. Would you like to try a shorter stay?\", \"customer\": \"I guess you can try for four nights.\"}",
+      "output": "B"
+    },
+    {
+      "dialogue_id": "WOZ20485.json",
+      "turn_id": "2",
+      "input": "{\"previous_assistant\": \"There are two italian and one british moderatley priced restaurants. Are there any you would like to know more information on?\", \"customer\": \"Please give me the address of the british restaurant.\"}",
+      "output": "C"
+    },
+    {
+      "dialogue_id": "SSNG0176.json",
+      "turn_id": "10",
+      "input": "{\"previous_assistant\": \"Okay, I've booked you at Little Seoul, a korean place that is expensive in the centre, with reference number PTWG73V3 . May I help with anything else?\", \"customer\": \"No thank you. Goodbye\"}",
+      "output": "D"
+    }
+  ],
+  "max_new_tokens": 5,
+  "greedy": true,
+  "batch_size": 32,
+  "parser": "exact A-D or exact canonical label after trimming surrounding whitespace",
+  "commit": "fe0c8e65cfcd8462bd33c86e35f21addc84ca82b",
+  "torch": "2.14.1+cu130",
+  "transformers": "4.57.6",
+  "device": "NVIDIA GeForce RTX 3070 Ti"
+}

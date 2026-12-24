@@ -1,0 +1,4 @@
+split,dialogues,user_turns,multiple_intents,eligible,missing_system,no_intent,other_intent,repeated_user_rows,repeated_pairs
+train,8437,56776,6946,21856,3773,8879,19095,1334,371
+dev,1000,7374,905,2485,415,1166,2818,10,3
+test,1000,7372,932,2473,402,1121,2846,31,8

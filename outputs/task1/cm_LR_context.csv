@@ -1,0 +1,5 @@
+,find_hotel,book_hotel,find_restaurant,book_restaurant
+find_hotel,909,21,25,8
+book_hotel,52,294,4,3
+find_restaurant,20,1,826,17
+book_restaurant,3,7,47,236

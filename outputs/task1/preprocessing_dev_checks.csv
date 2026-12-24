@@ -1,0 +1,10 @@
+variant,change,dev_macro_f1,features,change_pp
+Project pipeline (selected LR_context),reference,0.9149966414627397,23424.0,0.0
+Original case kept,lowercase=False,0.9065286316072464,27059.0,-0.8468009855493341
+scikit-learn default token pattern,"drops 1-character words, splits apostrophes",0.9070643123242368,23079.0,-0.7932329138502947
+English stop-word removal,scikit-learn stop-word list,0.9009347018807496,19583.0,-1.406193958199009
+Porter stemming,nltk PorterStemmer,0.9140899116074211,21859.0,-0.09067298553185887
+Raw term frequency,sublinear_tf=False,0.90721407633513,23424.0,-0.7782565127609775
+No speaker words,drop 'assistant'/'customer' markers,0.9087250849212267,23779.0,-0.6271556541513013
+min_df = 1 (best grid setting),from the validation grid (Table A1),0.9148898751781998,,-0.010676628453998305
+Single words only (best grid setting),from the validation grid (Table A1),0.9036405516123032,,-1.1356089850436568

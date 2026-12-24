@@ -1,0 +1,31 @@
+split,dialogue_id,turn_id,prediction,cause,explanation
+test,SNG0691.json,2,find_restaurant,mixed_search_and_booking_cues,The customer narrows the search (an expensive British place) and asks for a reservation in the same turn. The label treats the reservation as the intent; the model followed the search wording.
+test,MUL2053.json,18,book_restaurant,closing_turn_no_task_cue,"A goodbye with no task words. The label carries the earlier restaurant search forward, so the model can only guess."
+test,MUL1202.json,16,book_hotel,gold_search_despite_booking_cue,"The customer gives the party size and number of nights, which look like booking details, but the label is still a hotel search. The booking step had not yet been marked as active."
+test,PMUL2330.json,12,book_restaurant,gold_search_despite_booking_cue,"The customer clearly asks to check a reservation, but the label stays on restaurant search, probably because the annotation lags behind the conversation."
+test,MUL1569.json,16,find_hotel,domain_not_named,"The customer turns down a booking and asks for a postcode. Neither turn names the service, and the model picked hotel instead of restaurant."
+test,MUL1552.json,12,book_hotel,domain_not_named,"""I need it for 8 people"" after ""For how many people?"" fits a hotel or a restaurant booking equally well; only earlier turns show it is a restaurant."
+test,PMUL4964.json,10,find_hotel,domain_not_named,A reply about price range with no service word in either turn. The model chose hotel; the label is restaurant.
+test,MUL1110.json,2,find_restaurant,domain_not_named,"The customer asks for the area and phone number of ""they"". The address in the assistant's turn does not show whether this is a hotel or a restaurant."
+test,MUL0018.json,4,book_restaurant,gold_search_despite_booking_cue,"The customer says ""I would like to book a table for 2"", yet the label is restaurant search. A clear booking request labelled as a search, probably annotation lag."
+test,SNG0466.json,4,book_restaurant,gold_search_despite_booking_cue,"A clear reservation request for a named restaurant, labelled as restaurant search. The model's prediction matches the wording better than the label does."
+test,MUL2284.json,0,find_hotel,mixed_search_and_booking_cues,The opening turn names a specific B&B and asks about availability. The label reads it as a booking and the model as a search; both readings are reasonable.
+test,PMUL0267.json,2,find_hotel,domain_not_named,"An area preference (""the centre of town"") with no service word. The model guessed hotel; the label is restaurant."
+test,SNG0964.json,6,book_hotel,gold_search_despite_booking_cue,"""Please book for 4 people"" is a direct booking request, but the label is hotel search."
+test,MUL2139.json,2,find_restaurant,domain_not_named,"""I would prefer that be expensive"" answers a price question; nothing in either turn says hotel or restaurant."
+test,PMUL0117.json,14,find_hotel,domain_not_named,"While looking for a restaurant, the customer mentions ""the hotel"" as a reference point for price, and that word pulled the model towards hotel."
+test,MUL0286.json,6,find_restaurant,model_missed_explicit_cue,"A clear request (""Please book a table for 4 at Charlie Chan"") after a list of options, but the model predicted a search. This is a genuine model error."
+test,PMUL3439.json,20,find_hotel,gold_booking_without_booking_cue,"The customer says they do not need a reservation and only asks for details, yet the label is hotel booking. The label contradicts the text."
+test,PMUL4011.json,10,find_restaurant,domain_not_named,"""Could I have the phone number too?"" after a postcode; the service is only clear from earlier turns."
+test,MUL1342.json,20,find_hotel,closing_turn_no_task_cue,"Closing thanks after a taxi booking. The label carries an earlier hotel booking, which this turn does not mention."
+test,MUL1560.json,14,find_restaurant,gold_booking_without_booking_cue,"The customer asks whether the restaurant is in the centre, which is a search-style question, but the label is restaurant booking, carried over from earlier."
+test,PMUL3886.json,0,find_restaurant,mixed_search_and_booking_cues,"One opening turn both searches (""looking for a nice restaurant"") and books (""book a table for 4""). The label picks booking; the model picks search."
+test,PMUL1834.json,14,book_restaurant,domain_not_named,"""There will be 8 of us"" answers a party-size question that could be for a hotel or a restaurant. The model chose restaurant; the label is hotel."
+test,MUL0034.json,8,find_restaurant,gold_booking_without_booking_cue,"The customer says ""I need to find a restaurant"", but the label is restaurant booking. The label contradicts the search wording."
+test,MUL0374.json,10,find_restaurant,mixed_search_and_booking_cues,The customer books a table and asks for the phone number and postcode in one turn. The label is booking; the model followed the information request.
+test,MUL2177.json,6,book_hotel,mixed_search_and_booking_cues,"A search reply that mentions a ""3 day stay"". The length of stay looks like a booking detail, but the label is still a search."
+test,SNG01551.json,10,find_hotel,gold_booking_without_booking_cue,"The customer picks an area (""The centre will be fine"") during a hotel search, but the label is hotel booking, carried over from the dialogue state."
+test,PMUL0048.json,4,find_hotel,domain_not_named,"""Is there any located in the centre?"" has no service word in either turn. The model guessed hotel; the label is restaurant."
+test,PMUL0048.json,16,find_hotel,closing_turn_no_task_cue,"Closing thanks after the assistant gives the hotel name. The hotel-booking label comes from earlier in the dialogue, not from this turn."
+test,PMUL3158.json,8,book_restaurant,gold_search_despite_booking_cue,"The customer gives an area and asks to book a table for 6 at 17:45, but the label is restaurant search: a clear booking request labelled as a search."
+test,MUL0306.json,8,book_restaurant,gold_search_despite_booking_cue,"""Yes, please book a reservation for 7 people"" is labelled restaurant search despite the clear booking request, probably annotation lag."

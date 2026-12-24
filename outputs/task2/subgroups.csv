@@ -1,0 +1,25 @@
+group,turns,spans,system,f1,false_spans_per_100_turns
+intent = find_hotel,963,118,Dictionary,0.92,1.7653167185877465
+intent = find_hotel,963,118,BERT_user,0.904,1.9730010384215992
+intent = find_hotel,963,118,BERT_context,0.9416666666666667,0.9345794392523364
+intent = book_hotel,353,14,Dictionary,0.7878787878787878,1.6997167138810199
+intent = book_hotel,353,14,BERT_user,0.8484848484848484,1.4164305949008498
+intent = book_hotel,353,14,BERT_context,0.9032258064516129,0.8498583569405099
+intent = find_restaurant,864,422,Dictionary,0.922722029988466,5.208333333333333
+intent = find_restaurant,864,422,BERT_user,0.9267734553775744,5.439814814814815
+intent = find_restaurant,864,422,BERT_context,0.935632183908046,4.74537037037037
+intent = book_restaurant,293,229,Dictionary,0.9157667386609071,7.508532423208191
+intent = book_restaurant,293,229,BERT_user,0.9491525423728814,6.484641638225256
+intent = book_restaurant,293,229,BERT_context,0.9421841541755889,6.143344709897611
+turns with at least one slot,759,783,Dictionary,0.9585492227979275,2.766798418972332
+turns with at least one slot,759,783,BERT_user,0.9630573248407643,4.084321475625823
+turns with at least one slot,759,783,BERT_context,0.9586776859504131,4.743083003952569
+turns with no slot,1714,0,Dictionary,0.0,4.025670945157526
+turns with no slot,1714,0,BERT_user,0.0,3.442240373395566
+turns with no slot,1714,0,BERT_context,0.0,2.042007001166861
+"name slot, service word in turn",170,173,Dictionary,0.9507246376811593,4.705882352941177
+"name slot, service word in turn",170,173,BERT_user,0.9340974212034383,7.647058823529412
+"name slot, service word in turn",170,173,BERT_context,0.9195402298850575,8.823529411764707
+"name slot, no service word in turn",92,111,Dictionary,0.9351851851851852,4.3478260869565215
+"name slot, no service word in turn",92,111,BERT_user,0.9237668161434976,9.782608695652174
+"name slot, no service word in turn",92,111,BERT_context,0.9375,8.695652173913043

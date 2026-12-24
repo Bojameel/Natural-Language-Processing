@@ -1,0 +1,7 @@
+assistant,customer,intent,confidence,details,reply,ms
+,Book an Italian restaurant at 7 pm.,book_restaurant,0.9309,Italian (restaurant-food); 7 pm (restaurant-booktime),"Before I book a restaurant table, please confirm these details: food: Italian, booktime: 7 pm.",11.6
+I have 3 options. Would you like me to book one?,"Yes please, the Acorn Guest House for 2 nights.",book_hotel,0.8194,Acorn Guest House (hotel-name),"Before I book a hotel, please confirm these details: name: Acorn Guest House.",11.0
+Shall I reserve a table for you?,"Yes, please.",book_restaurant,0.6404,,I am not sure what you would like to do. Do you want to search for or book a hotel or a restaurant?,10.9
+,Is there a cheap guesthouse in the north with free parking?,find_hotel,0.9945,,I will search for a hotel.,11.0
+,I need a taxi to the train station.,find_restaurant,0.6467,,I am not sure what you would like to do. Do you want to search for or book a hotel or a restaurant?,12.8
+I have 3 options. Would you like me to book one?,"Yes please, book a table for 4 at the Golden House at 19:30. We would like Chinese food.",find_restaurant,0.5159,19:30 (restaurant-booktime); Chinese (restaurant-food),I am not sure what you would like to do. Do you want to search for or book a hotel or a restaurant?,12.1

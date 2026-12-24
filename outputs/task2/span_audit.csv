@@ -1,0 +1,4 @@
+split,turns,turns_with_slots,turns_without_slots,hotel-name,restaurant-name,restaurant-food,restaurant-booktime,spans
+train,21856,6209,15647,849,840,3292,1376,6357
+dev,2485,769,1716,130,120,327,209,786
+test,2473,759,1714,132,130,325,196,783

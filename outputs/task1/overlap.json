@@ -1,0 +1,9 @@
+{
+  "unique_text_overlap": {
+    "train-dev": 121,
+    "train-test": 167,
+    "dev-test": 36
+  },
+  "conflicting_texts": 152,
+  "conflicting_pairs": 10
+}

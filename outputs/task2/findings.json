@@ -1,0 +1,102 @@
+{
+  "selected": "BERT_user",
+  "selection": "highest development micro-F1",
+  "test": {
+    "Dictionary": {
+      "dev_f1": 0.904675,
+      "test_precision": 0.891566,
+      "test_recall": 0.945083,
+      "test_f1": 0.917545,
+      "test_macro_f1": 0.910223,
+      "tp": 740,
+      "fp": 90,
+      "fn": 43,
+      "ms_per_turn": 0.0335
+    },
+    "BERT_user": {
+      "dev_f1": 0.921866,
+      "test_precision": 0.893617,
+      "test_recall": 0.965517,
+      "test_f1": 0.928177,
+      "test_macro_f1": 0.917518,
+      "tp": 756,
+      "fp": 90,
+      "fn": 27,
+      "ms_per_turn": 0.388054
+    },
+    "BERT_context": {
+      "dev_f1": 0.91978,
+      "test_precision": 0.913939,
+      "test_recall": 0.962963,
+      "test_f1": 0.937811,
+      "test_macro_f1": 0.926639,
+      "tp": 754,
+      "fp": 71,
+      "fn": 29,
+      "ms_per_turn": 0.650609
+    }
+  },
+  "bootstrap": [
+    {
+      "system": "Dictionary",
+      "low": 0.901125,
+      "high": 0.933336,
+      "share_above_zero": null
+    },
+    {
+      "system": "BERT_user",
+      "low": 0.912008,
+      "high": 0.943782,
+      "share_above_zero": null
+    },
+    {
+      "system": "BERT_context",
+      "low": 0.9218,
+      "high": 0.953087,
+      "share_above_zero": null
+    },
+    {
+      "system": "BERT_context minus BERT_user (points)",
+      "low": -0.29039,
+      "high": 2.213166,
+      "share_above_zero": 0.931
+    },
+    {
+      "system": "BERT_user minus Dictionary (points)",
+      "low": -0.339754,
+      "high": 2.519109,
+      "share_above_zero": 0.939
+    }
+  ],
+  "timing": {
+    "BERT_user": {
+      "ms_per_turn_batched": 0.3880540234534392,
+      "bio_repairs_test": 9
+    },
+    "BERT_context": {
+      "ms_per_turn_batched": 0.6506093813176523,
+      "bio_repairs_test": 7
+    },
+    "Dictionary": {
+      "ms_per_turn_batched": 0.033500141185899966,
+      "bio_repairs_test": 0
+    }
+  },
+  "dictionary_min_count": 3,
+  "error_counts": {
+    "spurious": 70,
+    "boundary": 18,
+    "missed": 9,
+    "overlapping, other type": 2
+  },
+  "environment": {
+    "python": "3.13.17",
+    "os": "Windows-11-10.0.26300-SP0",
+    "device": "NVIDIA GeForce RTX 3070 Ti",
+    "torch": "2.14.1+cu130",
+    "transformers": "4.57.6",
+    "scikit_learn": "1.6.1",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3"
+  }
+}

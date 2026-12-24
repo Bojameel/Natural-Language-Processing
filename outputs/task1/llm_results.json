@@ -1,0 +1,28 @@
+{
+  "selected": "few_shot",
+  "n": 2473,
+  "invalid": 11,
+  "dev": {
+    "zero_shot": {
+      "n": 2485,
+      "accuracy": 0.6977867203219316,
+      "macro_f1": 0.5279952128500953,
+      "invalid": 0
+    },
+    "few_shot": {
+      "n": 2485,
+      "accuracy": 0.7098591549295775,
+      "macro_f1": 0.5447399397812347,
+      "invalid": 8
+    }
+  },
+  "test_seconds": 113.56559249999964,
+  "ms_per_turn": 45.92219672462581,
+  "single_request_median_ms": 79.0058500001578,
+  "single_request_n": 16,
+  "cost_note": "USD 0.0000 at USD 0/hour. Local or free GPU; no paid API, cloud GPU or compute units were billed. Electricity and hardware excluded.",
+  "usd_per_1000_at_assumed_rate": 0.0,
+  "gpu_hours_per_1000": 0.012756165756840503,
+  "device": "NVIDIA GeForce RTX 3070 Ti",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306"
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "reason": "Short reply",
+    "dialogue_id": "SSNG0100.json",
+    "turn_id": "8",
+    "raw": "Yes, please.",
+    "system": "I have Restaurant One Seven in the moderate price range. Would you like me to book a reservation?",
+    "tokens": "yes · please",
+    "gold": "book_restaurant"
+  },
+  {
+    "reason": "Negation",
+    "dialogue_id": "PMUL0121.json",
+    "turn_id": "8",
+    "raw": "No, I don't have a preference, but I need the phone number and postcode.",
+    "system": "There are 9 expensive restaurants in the west area. Do you prefer a certain type of food?",
+    "tokens": "no · i · don't · have · a · preference · but · i · need · the · phone · number · and · postcode",
+    "gold": "find_restaurant"
+  },
+  {
+    "reason": "Number",
+    "dialogue_id": "PMUL4398.json",
+    "turn_id": "8",
+    "raw": "i want to book it for 2 people and 2 nights starting from saturday.",
+    "system": "Sure, when would you like that reservation?",
+    "tokens": "i · want · to · book · it · for · 2 · people · and · 2 · nights · starting · from · saturday",
+    "gold": "book_hotel"
+  }
+]

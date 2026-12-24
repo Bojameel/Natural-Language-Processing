@@ -1,0 +1,25 @@
+{
+  "multiple_intents": {
+    "dialogue_id": "PMUL4398.json",
+    "turn_id": "0",
+    "customer": "i need a place to dine in the center thats expensive",
+    "active_intents": [
+      "find_hotel",
+      "find_restaurant"
+    ]
+  },
+  "no_intent": {
+    "dialogue_id": "PMUL4398.json",
+    "turn_id": "10",
+    "customer": "That is all I need to know. Thanks, good bye.",
+    "active_intents": []
+  },
+  "other_intent": {
+    "dialogue_id": "PMUL3484.json",
+    "turn_id": "16",
+    "customer": "Great. One more thing. Can you book a taxi between the two places? I'd like to arrive at the restaurant in time for my reservation.",
+    "active_intents": [
+      "find_taxi"
+    ]
+  }
+}

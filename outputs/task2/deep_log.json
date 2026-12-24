@@ -1,0 +1,110 @@
+{
+  "BERT_user": {
+    "model": "distilbert/distilbert-base-uncased",
+    "revision": "12040accade4e8a0f71eabdb258fecc2e7e948be",
+    "input": "customer only",
+    "epochs": [
+      {
+        "epoch": 1,
+        "train_loss": 0.20029101093159238,
+        "dev_loss": 0.026007239775398608,
+        "dev_precision": 0.8281596452328159,
+        "dev_recall": 0.950381679389313,
+        "dev_f1": 0.8850710900473934,
+        "bio_repairs": 9
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.017841043812273912,
+        "dev_loss": 0.02000204503547468,
+        "dev_precision": 0.8797687861271676,
+        "dev_recall": 0.9681933842239185,
+        "dev_f1": 0.9218655360387644,
+        "bio_repairs": 8
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.01268978590767157,
+        "dev_loss": 0.02216451921475905,
+        "dev_precision": 0.8708189158016147,
+        "dev_recall": 0.960559796437659,
+        "dev_f1": 0.9134906231094979,
+        "bio_repairs": 7
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.009177781691296452,
+        "dev_loss": 0.02188000867032714,
+        "dev_precision": 0.8802816901408451,
+        "dev_recall": 0.9541984732824428,
+        "dev_f1": 0.9157509157509158,
+        "bio_repairs": 5
+      }
+    ],
+    "best_epoch": 2,
+    "seconds_including_validation": 132.26633760000004,
+    "batch_size": 32,
+    "learning_rate": 3e-05,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.1,
+    "max_length": 128,
+    "seed": 42,
+    "device": "NVIDIA GeForce RTX 3070 Ti",
+    "torch": "2.14.1+cu130",
+    "transformers": "4.57.6"
+  },
+  "BERT_context": {
+    "model": "distilbert/distilbert-base-uncased",
+    "revision": "12040accade4e8a0f71eabdb258fecc2e7e948be",
+    "input": "customer + assistant",
+    "epochs": [
+      {
+        "epoch": 1,
+        "train_loss": 0.19911871384539523,
+        "dev_loss": 0.024809979089728783,
+        "dev_precision": 0.8325892857142857,
+        "dev_recall": 0.9491094147582697,
+        "dev_f1": 0.887039239001189,
+        "bio_repairs": 11
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.016755338256945494,
+        "dev_loss": 0.02069844015512308,
+        "dev_precision": 0.87953216374269,
+        "dev_recall": 0.9567430025445293,
+        "dev_f1": 0.9165143205362584,
+        "bio_repairs": 11
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.011139923142044945,
+        "dev_loss": 0.023269909986442842,
+        "dev_precision": 0.8764568764568764,
+        "dev_recall": 0.9567430025445293,
+        "dev_f1": 0.9148418491484185,
+        "bio_repairs": 8
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.007676923108058075,
+        "dev_loss": 0.02120452339777824,
+        "dev_precision": 0.8866587957497049,
+        "dev_recall": 0.955470737913486,
+        "dev_f1": 0.9197795468462951,
+        "bio_repairs": 10
+      }
+    ],
+    "best_epoch": 4,
+    "seconds_including_validation": 202.68218420000085,
+    "batch_size": 32,
+    "learning_rate": 3e-05,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.1,
+    "max_length": 128,
+    "seed": 42,
+    "device": "NVIDIA GeForce RTX 3070 Ti",
+    "torch": "2.14.1+cu130",
+    "transformers": "4.57.6"
+  }
+}

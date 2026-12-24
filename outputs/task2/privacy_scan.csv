@@ -1,0 +1,11 @@
+identifier,text,turns,share,example
+phone number,customer,1,3.729395092116059e-05,The Rajmahal is fine. You said the phone number is 01223244955?
+phone number,assistant,972,0.03624972029536809,"Bedouin's phone is 01223367660. As far as hotels go, I recommend the University Arms Hotel in the center of town."
+postcode,customer,1,3.729395092116059e-05,The Hakka restaurant is located at 24 Milton Road Cambridge Cambridgeshire CB4 1JY. The average cost is approximately 30 per person.
+postcode,assistant,803,0.02994704258969195,riverside brasserie is a modern european restaurant in the centre. Its address is Doubletree by Hilton Cambridge Granta Place Mill Lane and postcode is cb21rt. Want to book it?
+booking reference code,customer,7,0.00026105765644812413,Great! Thank you for the reference number GA03MU3U. Goodbye.
+booking reference code,assistant,1498,0.05586633847989856,"Ok, Your rooms have been booked. Your reference number is CYJDAR7R . Is there anything else I can help you with today?"
+email address,customer,0,0.0,
+email address,assistant,0,0.0,
+customer gives own name,customer,0,0.0,
+customer gives own name,assistant,0,0.0,

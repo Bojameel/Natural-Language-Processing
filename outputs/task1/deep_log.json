@@ -1,0 +1,42 @@
+{
+  "model": "distilbert/distilbert-base-uncased",
+  "revision": "12040accade4e8a0f71eabdb258fecc2e7e948be",
+  "device": "NVIDIA GeForce RTX 3070 Ti, 8192 MiB",
+  "torch": "2.14.1+cu130",
+  "transformers": "4.57.6",
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_loss": 0.35952527125367395,
+      "dev_loss": 0.19529825273893728,
+      "dev_macro_f1": 0.9205326669715651
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.16319288777141105,
+      "dev_loss": 0.15879994230251196,
+      "dev_macro_f1": 0.9381582485248237
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.11750615992491975,
+      "dev_loss": 0.16521905734985168,
+      "dev_macro_f1": 0.9374808173365882
+    }
+  ],
+  "train_seconds_including_validation": 145.61360100000002,
+  "batch_size": 32,
+  "learning_rate": 3e-05,
+  "max_length": 128,
+  "weight_decay": 0.01,
+  "warmup_ratio": 0.1,
+  "seed": 42,
+  "train_truncation": {
+    "truncated_user": 0,
+    "truncated_context": 0
+  },
+  "dev_truncation": {
+    "truncated_user": 0,
+    "truncated_context": 0
+  }
+}

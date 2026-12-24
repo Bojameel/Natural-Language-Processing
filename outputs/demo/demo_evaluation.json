@@ -1,0 +1,30 @@
+{
+  "dev_turns": 2485,
+  "intent_agreement_with_notebook": 1.0,
+  "slot_agreement_with_notebook": 1.0,
+  "intent_accuracy": 0.9476861167002012,
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 3070 Ti",
+  "ms_median": 9.2,
+  "ms_p95": 11.5,
+  "ms_max": 19.4,
+  "cpu_requests": 100,
+  "cpu_ms_median": 41.7,
+  "cpu_ms_p95": 50.16,
+  "other_service_turns": 500,
+  "other_service_intents": {
+    "find_train": 214,
+    "find_attraction": 157,
+    "find_taxi": 69,
+    "book_train": 60
+  },
+  "threshold": 0.7,
+  "threshold_rule": "highest threshold (0.50-0.95, step 0.05) answering at least 95% of in-scope dev turns",
+  "at_threshold": {
+    "threshold": 0.7,
+    "in_scope_answered": 0.958953722334004,
+    "accuracy_answered": 0.9697859840537139,
+    "accuracy_not_answered": 0.43137254901960786,
+    "other_service_flagged": 0.368
+  }
+}

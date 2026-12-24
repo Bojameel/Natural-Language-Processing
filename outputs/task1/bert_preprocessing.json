@@ -1,0 +1,19 @@
+{
+  "dialogue_id": "PMUL4896.json",
+  "turn_id": "4",
+  "before": "SYSTEM: If you're heading north, I recommend taking a ride on the Riverboat Georgina. | USER: That sounds nice but I would like to see about a guesthouse with free wifi.",
+  "after": "[CLS] if you ' re heading north , i recommend taking a ride on the river ##boat georgina . [SEP] that sounds nice but i would like to see about a guest ##house with free wi ##fi . [SEP]",
+  "n_tokens": 39,
+  "train_length_median": 34.0,
+  "train_length_p95": 57.0,
+  "train_length_max": 94,
+  "over_128": 0,
+  "train_truncation": {
+    "truncated_user": 0,
+    "truncated_context": 0
+  },
+  "dev_truncation": {
+    "truncated_user": 0,
+    "truncated_context": 0
+  }
+}

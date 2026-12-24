@@ -1,0 +1,34 @@
+{
+  "Majority": {
+    "fit_seconds": 0.010126399999990099,
+    "strategy": "most_frequent"
+  },
+  "LR_context": {
+    "ngram": 2,
+    "min_df": 2,
+    "C": 16.0,
+    "class_weight": "none",
+    "fit_seconds": 1.8240645000000768
+  },
+  "SVM_context": {
+    "ngram": 2,
+    "min_df": 2,
+    "C": 1.0,
+    "class_weight": "none",
+    "fit_seconds": 0.8350001000003431
+  },
+  "LR_user": {
+    "ngram": 2,
+    "min_df": 2,
+    "C": 16.0,
+    "class_weight": "none",
+    "fit_seconds": 1.4534567999999126
+  },
+  "LR_user_tuned": {
+    "ngram": 1,
+    "min_df": 2,
+    "C": 4.0,
+    "class_weight": "none",
+    "fit_seconds": 0.4962988000002042
+  }
+}
